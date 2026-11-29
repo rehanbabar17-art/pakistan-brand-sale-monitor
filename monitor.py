@@ -842,12 +842,14 @@ def normalize_brand_key(name):
     """Canonical brand key so Brand Tijara, Sale Siren, and tracked brands share one deduplication identity."""
     clean = re.sub(r"\(.*?\)", "", str(name or "")).strip().lower()
     clean = re.sub(
-        r"\b(women sale|men sale|pakistan|shoes|clothing|western wear|studio|official|linen|satrangi|by ideas|london)\b",
+        r"\b(women sale|men sale|pakistan|shoes|clothing|western wear|studio|official|linen|satrangi|by ideas|by outfitters|london|jeans)\b",
         "",
         clean,
         flags=re.I,
     )
     clean = re.sub(r"[^a-z0-9]+", " ", clean).strip()
+    if clean == "ethnc":
+        clean = "ethnic"
     return clean or str(name or "").strip().lower()
 
 

@@ -850,7 +850,7 @@ def clean_brand_name(name):
     """Normalize brand name for search queries."""
     clean = re.sub(r"\(.*?\)", "", name).strip()
     clean = re.sub(
-        r"\b(women sale|shoes|clothing|western wear|retail|fashion|sales aggregator|aggregator)\b",
+        r"\b(women sale|shoes|clothing|western wear|retail|fashion|jeans|sales aggregator|aggregator)\b",
         "",
         clean,
         flags=re.I,
