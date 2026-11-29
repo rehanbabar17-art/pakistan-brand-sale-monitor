@@ -116,6 +116,8 @@ TIJARA_BRAND_ALIASES = {
     "starlet shoes": "starlet",
     "unze london": "unze",
     "logo pakistan": "logo",
+    "ethnic by outfitters": "ethnic",
+    "furor jeans": "furor",
 }
 
 

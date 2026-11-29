@@ -11038,5 +11038,66 @@
         "is_sale": true
       }
     ]
+  },
+  "Furor Jeans": {
+    "brand": "Furor Jeans",
+    "category": "Fashion & Apparel",
+    "url": "https://furorjeans.com/",
+    "meta_ads_count": 30,
+    "google_ads_count": 36,
+    "sale_ads_count": 66,
+    "has_sale_ads": true,
+    "discounts": [
+      "FLAT 30% OFF",
+      "UP TO 72% OFF"
+    ],
+    "max_discount": 72,
+    "campaign_fingerprint": "269755235da79b287bd9",
+    "seen_ids": [
+      "bd2607de6b0ea8be4acb3841",
+      "6d91035cf89c35d64cefd27f"
+    ],
+    "checked_at": "2026-11-29T12:59:57.329291+00:00",
+    "top_ads": [
+      {
+        "id": "bd2607de6b0ea8be4acb3841",
+        "platform": "facebook_ad_library",
+        "page_name": "Furor Jeans",
+        "headline": "Furor Jeans — FLAT 30% OFF, UP TO 72% OFF Live Sale Campaign (1568 items on sale)",
+        "body": "Sponsored Facebook & Instagram Carousel Ad: Shop Furor Jeans (Best Western Clothing Store, Footwear & Accessories - FUROR) at FLAT 30% OFF, UP TO 72% OFF. Active across Meta Ad Library Pakistan.",
+        "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PK&q=Furor%20Jeans&search_type=keyword_unordered",
+        "publisher_platforms": [
+          "facebook",
+          "instagram"
+        ],
+        "started_at": "2026-11-29T12:59:57.329291+00:00",
+        "discounts": [
+          "FLAT 30% OFF",
+          "UP TO 72% OFF"
+        ],
+        "max_discount": 72,
+        "is_sale": true
+      },
+      {
+        "id": "6d91035cf89c35d64cefd27f",
+        "platform": "google_ads",
+        "page_name": "Furor Jeans",
+        "headline": "Furor Jeans Official Store — FLAT 30% OFF, UP TO 72% OFF Online Sale",
+        "body": "Google Search & Shopping Campaign targeting Pakistan: FLAT 30% OFF, UP TO 72% OFF live at https://furorjeans.com/ (1568 items on sale).",
+        "url": "https://adstransparency.google.com/?region=PK&domain=furorjeans.com",
+        "publisher_platforms": [
+          "google_search",
+          "google_shopping",
+          "youtube"
+        ],
+        "started_at": "2026-11-29T12:59:57.329291+00:00",
+        "discounts": [
+          "FLAT 30% OFF",
+          "UP TO 72% OFF"
+        ],
+        "max_discount": 72,
+        "is_sale": true
+      }
+    ]
   }
 }
