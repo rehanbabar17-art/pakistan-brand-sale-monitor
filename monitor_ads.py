@@ -1368,6 +1368,44 @@ def monitor_ads_for_brand(brand, sale_state, meta_token="", google_api_key="", g
         except Exception as err:
             print(f"  [Notice] Meta Ad Library API fallback for {raw_name}: {err}")
 
+    # 1b. Keyless Facebook Page Timeline Plugin Scraper (captures recent public FB page sale & bank/card posts)
+    fb_page_url = brand.get("facebook_page", "")
+    if fb_page_url and try_live_rpc:
+        try:
+            fb_posts = monitor.scrape_facebook_page_posts(fb_page_url, max_age_days=14)
+            for post in fb_posts:
+                msg = post.get("message") or ""
+                p_discs = extract_discounts(msg)
+                p_cards = monitor.extract_card_promos(msg)
+                for cp in p_cards:
+                    cp_label = f"{cp['discount_pct']}% OFF ({cp['provider'].upper()})"
+                    if cp_label not in p_discs:
+                        p_discs.insert(0, cp_label)
+                is_sale_post = bool(p_discs) or bool(p_cards) or any(kw in msg.lower() for kw in SALE_KEYWORDS)
+                if is_sale_post:
+                    first_line = next((ln.strip() for ln in msg.splitlines() if ln.strip()), f"{raw_name} Facebook Promo")
+                    created_ts = post.get("created_time")
+                    started_iso = (
+                        datetime.fromtimestamp(created_ts, tz=timezone.utc).isoformat()
+                        if created_ts
+                        else datetime.now(timezone.utc).isoformat()
+                    )
+                    fb_ads.append({
+                        "id": compute_ad_id("facebook_page_post", f"{raw_name}::{created_ts or first_line[:60]}", fb_page_url),
+                        "platform": "facebook_ad_library",
+                        "page_name": raw_name,
+                        "headline": f"{raw_name} Facebook Post — {first_line[:90]}",
+                        "body": " ".join(msg.split())[:280],
+                        "url": fb_page_url,
+                        "publisher_platforms": ["facebook"],
+                        "started_at": started_iso,
+                        "discounts": p_discs[:5],
+                        "max_discount": extract_max_discount(p_discs, msg),
+                        "is_sale": True,
+                    })
+        except Exception:
+            pass
+
     # 2. Official Google CSE (if API key + CSE ID provided)
     if not fb_ads and google_api_key and google_cse_id:
         fb_ads = search_facebook_ads_google_cse(brand, google_api_key, google_cse_id)
@@ -1387,6 +1425,8 @@ def monitor_ads_for_brand(brand, sale_state, meta_token="", google_api_key="", g
 
     if not fb_ads:
         fb_ads = intel_fb_ads
+    elif intel_fb_ads:
+        fb_ads.extend(intel_fb_ads)
     if not google_ads:
         google_ads = intel_google_ads
 

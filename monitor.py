@@ -630,7 +630,106 @@ def extract_card_promos(page_html):
     return out
 
 
-def check_brand(brand_url):
+def _extract_balanced_json_array(text, key='"timelinePosts":'):
+    idx = text.find(key)
+    if idx == -1:
+        return None
+    start = text.find("[", idx)
+    if start == -1:
+        return None
+    depth = 0
+    in_str = False
+    esc = False
+    for i in range(start, len(text)):
+        ch = text[i]
+        if in_str:
+            if esc:
+                esc = False
+            elif ch == "\\":
+                esc = True
+            elif ch == '"':
+                in_str = False
+        else:
+            if ch == '"':
+                in_str = True
+            elif ch == "[":
+                depth += 1
+            elif ch == "]":
+                depth -= 1
+                if depth == 0:
+                    try:
+                        return json.loads(text[start : i + 1])
+                    except Exception:
+                        return None
+    return None
+
+
+def scrape_facebook_page_posts(fb_page_url, max_age_days=14):
+    """
+    Scrape recent public posts from a brand's Facebook Page without requiring login or Meta API keys
+    by reading the server-rendered PagePluginV2 `timelinePosts` payload from Facebook's public
+    page plugin endpoint (with optional FB_COOKIES support if configured).
+    Returns a list of recent post dicts: [{"message": str, "created_time": int, "url": str}]
+    """
+    if not fb_page_url:
+        return []
+    fb_page_url = str(fb_page_url).strip()
+    if not fb_page_url.startswith(("http://", "https://")):
+        fb_page_url = f"https://www.facebook.com/{fb_page_url.lstrip('/')}"
+
+    from urllib.parse import quote as url_quote
+
+    plugin_url = (
+        f"https://www.facebook.com/plugins/page.php?"
+        f"href={url_quote(fb_page_url, safe='')}&tabs=timeline&width=500&height=800"
+    )
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+        ),
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9",
+    }
+    fb_cookies = (os.getenv("FB_COOKIES") or "").strip()
+    if fb_cookies:
+        headers["Cookie"] = fb_cookies
+
+    try:
+        req = Request(plugin_url, headers=headers)
+        with urlopen(req, timeout=15) as resp:
+            raw_html = resp.read().decode("utf-8", errors="ignore")
+    except Exception:
+        return []
+
+    raw_posts = _extract_balanced_json_array(raw_html, '"timelinePosts":')
+    if not isinstance(raw_posts, list):
+        return []
+
+    now_ts = time.time()
+    cutoff_ts = now_ts - (max_age_days * 86400)
+    recent_posts = []
+    for post in raw_posts:
+        if not isinstance(post, dict):
+            continue
+        created_ts = int(post.get("createdTime") or 0)
+        if created_ts and created_ts < cutoff_ts:
+            continue
+        msg = (post.get("message") or "").strip()
+        if not msg:
+            continue
+        recent_posts.append({
+            "message": msg,
+            "created_time": created_ts,
+            "reaction_count": int(post.get("reactionCount") or 0),
+            "comment_count": int(post.get("commentCount") or 0),
+            "share_count": int(post.get("shareCount") or 0),
+            "url": fb_page_url,
+        })
+    return recent_posts
+
+
+def check_brand(brand_url, fb_page_url=None):
     page_html, final_url = fetch_page(brand_url)
 
     title, headings, products, discounts, lower_text, links = extract_page(page_html, brand_url)
@@ -649,6 +748,40 @@ def check_brand(brand_url):
                 except Exception:
                     pass
 
+    # Auto-discover Facebook page link from homepage if not explicitly configured
+    if not fb_page_url:
+        for link in links:
+            if re.search(r"https?://(?:www\.|m\.|web\.)?facebook\.com/(?!sharer|share|tr\?|plugins|dialog|events|groups)[A-Za-z0-9._-]+", link, re.I):
+                fb_page_url = link.rstrip("/")
+                break
+
+    # Scrape recent public Facebook page posts (last 14 days) for sale & bank/card announcements
+    fb_recent_posts = scrape_facebook_page_posts(fb_page_url, max_age_days=14) if fb_page_url else []
+    fb_sale_posts = []
+    if fb_recent_posts:
+        fb_combined_text = "\n\n".join(p["message"] for p in fb_recent_posts)
+        fb_card_promos = extract_card_promos(fb_combined_text)
+        if fb_card_promos:
+            existing_providers = {cp["provider"].lower() for cp in card_promos}
+            for fcp in fb_card_promos:
+                if fcp["provider"].lower() not in existing_providers:
+                    card_promos.append(fcp)
+                    existing_providers.add(fcp["provider"].lower())
+
+        for post in fb_recent_posts:
+            msg = post["message"]
+            post_discs = [m.group(0).strip() for m in DISCOUNT_RE.finditer(msg)]
+            post_cards = extract_card_promos(msg)
+            if post_discs or post_cards or any(w in msg.lower() for w in ("sale", "flat ", "% off", "blessed friday", "clearance")):
+                fb_sale_posts.append({
+                    "message": " ".join(msg.split())[:280],
+                    "created_time": post["created_time"],
+                    "discounts": clean_discounts(post_discs),
+                    "url": fb_page_url,
+                })
+                if post_discs:
+                    discounts = sorted(set(discounts + clean_discounts(post_discs)))
+
     if shopify_discounts:
         existing_max = max_discount_percent(discounts)
         shopify_max = max_discount_percent(shopify_discounts)
@@ -660,6 +793,7 @@ def check_brand(brand_url):
     active = (
         shopify_count > 0
         or bool(card_promos)
+        or bool(fb_sale_posts)
         or "sale" in brand_url.lower()
         or any(word in lower_text for word in SALE_WORDS)
     )
@@ -684,6 +818,8 @@ def check_brand(brand_url):
         "sale_product_count": sale_product_count,
         "sale_items": shopify_items,
         "card_promos": card_promos,
+        "facebook_page": fb_page_url or "",
+        "facebook_posts": fb_sale_posts[:3],
         "link_count": len(links),
         "heading_count": len(headings),
         "text_length": len(lower_text),
@@ -1122,7 +1258,7 @@ def run(config_path, state_path, telegram_config, force_alert=False, links_confi
         name = brand["name"]
         previous = old_state.get(name)
         try:
-            result, final_url = check_brand(brand["url"])
+            result, final_url = check_brand(brand["url"], brand.get("facebook_page"))
             new_state[name] = {**result, "url": final_url, "checked_at": checked_at}
             status = "ACTIVE" if result["active"] else "inactive"
             statuses.append(f"{name}: {status} ({result['summary']})")
