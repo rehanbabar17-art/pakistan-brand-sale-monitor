@@ -92,6 +92,14 @@ interface SaleProductItem {
   image?: string;
 }
 
+interface CardPromoItem {
+  provider: string;
+  discount_pct: number;
+  max_cap?: string;
+  details: string;
+  excerpt?: string;
+}
+
 interface BrandSaleState {
   active: boolean;
   checked_at?: string;
@@ -100,6 +108,7 @@ interface BrandSaleState {
   product_count?: number;
   sale_product_count?: number;
   sale_items?: SaleProductItem[];
+  card_promos?: CardPromoItem[];
   summary?: string;
   title?: string;
   url?: string;
@@ -124,6 +133,7 @@ interface EnrichedBrand {
   discounts: string[];
   saleProductsCount: number;
   saleItems: SaleProductItem[];
+  cardPromos: CardPromoItem[];
   summary: string;
   checkedAt: string;
   source: 'tracked' | 'aggregator' | 'ad_only';
@@ -206,7 +216,10 @@ function matchesSearchQuery(brand: EnrichedBrand, rawQuery: string): boolean {
   const productTitles = Array.isArray(brand.saleItems)
     ? brand.saleItems.slice(0, 30).map(p => p.title || '').join(' ')
     : '';
-  const rawHay = `${brand.name} ${brand.url} ${brand.category} ${brand.summary} ${brand.discounts.join(' ')} ${productTitles}`;
+  const cardPromoText = Array.isArray(brand.cardPromos)
+    ? brand.cardPromos.map(cp => `${cp.provider || ''} ${cp.details || ''} ${cp.excerpt || ''}`).join(' ')
+    : '';
+  const rawHay = `${brand.name} ${brand.url} ${brand.category} ${brand.summary} ${brand.discounts.join(' ')} ${cardPromoText} ${productTitles}`;
   const normHay = normalizeSearchText(rawHay);
   const compactHay = normHay.replace(/\s+/g, '');
 
@@ -235,7 +248,7 @@ export default function App() {
   const [activeSection, setActiveSection] = useState<'brands' | 'ads' | 'top-deals' | 'aggregators' | 'sync'>('brands');
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
   const [searchQuery, setSearchQuery] = useState('');
-  const [statusFilter, setStatusFilter] = useState<'all' | 'active' | 'ads_only' | 'top50' | 'top60' | 'inactive'>('all');
+  const [statusFilter, setStatusFilter] = useState<'all' | 'active' | 'card_promos' | 'ads_only' | 'top50' | 'top60' | 'inactive'>('all');
   const [sortBy, setSortBy] = useState<'products' | 'discount' | 'name'>('discount');
 
   const [config, setConfig] = useState<GitHubConfig>(() => {
@@ -599,7 +612,8 @@ export default function App() {
         adData?.max_discount || 0
       );
       const saleProductsCount = extractSaleProductCount(websiteData);
-      const hasActiveSale = Boolean(websiteData?.active || saleProductsCount > 0 || maxDiscount > 0);
+      const cardPromos: CardPromoItem[] = Array.isArray(websiteData?.card_promos) ? websiteData.card_promos : [];
+      const hasActiveSale = Boolean(websiteData?.active || saleProductsCount > 0 || maxDiscount > 0 || cardPromos.length > 0);
       const hasActiveAds = Boolean(adData?.has_sale_ads || (adData && (adData.meta_ads_count > 0 || adData.google_ads_count > 0)));
 
       const brandChecked = websiteData?.checked_at || adData?.checked_at || '';
@@ -616,6 +630,7 @@ export default function App() {
         discounts,
         saleProductsCount,
         saleItems: Array.isArray(websiteData?.sale_items) ? websiteData.sale_items : [],
+        cardPromos,
         summary: websiteData?.summary || (hasActiveAds ? `Active Ads: ${adData?.discounts?.join(' · ') || 'Campaign live'}` : `${name} Official Store`),
         checkedAt: brandChecked,
         source: 'tracked',
@@ -652,7 +667,8 @@ export default function App() {
           adData?.max_discount || 0
         );
         const saleProductsCount = extractSaleProductCount(websiteData);
-        const hasActiveSale = Boolean(websiteData?.active || saleProductsCount > 0 || maxDiscount > 0);
+        const cardPromos: CardPromoItem[] = Array.isArray(websiteData?.card_promos) ? websiteData.card_promos : [];
+        const hasActiveSale = Boolean(websiteData?.active || saleProductsCount > 0 || maxDiscount > 0 || cardPromos.length > 0);
         const hasActiveAds = Boolean(adData?.has_sale_ads || (adData && (adData.meta_ads_count > 0 || adData.google_ads_count > 0)));
         const brandChecked = websiteData?.checked_at || adData?.checked_at || '';
         if (brandChecked && brandChecked > latestTimestamp) latestTimestamp = brandChecked;
@@ -666,6 +682,7 @@ export default function App() {
           discounts,
           saleProductsCount,
           saleItems: Array.isArray(websiteData?.sale_items) ? websiteData.sale_items : [],
+          cardPromos,
           summary: websiteData?.summary || item.name,
           checkedAt: brandChecked,
           source: 'tracked',
@@ -695,6 +712,7 @@ export default function App() {
           discounts: [`Up to ${pct}% off`],
           saleProductsCount: 0,
           saleItems: [],
+          cardPromos: [],
           summary: `${displayName} — Up to ${pct}% off (via Brand Tijara)`,
           checkedAt: latestTimestamp,
           source: 'aggregator',
@@ -720,6 +738,7 @@ export default function App() {
             discounts: [`Up to ${pct}% off`],
             saleProductsCount: 0,
             saleItems: [],
+            cardPromos: [],
             summary: `${displayName} — Up to ${pct}% off (via Sale Siren${upcoming ? ' · Upcoming' : ''})`,
             checkedAt: latestTimestamp,
             source: 'aggregator',
@@ -757,6 +776,7 @@ export default function App() {
           return b.active && b.maxDiscount >= 50;
         }
         if (statusFilter === 'active') return b.active;
+        if (statusFilter === 'card_promos') return b.cardPromos.length > 0;
         if (statusFilter === 'ads_only') return Boolean(b.ads && b.ads.active);
         if (statusFilter === 'top50') return b.active && b.maxDiscount >= 50;
         if (statusFilter === 'top60') return b.active && b.maxDiscount >= 60;
@@ -809,6 +829,7 @@ export default function App() {
   }, [aggregatorBrands, searchQuery, activeSection]);
 
   const activeSaleCount = useMemo(() => allBrands.filter(b => b.active).length, [allBrands]);
+  const cardPromosCount = useMemo(() => allBrands.filter(b => b.cardPromos.length > 0).length, [allBrands]);
   const activeAdsCount = useMemo(() => allBrands.filter(b => b.ads && b.ads.active).length, [allBrands]);
   const totalProductsOnSale = useMemo(
     () => allBrands.reduce((acc, b) => acc + (b.active ? b.saleProductsCount : 0), 0),
@@ -1150,6 +1171,18 @@ export default function App() {
                 </button>
                 <button
                   type="button"
+                  onClick={() => setStatusFilter('card_promos')}
+                  className={`min-h-[38px] px-3.5 py-1.5 text-xs font-medium rounded-lg transition-colors whitespace-nowrap shrink-0 flex items-center gap-1.5 ${
+                    statusFilter === 'card_promos'
+                      ? 'bg-amber-400 text-slate-950 font-semibold'
+                      : 'text-amber-300 hover:text-amber-200'
+                  }`}
+                >
+                  <CreditCard className="w-3.5 h-3.5" />
+                  <span>Card Promos ({cardPromosCount})</span>
+                </button>
+                <button
+                  type="button"
                   onClick={() => setStatusFilter('top50')}
                   className={`min-h-[38px] px-3.5 py-1.5 text-xs font-medium rounded-lg transition-colors whitespace-nowrap shrink-0 ${
                     statusFilter === 'top50'
@@ -1292,6 +1325,24 @@ export default function App() {
 
                     {/* Summary / Notes */}
                     <p className="text-xs text-slate-400 line-clamp-2 leading-relaxed">{brand.summary}</p>
+
+                    {/* Card & Bank Specific Promos */}
+                    {brand.cardPromos && brand.cardPromos.length > 0 && (
+                      <div className="rounded-xl bg-amber-500/10 border border-amber-500/30 p-3 space-y-1.5">
+                        <div className="flex items-center gap-1.5 text-xs font-semibold text-amber-300">
+                          <CreditCard className="w-3.5 h-3.5 shrink-0" />
+                          <span>Card &amp; Bank Promo ({brand.cardPromos.length})</span>
+                        </div>
+                        {brand.cardPromos.map((cp, idx) => (
+                          <div key={`${cp.provider}-${idx}`} className="space-y-0.5">
+                            <div className="text-xs font-semibold text-amber-100">{cp.details}</div>
+                            {cp.excerpt && (
+                              <div className="text-[11px] text-slate-300 line-clamp-2">{cp.excerpt}</div>
+                            )}
+                          </div>
+                        ))}
+                      </div>
+                    )}
 
                     {/* Top Discounted Sale Products Preview */}
                     {brand.saleItems && brand.saleItems.length > 0 && (

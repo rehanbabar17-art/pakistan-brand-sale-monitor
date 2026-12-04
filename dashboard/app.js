@@ -276,6 +276,7 @@ function getBrandItems() {
       const ads = st.ads || null;
       const category = b.category || st.category || "Retail";
       const saleItems = Array.isArray(st.sale_items) ? st.sale_items : [];
+      const cardPromos = Array.isArray(st.card_promos) ? st.card_promos : [];
       return {
         name: b.name,
         category,
@@ -285,6 +286,7 @@ function getBrandItems() {
         discounts,
         productCount,
         saleItems,
+        cardPromos,
         summary: st.summary || (ads && ads.active ? `Active Ads: ${ads.discounts?.join(", ") || "Campaign running"}` : `${b.name} Official`),
         checked_at: st.checked_at || "",
         ads,
@@ -348,7 +350,10 @@ function matchesBrandSearch(item, rawQuery) {
   const productTitles = Array.isArray(item.saleItems)
     ? item.saleItems.slice(0, 30).map(p => p.title || "").join(" ")
     : "";
-  const rawHay = `${item.name || ""} ${item.url || ""} ${item.category || ""} ${item.summary || ""} ${(item.discounts || []).join(" ")} ${productTitles}`;
+  const cardPromoText = Array.isArray(item.cardPromos)
+    ? item.cardPromos.map(cp => `${cp.provider || ""} ${cp.details || ""} ${cp.excerpt || ""}`).join(" ")
+    : "";
+  const rawHay = `${item.name || ""} ${item.url || ""} ${item.category || ""} ${item.summary || ""} ${(item.discounts || []).join(" ")} ${cardPromoText} ${productTitles}`;
   const normHay = normalizeSearchText(rawHay);
   const compactHay = normHay.replace(/\s+/g, "");
 
@@ -385,6 +390,7 @@ function renderBrandSales() {
 
   const applyFilter = (items, filter) => items.filter(item => {
     if (filter === "active") return item.active;
+    if (filter === "card_promos") return Array.isArray(item.cardPromos) && item.cardPromos.length > 0;
     if (filter === "ads") return item.ads && item.ads.active;
     if (filter === "food") return item.category === "Food & Dining";
     if (filter === "banks") return item.category === "Banks & Cards";
@@ -470,6 +476,17 @@ function renderBrandSales() {
       </div>
     ` : "";
 
+    const cardPromos = Array.isArray(brand.cardPromos) ? brand.cardPromos : [];
+    const cardPromosHtml = cardPromos.length > 0 ? `
+      <div class="card-promo-box">
+        <div class="card-promo-title">💳 Card &amp; Bank Promo (${cardPromos.length})</div>
+        ${cardPromos.map(cp => `
+          <div class="card-promo-row">${escapeHtml(cp.details || `${cp.discount_pct}% OFF with ${cp.provider}`)}</div>
+          ${cp.excerpt ? `<div class="card-promo-sub">${escapeHtml(cp.excerpt)}</div>` : ""}
+        `).join("")}
+      </div>
+    ` : "";
+
     return `
       <article class="monitor-card">
         <div>
@@ -480,11 +497,13 @@ function renderBrandSales() {
           <div class="monitor-meta">
             <span class="chip ${brand.active ? "sale-on" : "sale-off"}">${brand.active ? "SALE / ADS ACTIVE" : "NO ACTIVE SALE"}</span>
             ${brand.maxDiscount > 0 ? `<span class="chip changed">Up to ${brand.maxDiscount}% OFF</span>` : ""}
+            ${cardPromos.map(cp => `<span class="chip" style="background:rgba(245,158,11,0.2);color:#fbbf24;border:1px solid rgba(245,158,11,0.4);">💳 ${escapeHtml(cp.provider)} ${escapeHtml(cp.discount_pct)}% OFF</span>`).join("")}
             ${brand.productCount > 0 ? `<span class="chip">${brand.productCount.toLocaleString()} products on sale</span>` : ""}
             ${brand.ads && brand.ads.active ? `<span class="chip" style="background:rgba(59,130,246,0.15);color:#60a5fa;border-color:rgba(59,130,246,0.3);">📢 Ads Active (${brand.ads.meta_count || 0} Meta / ${brand.ads.google_count || 0} Google)</span>` : ""}
           </div>
           <div class="monitor-current">${escapeHtml(brand.summary)}</div>
           ${brand.checked_at ? `<div class="monitor-last">Checked ${formatDate(brand.checked_at)}</div>` : ""}
+          ${cardPromosHtml}
           ${previewHtml}
         </div>
         <div class="monitor-actions">

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import argparse
 import hashlib
+import html
 import json
 import os
 import re
@@ -521,11 +522,132 @@ def check_shopify_sale(brand_url, max_items_saved=60):
     return 0, [], "", []
 
 
+CARD_PROMO_PROVIDERS = [
+    ("PayPak", r"\bpaypak\b"),
+    ("HBL", r"\b(?:hbl|habib\s*bank)\b"),
+    ("Meezan Bank", r"\bmeezan(?:\s*bank)?\b"),
+    ("Bank Alfalah", r"\b(?:bank\s*alfalah|alfa\s*(?:card|app|mall)|alfalah)\b"),
+    ("UBL", r"\bubl\b"),
+    ("MCB", r"\bmcb\b"),
+    ("Standard Chartered", r"\b(?:standard\s*chartered|scb)\b"),
+    ("Faysal Bank", r"\bfaysal\s*bank\b"),
+    ("Allied Bank", r"\b(?:allied\s*bank|abl)\b"),
+    ("Bank of Punjab", r"\b(?:bank\s*of\s*punjab|bop)\b"),
+    ("Askari Bank", r"\baskari\s*bank\b"),
+    ("JS Bank", r"\bjs\s*bank\b"),
+    ("BankIslami", r"\bbankislami\b"),
+    ("Soneri Bank", r"\bsoneri\s*bank\b"),
+    ("Dubai Islamic Bank", r"\bdubai\s*islamic\b"),
+    ("NayaPay", r"\bnayapay\b"),
+    ("SadaPay", r"\bsadapay\b"),
+    ("Easypaisa", r"\beasypaisa\b"),
+    ("JazzCash", r"\bjazzcash\b"),
+    ("UnionPay", r"\bunionpay\b"),
+    ("Mastercard", r"\bmastercard\b"),
+    ("Visa Card", r"\bvisa\s*(?:cards?|debit|credit)\b"),
+]
+CARD_OFFER_WORD_RE = re.compile(r"\b(?:off|discount|cashback|extra\s+off|instant\s+off|save|promo)\b", re.I)
+CARD_PCT_RE = re.compile(r"\b(\d{1,2}(?:\.\d+)?)\s*%(?:\s*off)?", re.I)
+CARD_CAP_RE = re.compile(
+    r"(?:max(?:imum)?\s*(?:cap|discount|saving)?|up\s*to|cap)\s*[:\-]?\s*(?:pkr|rs\.?)\s*([0-9,]+)",
+    re.I,
+)
+
+
+def extract_card_promos(page_html):
+    """
+    Detect bank/card-specific promotional offers (e.g. PayPak 50% off up to Rs. 2,000,
+    HBL/Meezan/Alfalah card discounts) from a brand page while avoiding payment-footer logos.
+    """
+    if not page_html:
+        return []
+    body_html = re.sub(r"<head\b[^>]*>.*?</head>", " ", page_html, flags=re.I | re.S)
+    clean = re.sub(r"<(script|style|noscript|svg)\b[^>]*>.*?</\1>", " ", body_html, flags=re.I | re.S)
+
+    # Also capture descriptive alt / aria-label text from promo banner images on separate lines
+    alt_lines = [
+        html.unescape(m).strip()
+        for m in re.findall(r'(?:alt|aria-label)=["\']([^"\']{8,220})["\']', clean, re.I)
+    ]
+
+    text_blocks = re.sub(
+        r"</(?:div|section|p|li|tr|h[1-6]|a|article|aside|header|footer|span|button)[^>]*>",
+        "\n",
+        clean,
+        flags=re.I,
+    )
+    text_blocks = re.sub(r"<[^>]+>", " ", text_blocks)
+    text_blocks = html.unescape(text_blocks)
+    lines = [re.sub(r"\s+", " ", ln).strip() for ln in [*text_blocks.splitlines(), *alt_lines]]
+    lines = [ln for ln in lines if ln and len(ln) <= 220]
+
+    promos = {}
+    for i in range(len(lines)):
+        for win_len in (1, 3):
+            win = " ".join(lines[i:i + win_len]).strip()
+            if len(win) > 280:
+                continue
+            offer_m = CARD_OFFER_WORD_RE.search(win)
+            pct_m = CARD_PCT_RE.search(win)
+            if not (offer_m and pct_m):
+                continue
+            pct_val = float(pct_m.group(1))
+            if not (5 <= pct_val <= 90):
+                continue
+            around_pct = win[max(0, pct_m.start() - 25):min(len(win), pct_m.end() + 25)].lower()
+            if any(bad in around_pct for bad in ("gst", "tax", "duty", "vat", "fee", "installment", "markup")):
+                continue
+            for pname, pat in CARD_PROMO_PROVIDERS:
+                pm = re.search(pat, win, re.I)
+                if not pm:
+                    continue
+                if abs(pm.start() - pct_m.start()) > 130 or abs(pm.start() - offer_m.start()) > 140:
+                    continue
+                cap_m = CARD_CAP_RE.search(win)
+                max_cap = f"Rs. {cap_m.group(1)}" if cap_m else ""
+                pct_clean = int(pct_val) if pct_val.is_integer() else round(pct_val, 1)
+                details = f"{pct_clean}% OFF with {pname}"
+                if max_cap:
+                    details += f" (Max Cap: {max_cap})"
+                excerpt = re.sub(r"\s+", " ", win).strip()[:180]
+                score = (1 if max_cap else 0, pct_clean, -len(excerpt))
+                existing = promos.get(pname)
+                if not existing or score > existing["_score"]:
+                    promos[pname] = {
+                        "provider": pname,
+                        "discount_pct": pct_clean,
+                        "max_cap": max_cap,
+                        "details": details,
+                        "excerpt": excerpt,
+                        "_score": score,
+                    }
+
+    out = []
+    for p in promos.values():
+        p.pop("_score", None)
+        out.append(p)
+    out.sort(key=lambda x: (-x["discount_pct"], x["provider"]))
+    return out
+
+
 def check_brand(brand_url):
     page_html, final_url = fetch_page(brand_url)
 
     title, headings, products, discounts, lower_text, links = extract_page(page_html, brand_url)
     shopify_count, shopify_discounts, shopify_col_title, shopify_items = check_shopify_sale(final_url)
+    card_promos = extract_card_promos(page_html)
+
+    # Check an explicit bank/card promo subpage if linked on the homepage and none found yet
+    if not card_promos:
+        for link in links:
+            if re.search(r"(?:paypak|bank[-_]?discount|card[-_]?(?:offer|discount)|bank[-_]?offer)", link, re.I):
+                try:
+                    sub_html, _ = fetch_page(link)
+                    card_promos = extract_card_promos(sub_html)
+                    if card_promos:
+                        break
+                except Exception:
+                    pass
 
     if shopify_discounts:
         existing_max = max_discount_percent(discounts)
@@ -537,6 +659,7 @@ def check_brand(brand_url):
 
     active = (
         shopify_count > 0
+        or bool(card_promos)
         or "sale" in brand_url.lower()
         or any(word in lower_text for word in SALE_WORDS)
     )
@@ -546,6 +669,9 @@ def check_brand(brand_url):
     summary = title.strip() or "Active sale page"
     if discounts:
         summary += f" — {', '.join(clean_discounts(discounts))}"
+    if card_promos:
+        card_str = ", ".join(cp["details"] for cp in card_promos[:2])
+        summary += f" | Card Promo: {card_str}"
     if sale_product_count > 0:
         summary += f" ({sale_product_count} products on sale)"
     return {
@@ -557,6 +683,7 @@ def check_brand(brand_url):
         "product_count": sale_product_count if shopify_count > 0 else len(products),
         "sale_product_count": sale_product_count,
         "sale_items": shopify_items,
+        "card_promos": card_promos,
         "link_count": len(links),
         "heading_count": len(headings),
         "text_length": len(lower_text),
@@ -656,7 +783,9 @@ def send_ntfy_alerts(alerts):
         body = "\n".join(lines[1:]) or alert
         lower_title = title.lower()
         tag = "bell"
-        if "top deal" in lower_title or "50%" in lower_title or "60%" in lower_title or "70%" in lower_title:
+        if "card promo:" in lower_title:
+            tag = "credit_card,tada"
+        elif "top deal" in lower_title or "50%" in lower_title or "60%" in lower_title or "70%" in lower_title:
             tag = "fire,loudspeaker" if ("ad" in lower_title or "campaign" in lower_title) else "fire"
         elif "ad" in lower_title or "campaign" in lower_title:
             tag = "loudspeaker,shopping_bags"
@@ -1018,6 +1147,37 @@ def run(config_path, state_path, telegram_config, force_alert=False, links_confi
                         alerts.append(f"{name} has a new sale active{count_info}\n{result['summary']}\n{final_url}")
             elif result.get("active"):
                 is_duplicate(tier_key, sent)
+
+            # Separate alert pipeline for card/bank-specific promos (e.g. PayPak, HBL, Meezan, Alfalah)
+            # so a new card offer notifies even if the brand already had an active storewide sale.
+            card_promos = result.get("card_promos") or []
+            prev_cards_map = {
+                str(cp.get("provider", "")).lower(): cp
+                for cp in ((previous or {}).get("card_promos") or [])
+                if isinstance(cp, dict) and cp.get("provider")
+            }
+            for cp in card_promos:
+                prov = str(cp.get("provider") or "").strip()
+                prov_key = prov.lower()
+                if not prov_key:
+                    continue
+                cp_pct = float(cp.get("discount_pct") or 0)
+                prev_cp = prev_cards_map.get(prov_key)
+                prev_cp_pct = float(prev_cp.get("discount_pct") or 0) if prev_cp else 0
+                is_sig_card = (prev_cp is None) or (
+                    (cp_pct - prev_cp_pct) >= 10
+                    and discount_tier_bucket(cp_pct) > discount_tier_bucket(prev_cp_pct)
+                )
+                card_key = f"sig_card_promo::{bkey}::{prov_key}::tier_{discount_tier_bucket(cp_pct)}"
+                if is_sig_card or force_alert:
+                    if force_alert or not is_duplicate(card_key, sent):
+                        alerts.insert(
+                            0,
+                            f"CARD PROMO: {name} — {cp.get('details', f'{cp_pct:.0f}% off with {prov}')}\n"
+                            f"{cp.get('excerpt', result['summary'])}\n{final_url}",
+                        )
+                else:
+                    is_duplicate(card_key, sent)
         except Exception as error:
             statuses.append(f"{name}: ERROR — {error}")
     for link in watched_links.get("links", []):

@@ -367,6 +367,29 @@ button:disabled { opacity: .55; cursor: wait; }
   .event-time { order: -1; }
 }
 
+.card-promo-box {
+  margin-top: .6rem;
+  padding: .55rem .65rem;
+  background: rgba(245, 158, 11, .09);
+  border: 1px solid rgba(245, 158, 11, .35);
+  border-radius: .6rem;
+}
+.card-promo-title {
+  font-size: .75rem;
+  font-weight: 750;
+  color: #fbbf24;
+  margin-bottom: .25rem;
+}
+.card-promo-row {
+  font-size: .78rem;
+  color: #fde68a;
+  font-weight: 600;
+}
+.card-promo-sub {
+  font-size: .72rem;
+  color: var(--muted);
+  margin-top: .15rem;
+}
 .product-preview-box {
   margin-top: .65rem;
   padding-top: .6rem;
