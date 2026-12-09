@@ -12,7 +12,7 @@
       ],
       "max_discount": 35,
       "campaign_fingerprint": "54ef9321db1c119b3d58",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "82a8b79f38ec6865600a2159",
@@ -69,16 +69,31 @@
       "active": true,
       "category": "Footwear & Leather",
       "meta_count": 26,
-      "google_count": 30,
-      "sale_ads_count": 56,
+      "google_count": 40,
+      "sale_ads_count": 66,
       "discounts": [
         "UP TO 50% OFF",
         "FLAT 25% OFF"
       ],
       "max_discount": 50,
       "campaign_fingerprint": "4ed1cb3561b95074f207",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
+        {
+          "id": "4c4d732b747cf462c892dda9",
+          "platform": "facebook_ad_library",
+          "page_name": "1st Step Shoes",
+          "headline": "1st Step Shoes Facebook Post — Chocolate hues, cosy textures, and a little playful charm. 🤎❄️",
+          "body": "Chocolate hues, cosy textures, and a little playful charm. 🤎❄️ The perfect arm candy for your winter wardrobe. #1stStep #LadiesBags #WinterAesthetic #WinterFashion #EffortlessStyle",
+          "url": "https://www.facebook.com/1ststep.pk",
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "started_at": "2026-12-09T17:00:05+00:00",
+          "discounts": [],
+          "max_discount": 0,
+          "is_sale": true
+        },
         {
           "id": "ab71d3d1059345f7a7797440",
           "platform": "facebook_ad_library",
@@ -105,21 +120,6 @@
             "facebook"
           ],
           "started_at": "2026-12-08T13:00:05+00:00",
-          "discounts": [],
-          "max_discount": 0,
-          "is_sale": true
-        },
-        {
-          "id": "49b0be97bef7013b6a58f679",
-          "platform": "facebook_ad_library",
-          "page_name": "1st Step Shoes",
-          "headline": "1st Step Shoes Facebook Post — Pretty in pink, sprinkled with winter magic. 🎀❄️",
-          "body": "Pretty in pink, sprinkled with winter magic. 🎀❄️ A little sparkle for her sweetest winter moments. 🤍 #1stStep #GirlsFootwear #WinterCollection #LittleFashionista #KidsFashion",
-          "url": "https://www.facebook.com/1ststep.pk",
-          "publisher_platforms": [
-            "facebook"
-          ],
-          "started_at": "2026-12-08T07:00:01+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -150,7 +150,7 @@
       ],
       "max_discount": 30,
       "campaign_fingerprint": "c61ca9541a594679b080",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "fe2fe301a0a39bc6bcddde59",
@@ -223,7 +223,7 @@
       ],
       "max_discount": 35,
       "campaign_fingerprint": "a960358ee8dd2c0325fa",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "b7f0efcadf56706accc0d038",
@@ -287,8 +287,8 @@
   "Alkaram Studio": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
-    "content_fingerprint": "d1cfbdfc1e34df697368999cf7bd04277fc1dbaf55c1465ad221f9b9a9bc3878",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
+    "content_fingerprint": "bae09669cd89e3728ccc899991972c4319306d2c877ca1223bce9de4e42d02be",
     "discounts": [
       "FLAT  30%",
       "FLAT 20%",
@@ -310,7 +310,7 @@
     "fingerprint": "c7879eb7b2fdd0b329d0c94a48f76f6ccc670a2554a6ef9bd7600984945fefcc",
     "heading_count": 16,
     "link_count": 183,
-    "product_count": 662,
+    "product_count": 659,
     "sale_items": [
       {
         "discount_pct": 71.4,
@@ -999,8 +999,8 @@
         "url": "https://www.alkaramstudio.com/products/rtw-shirt-cullote-sg73-8-2p25-pink"
       }
     ],
-    "sale_product_count": 662,
-    "summary": "Alkaram: Online Store for Men's and Women's Clothing — Flat 30%, Flat 20%, Flat 40%, Flat 50% off, Up to 71% off (662 products on sale)",
+    "sale_product_count": 659,
+    "summary": "Alkaram: Online Store for Men's and Women's Clothing — Flat 30%, Flat 20%, Flat 40%, Flat 50% off, Up to 71% off (659 products on sale)",
     "text_length": 65261,
     "title": "Alkaram: Online Store for Men's and Women's Clothing",
     "url": "https://www.alkaramstudio.com/",
@@ -1008,8 +1008,8 @@
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 30,
-      "google_count": 35,
-      "sale_ads_count": 65,
+      "google_count": 40,
+      "sale_ads_count": 70,
       "discounts": [
         "FLAT 50% OFF",
         "FLAT 30%",
@@ -1019,7 +1019,7 @@
       ],
       "max_discount": 71,
       "campaign_fingerprint": "344ca2aad40b1b41b55f",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "47f12af0dcb73b339dea19bd",
@@ -1084,7 +1084,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "a0f353445ba11770cf68",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "128beed2f35df3933ba92b32",
@@ -1149,8 +1149,8 @@
   "Asim Jofa": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
-    "content_fingerprint": "f5ee21d5211797bef237a7129d2322f2eda40623405b4bd1675c16b69f1f02ad",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
+    "content_fingerprint": "e18dc3c3e6188ad2f972730cd10eb4bffc635c892fc9b7cb8b8839d12eeb8353",
     "discounts": [
       "30% off",
       "50% off",
@@ -1862,8 +1862,8 @@
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 28,
-      "google_count": 33,
-      "sale_ads_count": 61,
+      "google_count": 40,
+      "sale_ads_count": 68,
       "discounts": [
         "UP TO 50%",
         "30% OFF",
@@ -1875,7 +1875,7 @@
       ],
       "max_discount": 60,
       "campaign_fingerprint": "16bd023dc164c6a47eec",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "95b563277c82020fd8cefbb2",
@@ -1952,7 +1952,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "652afa94ef7ef4087625",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "ab7466971475d585555278ee",
@@ -2002,7 +2002,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:02:50.341442+00:00",
+          "started_at": "2026-12-09T17:02:53.914852+00:00",
           "discounts": [
             "UP TO 40% OFF"
           ],
@@ -2024,7 +2024,7 @@
   "Bacha Party": {
     "active": false,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
     "content_fingerprint": "8855508aade16ec573d21e6a485dfd0a7624085c1a14b5ecdd6485de0c6839a4",
     "discounts": [],
     "facebook_page": "https://www.facebook.com/bachapartyofficial",
@@ -2054,7 +2054,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "d692cc99f041f48096cf",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "e414b1b74851b5f206839ebb",
@@ -2087,7 +2087,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:02:43.323236+00:00",
+          "started_at": "2026-12-09T17:02:47.329423+00:00",
           "discounts": [
             "UP TO 50% OFF",
             "FLAT 40% OFF"
@@ -2107,7 +2107,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:02:43.323282+00:00",
+          "started_at": "2026-12-09T17:02:47.329472+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -2138,7 +2138,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "53f4307aaf465869816e",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "fda5e096a7c80ea01766492a",
@@ -2218,7 +2218,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "29fac42e5681a24e75f3",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "022439465d9da5a811f9d1ef",
@@ -2288,14 +2288,14 @@
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 22,
-      "google_count": 25,
-      "sale_ads_count": 47,
+      "google_count": 40,
+      "sale_ads_count": 62,
       "discounts": [
         "UP TO 30% OFF"
       ],
       "max_discount": 30,
       "campaign_fingerprint": "613c7a0ff67325b3a1b8",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "8c4a9f08ad738d3f8830dcae",
@@ -2357,8 +2357,8 @@
   "Bata Pakistan": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
-    "content_fingerprint": "765151526bfabde61af80792180783c9c46468477d5993e43d9bdc46b2898434",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
+    "content_fingerprint": "2e1c25a35e38fbf66a7c34aba76be420af74be19fe7be204ed1bbcc5d5269247",
     "discounts": [
       "10% OFF",
       "Up to 50% OFF",
@@ -2381,6 +2381,17 @@
         ],
         "title": "Bata - Men",
         "url": "https://www.bata.com.pk/products/877-1055"
+      },
+      {
+        "discount_pct": 70.0,
+        "in_stock": true,
+        "original_price": 8999,
+        "sale_price": 2699,
+        "sizes": [
+          "38 / 5"
+        ],
+        "title": "Power - Women",
+        "url": "https://www.bata.com.pk/products/528-1162"
       },
       {
         "discount_pct": 70.0,
@@ -2581,10 +2592,8 @@
         "original_price": 7499,
         "sale_price": 3749,
         "sizes": [
-          "41 / 7",
           "42 / 8",
-          "44 / 10",
-          "45 / 11"
+          "44 / 10"
         ],
         "title": "Mocassino - Men",
         "url": "https://www.bata.com.pk/products/854-6050"
@@ -2625,6 +2634,18 @@
         ],
         "title": "Scholl - Women",
         "url": "https://www.bata.com.pk/products/674-5521"
+      },
+      {
+        "discount_pct": 50.0,
+        "in_stock": true,
+        "original_price": 5499,
+        "sale_price": 2749,
+        "sizes": [
+          "42 / 8",
+          "43 / 9"
+        ],
+        "title": "Northstar - Men",
+        "url": "https://www.bata.com.pk/products/851-1182"
       },
       {
         "discount_pct": 50.0,
@@ -2677,6 +2698,20 @@
         "original_price": 4999,
         "sale_price": 2499,
         "sizes": [
+          "36 / 3",
+          "37 / 4",
+          "38 / 5",
+          "39 / 6"
+        ],
+        "title": "Power - Women",
+        "url": "https://www.bata.com.pk/products/551-6830"
+      },
+      {
+        "discount_pct": 50.0,
+        "in_stock": true,
+        "original_price": 4999,
+        "sale_price": 2499,
+        "sizes": [
           "37 / 4",
           "38 / 5",
           "40 / 7"
@@ -2694,6 +2729,17 @@
         ],
         "title": "Northstar - Women",
         "url": "https://www.bata.com.pk/products/551-1134"
+      },
+      {
+        "discount_pct": 50.0,
+        "in_stock": true,
+        "original_price": 4499,
+        "sale_price": 2249,
+        "sizes": [
+          "37 / 4"
+        ],
+        "title": "Bata Comfit - Women",
+        "url": "https://www.bata.com.pk/products/603-5527"
       },
       {
         "discount_pct": 50.0,
@@ -2724,6 +2770,7 @@
         "original_price": 4499,
         "sale_price": 2249,
         "sizes": [
+          "38 / 5",
           "40 / 7"
         ],
         "title": "Power - Women",
@@ -2759,6 +2806,30 @@
         "original_price": 3499,
         "sale_price": 1749,
         "sizes": [
+          "36 / 3"
+        ],
+        "title": "Bata - Women",
+        "url": "https://www.bata.com.pk/products/551-6917"
+      },
+      {
+        "discount_pct": 50.0,
+        "in_stock": true,
+        "original_price": 3499,
+        "sale_price": 1749,
+        "sizes": [
+          "39 / 6"
+        ],
+        "title": "Bata - Women",
+        "url": "https://www.bata.com.pk/products/551-6040"
+      },
+      {
+        "discount_pct": 50.0,
+        "in_stock": true,
+        "original_price": 3499,
+        "sale_price": 1749,
+        "sizes": [
+          "35 / 2",
+          "36 / 3",
           "37 / 4"
         ],
         "title": "B-first - Junior (10 Years - 14 Years)",
@@ -2788,6 +2859,29 @@
         ],
         "title": "Bata - Women",
         "url": "https://www.bata.com.pk/products/589-5004"
+      },
+      {
+        "discount_pct": 50.0,
+        "in_stock": true,
+        "original_price": 2799,
+        "sale_price": 1399,
+        "sizes": [
+          "36 / 3",
+          "39 / 6"
+        ],
+        "title": "Bata - Women",
+        "url": "https://www.bata.com.pk/products/589-5005"
+      },
+      {
+        "discount_pct": 50.0,
+        "in_stock": true,
+        "original_price": 2799,
+        "sale_price": 1399,
+        "sizes": [
+          "40 / 7"
+        ],
+        "title": "Bata - Women",
+        "url": "https://www.bata.com.pk/products/589-6005"
       },
       {
         "discount_pct": 50.0,
@@ -2833,98 +2927,6 @@
         ],
         "title": "Bata - Women",
         "url": "https://www.bata.com.pk/products/571-6236"
-      },
-      {
-        "discount_pct": 50.0,
-        "in_stock": true,
-        "original_price": 2799,
-        "sale_price": 1399,
-        "sizes": [
-          "38 / 5"
-        ],
-        "title": "Bata - Women",
-        "url": "https://www.bata.com.pk/products/671-8431"
-      },
-      {
-        "discount_pct": 50.0,
-        "in_stock": true,
-        "original_price": 2499,
-        "sale_price": 1249,
-        "sizes": [
-          "36 / 3",
-          "38 / 5",
-          "40 / 7"
-        ],
-        "title": "Bata - Women",
-        "url": "https://www.bata.com.pk/products/571-8013"
-      },
-      {
-        "discount_pct": 50.0,
-        "in_stock": true,
-        "original_price": 2299,
-        "sale_price": 1149,
-        "sizes": [
-          "39 / 6",
-          "40 / 7",
-          "41 / 8"
-        ],
-        "title": "Bata - Women",
-        "url": "https://www.bata.com.pk/products/671-9059"
-      },
-      {
-        "discount_pct": 50.0,
-        "in_stock": true,
-        "original_price": 2299,
-        "sale_price": 1149,
-        "sizes": [
-          "38 / 5"
-        ],
-        "title": "B-first - Girls",
-        "url": "https://www.bata.com.pk/products/651-6125"
-      },
-      {
-        "discount_pct": 50.0,
-        "in_stock": true,
-        "original_price": 2299,
-        "sale_price": 1149,
-        "sizes": [
-          "33 / 13"
-        ],
-        "title": "Bubble Gummers - Girls (5 Years - 10 Years)",
-        "url": "https://www.bata.com.pk/products/351-5521"
-      },
-      {
-        "discount_pct": 50.0,
-        "in_stock": true,
-        "original_price": 2099,
-        "sale_price": 1049,
-        "sizes": [
-          "41 / 8"
-        ],
-        "title": "Island - Women",
-        "url": "https://www.bata.com.pk/products/577-9190"
-      },
-      {
-        "discount_pct": 50.0,
-        "in_stock": true,
-        "original_price": 2099,
-        "sale_price": 1049,
-        "sizes": [
-          "28 / 10"
-        ],
-        "title": "Bubble Gummers - Girls (5 Years - 10 Years)",
-        "url": "https://www.bata.com.pk/products/351-5512"
-      },
-      {
-        "discount_pct": 50.0,
-        "in_stock": true,
-        "original_price": 2099,
-        "sale_price": 1049,
-        "sizes": [
-          "28 / 10"
-        ],
-        "title": "Bubble Gummers - Toddler (2 Years - 5 Years)",
-        "url": "https://www.bata.com.pk/products/151-6513"
       },
       {
         "discount_pct": 70.1,
@@ -3109,15 +3111,15 @@
     ],
     "sale_product_count": 435,
     "summary": "Bata Pakistan — 10% off, Up to 50% off, Up to 70% off (435 products on sale)",
-    "text_length": 115630,
+    "text_length": 115798,
     "title": "Bata Pakistan",
     "url": "https://www.bata.com.pk/",
     "ads": {
       "active": true,
       "category": "Footwear & Leather",
       "meta_count": 30,
-      "google_count": 35,
-      "sale_ads_count": 65,
+      "google_count": 40,
+      "sale_ads_count": 70,
       "discounts": [
         "10% OFF",
         "UP TO 50% OFF",
@@ -3125,7 +3127,7 @@
       ],
       "max_discount": 70,
       "campaign_fingerprint": "2249d06be2a6745811d7",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "611ea996b554918aa0e3f7cf",
@@ -3178,7 +3180,7 @@
   "Beechtree": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
     "content_fingerprint": "95be663b668c0b6a0ea89fde27b9ea929c6a0b3dff220971b0301e09729985ba",
     "discounts": [
       "UPTO 50% OFF"
@@ -3188,7 +3190,7 @@
     "fingerprint": "90778024fabe414fe7bfd2addde0c582c11e2810b211f301b38c747725f12dc8",
     "heading_count": 15,
     "link_count": 115,
-    "product_count": 310,
+    "product_count": 304,
     "sale_items": [
       {
         "discount_pct": 50.0,
@@ -3944,8 +3946,8 @@
         "url": "https://beechtree.pk/products/bt22601un004169-purple"
       }
     ],
-    "sale_product_count": 310,
-    "summary": "Beechtree - Ready to Wear and Unstitched Suits For Women – BEECHTREE — Upto 50% off (310 products on sale)",
+    "sale_product_count": 304,
+    "summary": "Beechtree - Ready to Wear and Unstitched Suits For Women – BEECHTREE — Upto 50% off (304 products on sale)",
     "text_length": 43897,
     "title": "Beechtree - Ready to Wear and Unstitched Suits For Women – BEECHTREE",
     "url": "https://beechtree.pk/",
@@ -3960,7 +3962,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "84d9391ac4fa0c9e7f2b",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "675807e0620a9a45a7fad007",
@@ -3978,32 +3980,36 @@
           "is_sale": true
         },
         {
-          "id": "16b8665be79d99909e207d24",
-          "platform": "facebook_ad_library",
-          "page_name": "Beechtree",
-          "headline": "Beechtree Facebook Post — We love the versatility of a cape shawl🧶",
-          "body": "We love the versatility of a cape shawl🧶 A winter essential Cape Shawls - A/W’26 Available online and in stores",
-          "url": "https://www.facebook.com/beechtreepk",
-          "publisher_platforms": [
-            "facebook"
-          ],
-          "started_at": "2026-12-03T14:26:28+00:00",
-          "discounts": [],
-          "max_discount": 0,
-          "is_sale": true
-        },
-        {
           "id": "6ac39d4ec378212486595e78",
           "platform": "facebook_ad_library",
           "page_name": "Beechtree",
-          "headline": "Beechtree — UPTO 50% OFF Live Sale Campaign (310 items on sale)",
+          "headline": "Beechtree — UPTO 50% OFF Live Sale Campaign (304 items on sale)",
           "body": "Sponsored Facebook & Instagram Carousel Ad: Shop Beechtree (Beechtree - Ready to Wear and Unstitched Suits For Women – BEECHTREE) at UPTO 50% OFF. Active across Meta Ad Library Pakistan.",
           "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PK&q=Beechtree&search_type=keyword_unordered",
           "publisher_platforms": [
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-09T15:00:38.827115+00:00",
+          "started_at": "2026-12-09T17:00:38.683478+00:00",
+          "discounts": [
+            "UPTO 50% OFF"
+          ],
+          "max_discount": 50,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR02854248313585139713",
+          "platform": "google_ads",
+          "page_name": "HKB RETAIL (SMC-PRIVATE) LIMITED",
+          "headline": "Beechtree Official Sale — UPTO 50% OFF | HKB RETAIL (SMC-PRIVATE) LIMITED",
+          "body": "Active Google Search & Shopping Ad (40 creatives in PK): UPTO 50% OFF live on beechtree.pk (304 items on sale).",
+          "url": "https://adstransparency.google.com/advertiser/AR15496062027658428417/creative/CR02854248313585139713?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-09T17:03:22.475185+00:00",
           "discounts": [
             "UPTO 50% OFF"
           ],
@@ -4016,8 +4022,8 @@
   "Bonanza Satrangi": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
-    "content_fingerprint": "4a46139b5a22a9d6f481b8c07ee69f2563b5c35b34281765900c07570f5066b3",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
+    "content_fingerprint": "9d09831c938174234ac0e83fae20c26cdbc94a81b2f77803bee46ca4006079fc",
     "discounts": [
       "Up to 60% off"
     ],
@@ -4026,7 +4032,7 @@
     "fingerprint": "8833df672fe76f5d582d1f570cf64cd6968d38ecedf93844c796256f97d0357b",
     "heading_count": 34,
     "link_count": 100,
-    "product_count": 1158,
+    "product_count": 1156,
     "sale_items": [
       {
         "discount_pct": 60.0,
@@ -4813,8 +4819,8 @@
         "url": "https://bonanzasatrangi.com/products/wu3ppbw25li1j24p"
       }
     ],
-    "sale_product_count": 1158,
-    "summary": "Bonanza Satrangi | Women's & Men's Clothing Pakistan — Up to 60% off (1158 products on sale)",
+    "sale_product_count": 1156,
+    "summary": "Bonanza Satrangi | Women's & Men's Clothing Pakistan — Up to 60% off (1156 products on sale)",
     "text_length": 65383,
     "title": "Bonanza Satrangi | Women's & Men's Clothing Pakistan",
     "url": "https://bonanzasatrangi.com/",
@@ -4822,27 +4828,27 @@
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 28,
-      "google_count": 33,
-      "sale_ads_count": 61,
+      "google_count": 40,
+      "sale_ads_count": 68,
       "discounts": [
         "UP TO 60% OFF"
       ],
       "max_discount": 60,
       "campaign_fingerprint": "5061266b8f02b8107513",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "4c415b25011eb099efea0a4d",
           "platform": "facebook_ad_library",
           "page_name": "Bonanza Satrangi",
-          "headline": "Bonanza Satrangi — UP TO 60% OFF Live Sale Campaign (1158 items on sale)",
+          "headline": "Bonanza Satrangi — UP TO 60% OFF Live Sale Campaign (1156 items on sale)",
           "body": "Sponsored Facebook & Instagram Carousel Ad: Shop Bonanza Satrangi (Bonanza Satrangi | Women's & Men's Clothing Pakistan) at UP TO 60% OFF. Active across Meta Ad Library Pakistan.",
           "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PK&q=Bonanza%20Satrangi&search_type=keyword_unordered",
           "publisher_platforms": [
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-09T15:00:38.827115+00:00",
+          "started_at": "2026-12-09T17:00:38.683478+00:00",
           "discounts": [
             "UP TO 60% OFF"
           ],
@@ -4850,22 +4856,39 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR04839201928374651023",
+          "id": "gads_CR05797406547596279809",
           "platform": "google_ads",
-          "page_name": "Bonanza Satrangi",
-          "headline": "Bonanza Satrangi Official Sale — UP TO 60% OFF | Bonanza Satrangi",
-          "body": "Active Google Search & Shopping Ad (33 creatives in PK): UP TO 60% OFF live on bonanzasatrangi.com (1158 items on sale).",
-          "url": "https://adstransparency.google.com/advertiser/AR13847561029384756104/creative/CR04839201928374651023?region=PK",
+          "page_name": "M/S SIAR Digitial",
+          "headline": "Bonanza Satrangi Official Sale — UP TO 60% OFF | M/S SIAR Digitial",
+          "body": "Active Google Search & Shopping Ad (40 creatives in PK): UP TO 60% OFF live on bonanzasatrangi.com (1156 items on sale).",
+          "url": "https://adstransparency.google.com/advertiser/AR02935261069054050305/creative/CR05797406547596279809?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:17.000957+00:00",
+          "started_at": "2026-12-09T17:03:21.042720+00:00",
           "discounts": [
             "UP TO 60% OFF"
           ],
           "max_discount": 60,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR12195922003382763521",
+          "platform": "google_ads",
+          "page_name": "M/S SIAR Digitial",
+          "headline": "Bonanza Satrangi — Active Google Search & Display Ad (M/S SIAR Digitial)",
+          "body": "Verified active Google Ad creative (CR12195922003382763521) running in Pakistan for bonanzasatrangi.com.",
+          "url": "https://adstransparency.google.com/advertiser/AR02935261069054050305/creative/CR12195922003382763521?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-09T17:03:21.042770+00:00",
+          "discounts": [],
+          "max_discount": 0,
           "is_sale": true
         }
       ]
@@ -4877,15 +4900,15 @@
       "active": true,
       "category": "Footwear & Leather",
       "meta_count": 26,
-      "google_count": 30,
-      "sale_ads_count": 56,
+      "google_count": 40,
+      "sale_ads_count": 66,
       "discounts": [
         "UP TO 50% OFF",
         "FLAT 30% OFF"
       ],
       "max_discount": 50,
       "campaign_fingerprint": "c168a2d2452c6bf08f22",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "ee14d282dba4f50be084d2c9",
@@ -4907,23 +4930,40 @@
           "is_sale": true
         },
         {
-          "id": "5527acc4a890f05205cb404d",
+          "id": "gads_CR06938009673681338369",
           "platform": "google_ads",
-          "page_name": "Borjan",
-          "headline": "Borjan Official Store — UP TO 50% OFF, FLAT 30% OFF Online Sale",
-          "body": "Google Search & Shopping Campaign targeting Pakistan: UP TO 50% OFF, FLAT 30% OFF live at https://borjan.com.pk/.",
-          "url": "https://adstransparency.google.com/?region=PK&domain=borjan.com.pk",
+          "page_name": "STARCREST PRIVATE LIMITED",
+          "headline": "Borjan Official Sale — UP TO 50% OFF, FLAT 30% OFF | STARCREST PRIVATE LIMITED",
+          "body": "Active Google Search & Shopping Ad (40 creatives in PK): UP TO 50% OFF, FLAT 30% OFF live on borjan.com.pk.",
+          "url": "https://adstransparency.google.com/advertiser/AR13264381283896655873/creative/CR06938009673681338369?region=PK",
           "publisher_platforms": [
             "google_search",
-            "google_shopping",
-            "youtube"
+            "youtube",
+            "google_display"
           ],
-          "started_at": "2026-10-25T12:55:03.789431+00:00",
+          "started_at": "2026-12-09T17:03:44.614388+00:00",
           "discounts": [
             "UP TO 50% OFF",
             "FLAT 30% OFF"
           ],
           "max_discount": 50,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR02559103460993662977",
+          "platform": "google_ads",
+          "page_name": "STARCREST PRIVATE LIMITED",
+          "headline": "Borjan — Active Google Search & Display Ad (STARCREST PRIVATE LIMITED)",
+          "body": "Verified active Google Ad creative (CR02559103460993662977) running in Pakistan for borjan.com.pk.",
+          "url": "https://adstransparency.google.com/advertiser/AR13264381283896655873/creative/CR02559103460993662977?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-09T17:03:44.614434+00:00",
+          "discounts": [],
+          "max_discount": 0,
           "is_sale": true
         }
       ]
@@ -4942,7 +4982,7 @@
   "Brand Tijara (Sales Aggregator)": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
     "content_fingerprint": "f8a076307cb14402ad9ea5841d772467f75f59fae10349e5332336f2e41d94c7",
     "discounts": [
       "FLAT 50% OFF",
@@ -4983,7 +5023,7 @@
   "Breakout": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
     "content_fingerprint": "14f7650008ee90cda30014f2c868261bd85a77d369809e708a80baad0539a37a",
     "discounts": [],
     "facebook_page": "https://www.facebook.com/Breakout.clothing",
@@ -5009,7 +5049,7 @@
       ],
       "max_discount": 0,
       "campaign_fingerprint": "7de7bff44440b330ed19",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "01c9f6b658ad30db02f165d2",
@@ -5022,7 +5062,7 @@
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-09T15:00:38.827115+00:00",
+          "started_at": "2026-12-09T17:00:38.683478+00:00",
           "discounts": [
             "SEASON SALE"
           ],
@@ -5030,21 +5070,38 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR04754746268046065665",
+          "id": "gads_CR13314022077817159681",
           "platform": "google_ads",
-          "page_name": "Breakout Pakistan",
-          "headline": "Breakout Official Sale — SEASON SALE | Breakout Pakistan",
+          "page_name": "Retail Concepts",
+          "headline": "Breakout Official Sale — SEASON SALE | Retail Concepts",
           "body": "Active Google Search & Shopping Ad (40 creatives in PK): SEASON SALE live on breakout.com.pk (84 items on sale).",
-          "url": "https://adstransparency.google.com/advertiser/AR16622709190091079681/creative/CR04754746268046065665?region=PK",
+          "url": "https://adstransparency.google.com/advertiser/AR16622709190091079681/creative/CR13314022077817159681?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:20.522376+00:00",
+          "started_at": "2026-12-09T17:03:26.604896+00:00",
           "discounts": [
             "SEASON SALE"
           ],
+          "max_discount": 0,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR00605078505943728129",
+          "platform": "google_ads",
+          "page_name": "Retail Concepts",
+          "headline": "Breakout — Active Google Search & Display Ad (Retail Concepts)",
+          "body": "Verified active Google Ad creative (CR00605078505943728129) running in Pakistan for breakout.com.pk.",
+          "url": "https://adstransparency.google.com/advertiser/AR16622709190091079681/creative/CR00605078505943728129?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-09T17:03:26.604941+00:00",
+          "discounts": [],
           "max_discount": 0,
           "is_sale": true
         }
@@ -5066,7 +5123,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "d65fba573dbdb3b2c991",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "620fa5bb1d4cea73dcc71938",
@@ -5116,7 +5173,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:02:28.775987+00:00",
+          "started_at": "2026-12-09T17:02:34.768806+00:00",
           "discounts": [
             "FLAT 50% OFF",
             "UP TO 40% OFF"
@@ -5150,7 +5207,7 @@
       ],
       "max_discount": 35,
       "campaign_fingerprint": "6092a49c6a51291a8422",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "4f9e55a67604b1f4d0ee6c0b",
@@ -5215,7 +5272,7 @@
       ],
       "max_discount": 30,
       "campaign_fingerprint": "3442d23b2a95ec7335fa",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "9b9ddc8f5bf22ac12c31cd6f",
@@ -5292,7 +5349,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "8164644ffa283f6e1df7",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "14fad676a769f07f75c98491",
@@ -5364,7 +5421,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "a9a290e2a628cb728ec4",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "ea0aa296d578a6957d9636fa",
@@ -5396,7 +5453,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:02:39.856992+00:00",
+          "started_at": "2026-12-09T17:02:45.206087+00:00",
           "discounts": [
             "UP TO 40% OFF"
           ],
@@ -5415,7 +5472,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:02:39.857041+00:00",
+          "started_at": "2026-12-09T17:02:45.206133+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -5445,7 +5502,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "3388ba8f7f8d20f60456",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "b9bf59734b99f69dd12458a7",
@@ -5510,7 +5567,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "ee84e0ea6f20d3072d88",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "aa5c20a6c7802448a4e19169",
@@ -5532,23 +5589,40 @@
           "is_sale": true
         },
         {
-          "id": "745fc1b407411d2dd8239f9d",
+          "id": "gads_CR08965595701840969729",
           "platform": "google_ads",
-          "page_name": "Charcoal",
-          "headline": "Charcoal Official Store — UP TO 50% OFF, FLAT 30% OFF Online Sale",
-          "body": "Google Search & Shopping Campaign targeting Pakistan: UP TO 50% OFF, FLAT 30% OFF live at https://charcoal.com.pk/.",
-          "url": "https://adstransparency.google.com/?region=PK&domain=charcoal.com.pk",
+          "page_name": "Charcoal private limited",
+          "headline": "Charcoal Official Sale — UP TO 50% OFF, FLAT 30% OFF | Charcoal private limited",
+          "body": "Active Google Search & Shopping Ad (30 creatives in PK): UP TO 50% OFF, FLAT 30% OFF live on charcoal.com.pk.",
+          "url": "https://adstransparency.google.com/advertiser/AR13324724457713958913/creative/CR08965595701840969729?region=PK",
           "publisher_platforms": [
             "google_search",
-            "google_shopping",
-            "youtube"
+            "youtube",
+            "google_display"
           ],
-          "started_at": "2026-10-25T12:55:03.789431+00:00",
+          "started_at": "2026-12-09T17:03:31.308165+00:00",
           "discounts": [
             "UP TO 50% OFF",
             "FLAT 30% OFF"
           ],
           "max_discount": 50,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR17214339741114171393",
+          "platform": "google_ads",
+          "page_name": "Charcoal private limited",
+          "headline": "Charcoal — Active Google Search & Display Ad (Charcoal private limited)",
+          "body": "Verified active Google Ad creative (CR17214339741114171393) running in Pakistan for charcoal.com.pk.",
+          "url": "https://adstransparency.google.com/advertiser/AR13324724457713958913/creative/CR17214339741114171393?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-09T17:03:31.308217+00:00",
+          "discounts": [],
+          "max_discount": 0,
           "is_sale": true
         }
       ]
@@ -5577,7 +5651,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "5626963bc0458d7a7cc1",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "a21cb492033c12c60c44eaf5",
@@ -5641,7 +5715,7 @@
       ],
       "max_discount": 60,
       "campaign_fingerprint": "ae78aa7d414a19e2cedd",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "9a15b3cec8309b23b77ce717",
@@ -5662,18 +5736,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR06880962612385808385",
+          "id": "gads_CR06448139035478065153",
           "platform": "google_ads",
           "page_name": "Chase Value",
           "headline": "Chase Value Official Sale — UP TO 60% OFF | Chase Value",
           "body": "Active Google Search & Shopping Ad (40 creatives in PK): UP TO 60% OFF live on chasevalue.pk.",
-          "url": "https://adstransparency.google.com/advertiser/AR17482489487299706881/creative/CR06880962612385808385?region=PK",
+          "url": "https://adstransparency.google.com/advertiser/AR17482489487299706881/creative/CR06448139035478065153?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:07.161342+00:00",
+          "started_at": "2026-12-09T17:03:06.250878+00:00",
           "discounts": [
             "UP TO 60% OFF"
           ],
@@ -5681,18 +5755,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR08152124772809965569",
+          "id": "gads_CR11269447907813621761",
           "platform": "google_ads",
           "page_name": "Chase Value",
           "headline": "Chase Value — Active Google Search & Display Ad (Chase Value)",
-          "body": "Verified active Google Ad creative (CR08152124772809965569) running in Pakistan for chasevalue.pk.",
-          "url": "https://adstransparency.google.com/advertiser/AR17482489487299706881/creative/CR08152124772809965569?region=PK",
+          "body": "Verified active Google Ad creative (CR11269447907813621761) running in Pakistan for chasevalue.pk.",
+          "url": "https://adstransparency.google.com/advertiser/AR17482489487299706881/creative/CR11269447907813621761?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:07.161395+00:00",
+          "started_at": "2026-12-09T17:03:06.250924+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -5722,7 +5796,7 @@
       ],
       "max_discount": 25,
       "campaign_fingerprint": "435e2d3b7291f15d985c",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "48b4fb6b0196ade4312a76a9",
@@ -5754,7 +5828,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:02:19.587450+00:00",
+          "started_at": "2026-12-09T17:02:29.170806+00:00",
           "discounts": [
             "UP TO 25% OFF"
           ],
@@ -5773,7 +5847,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:02:19.587498+00:00",
+          "started_at": "2026-12-09T17:02:29.170850+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -5793,8 +5867,8 @@
   "ChenOne": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
-    "content_fingerprint": "770a4f49d7ee5347dae4c3b5e71f36a3c65b79dfff1c48b6aff4b4bac5020443",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
+    "content_fingerprint": "a3408c5f9ff5df56770a1b422d6614e653d95e637f5c8e58c4b21336bb6a0171",
     "discounts": [
       "Flat 40% off",
       "Flat 50% off",
@@ -6615,8 +6689,8 @@
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 30,
-      "google_count": 35,
-      "sale_ads_count": 65,
+      "google_count": 40,
+      "sale_ads_count": 70,
       "discounts": [
         "FLAT 50% OFF",
         "FLAT 40% OFF",
@@ -6624,7 +6698,7 @@
       ],
       "max_discount": 70,
       "campaign_fingerprint": "b0dda326adb564332f20",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "0c25c1fc4cf5c3e34af1b8d3",
@@ -6686,7 +6760,7 @@
   "Cougar": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
     "content_fingerprint": "c242aa2adf58cbf62e400c5e2a26e05207c8940257b7bfc8f5512092f406c698",
     "discounts": [
       "50% off",
@@ -6694,6 +6768,14 @@
     ],
     "facebook_page": "https://www.facebook.com/cougar.clothing",
     "facebook_posts": [
+      {
+        "created_time": 1796834740,
+        "discounts": [
+          "50% off"
+        ],
+        "message": "Upgrade your winter wardrobe with your favorite winter essentials on FLAT 30 & 50% OFF. Winter Sale #cougar #cougarclothing #wintersale #flat30off #flat50off",
+        "url": "https://www.facebook.com/cougar.clothing"
+      },
       {
         "created_time": 1796497433,
         "discounts": [
@@ -6718,16 +6800,48 @@
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 26,
-      "google_count": 30,
-      "sale_ads_count": 56,
+      "google_count": 40,
+      "sale_ads_count": 66,
       "discounts": [
-        "FLAT 30%",
-        "50% OFF"
+        "50% OFF",
+        "FLAT 30%"
       ],
       "max_discount": 50,
       "campaign_fingerprint": "0062742b263c699328fd",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
+        {
+          "id": "f26ecf30c656b4c82ccd4372",
+          "platform": "facebook_ad_library",
+          "page_name": "Cougar",
+          "headline": "Cougar Facebook Post — Upgrade your winter wardrobe with your favorite winter essentials on FLAT 30 & 50% OFF.",
+          "body": "Upgrade your winter wardrobe with your favorite winter essentials on FLAT 30 & 50% OFF. Winter Sale #cougar #cougarclothing #wintersale #flat30off #flat50off",
+          "url": "https://www.facebook.com/cougar.clothing",
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "started_at": "2026-12-09T16:45:40+00:00",
+          "discounts": [
+            "50% OFF"
+          ],
+          "max_discount": 50,
+          "is_sale": true
+        },
+        {
+          "id": "f8831446e56314335894fb24",
+          "platform": "facebook_ad_library",
+          "page_name": "Cougar",
+          "headline": "Cougar Facebook Post — An easy wardrobe staple, styled for effortless versatility.",
+          "body": "An easy wardrobe staple, styled for effortless versatility. THE OUTER FRAME - WINTER'26 #cougar #cougarclothing #winter2026 #theouterframe",
+          "url": "https://www.facebook.com/cougar.clothing",
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "started_at": "2026-12-09T16:01:03+00:00",
+          "discounts": [],
+          "max_discount": 0,
+          "is_sale": true
+        },
         {
           "id": "c1b332a31a93a0df9abc438c",
           "platform": "facebook_ad_library",
@@ -6741,39 +6855,6 @@
           "started_at": "2026-12-09T11:00:07+00:00",
           "discounts": [],
           "max_discount": 0,
-          "is_sale": true
-        },
-        {
-          "id": "39abc5d8135b922bb669339a",
-          "platform": "facebook_ad_library",
-          "page_name": "Cougar",
-          "headline": "Cougar Facebook Post — Penny loafers that bring a refined finish to everyday dressing.",
-          "body": "Penny loafers that bring a refined finish to everyday dressing. THE OUTER FRAME - WINTER'26 #cougar #cougarclothing #winter2026 #theouterframe",
-          "url": "https://www.facebook.com/cougar.clothing",
-          "publisher_platforms": [
-            "facebook"
-          ],
-          "started_at": "2026-12-08T09:26:18+00:00",
-          "discounts": [],
-          "max_discount": 0,
-          "is_sale": true
-        },
-        {
-          "id": "546b78fd633b7388f311a80c",
-          "platform": "facebook_ad_library",
-          "page_name": "Cougar",
-          "headline": "Cougar Facebook Post — Denim dressing, made effortless. Shop your favourite denim on sale now.",
-          "body": "Denim dressing, made effortless. Shop your favourite denim on sale now. Winter Sale | Flat 30% & 50% Off #cougar #cougarclothing #sale #wintersale #Flat30Off #Flat50Off",
-          "url": "https://www.facebook.com/cougar.clothing",
-          "publisher_platforms": [
-            "facebook"
-          ],
-          "started_at": "2026-12-05T19:03:53+00:00",
-          "discounts": [
-            "FLAT 30%",
-            "50% OFF"
-          ],
-          "max_discount": 50,
           "is_sale": true
         }
       ]
@@ -6793,7 +6874,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "cce27779970f55da6519",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "bb49089e28276a926addba7e",
@@ -6873,7 +6954,7 @@
       ],
       "max_discount": 70,
       "campaign_fingerprint": "9cef0348d908a3fad920",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "a1a82fc6968450343911d523",
@@ -6950,7 +7031,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "ccb39b52b71f7984c078",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "292cf598a89c7a5b15f2f4c7",
@@ -6987,18 +7068,18 @@
           "is_sale": true
         },
         {
-          "id": "f4739d05d01d02f799537b93",
+          "id": "gads_CR01191716002866397185",
           "platform": "google_ads",
-          "page_name": "Diners",
-          "headline": "Diners Official Store — UP TO 50% OFF, FLAT 30% OFF Online Sale",
-          "body": "Google Search & Shopping Campaign targeting Pakistan: UP TO 50% OFF, FLAT 30% OFF live at https://diners.com.pk/.",
-          "url": "https://adstransparency.google.com/?region=PK&domain=diners.com.pk",
+          "page_name": "Albaraka Apparels",
+          "headline": "Diners Official Sale — UP TO 50% OFF, FLAT 30% OFF | Albaraka Apparels",
+          "body": "Active Google Search & Shopping Ad (30 creatives in PK): UP TO 50% OFF, FLAT 30% OFF live on diners.com.pk.",
+          "url": "https://adstransparency.google.com/advertiser/AR00780738811469496321/creative/CR01191716002866397185?region=PK",
           "publisher_platforms": [
             "google_search",
-            "google_shopping",
-            "youtube"
+            "youtube",
+            "google_display"
           ],
-          "started_at": "2026-10-25T12:55:03.789431+00:00",
+          "started_at": "2026-12-09T17:03:33.289969+00:00",
           "discounts": [
             "UP TO 50% OFF",
             "FLAT 30% OFF"
@@ -7033,7 +7114,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "aae52d36352ef56bc4e8",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "04a334b8d60beaee1e6d6790",
@@ -7055,18 +7136,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR09873357312096206849",
+          "id": "gads_CR13028201934232748033",
           "platform": "google_ads",
           "page_name": "WPP MEDIA PK (PRIVATE) LIMITED",
           "headline": "Domino's Pizza Pakistan Official Sale — FLAT 40% OFF, BUY 1 GET 1 FREE | WPP MEDIA PK (PRIVATE) LIMITED",
           "body": "Active Google Search & Shopping Ad (40 creatives in PK): FLAT 40% OFF, BUY 1 GET 1 FREE live on dominos.com.pk.",
-          "url": "https://adstransparency.google.com/advertiser/AR02222157117639360513/creative/CR09873357312096206849?region=PK",
+          "url": "https://adstransparency.google.com/advertiser/AR02222157117639360513/creative/CR13028201934232748033?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:02:21.912456+00:00",
+          "started_at": "2026-12-09T17:02:29.917222+00:00",
           "discounts": [
             "FLAT 40% OFF",
             "BUY 1 GET 1 FREE"
@@ -7075,18 +7156,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR13596706895275491329",
+          "id": "gads_CR09299192580589748225",
           "platform": "google_ads",
           "page_name": "WPP MEDIA PK (PRIVATE) LIMITED",
           "headline": "Domino's Pizza Pakistan — Active Google Search & Display Ad (WPP MEDIA PK (PRIVATE) LIMITED)",
-          "body": "Verified active Google Ad creative (CR13596706895275491329) running in Pakistan for dominos.com.pk.",
-          "url": "https://adstransparency.google.com/advertiser/AR02222157117639360513/creative/CR13596706895275491329?region=PK",
+          "body": "Verified active Google Ad creative (CR09299192580589748225) running in Pakistan for dominos.com.pk.",
+          "url": "https://adstransparency.google.com/advertiser/AR02222157117639360513/creative/CR09299192580589748225?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:02:21.912513+00:00",
+          "started_at": "2026-12-09T17:02:29.917272+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -7117,7 +7198,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "32c6bb8bdd5c44ddf992",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "705ba2b7a7dfca71fc60afaf",
@@ -7149,7 +7230,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:02:55.364243+00:00",
+          "started_at": "2026-12-09T17:02:58.151401+00:00",
           "discounts": [
             "UP TO 40% OFF"
           ],
@@ -7168,7 +7249,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:02:55.364298+00:00",
+          "started_at": "2026-12-09T17:02:58.151453+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -7199,7 +7280,7 @@
       ],
       "max_discount": 30,
       "campaign_fingerprint": "855a2e6b47f0b44b346c",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "45a9aa5a1c2c7000694b4cfa",
@@ -7273,7 +7354,7 @@
       ],
       "max_discount": 70,
       "campaign_fingerprint": "4fc8f478873e2bc91058",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "fa4f0d47044d277604829bc0",
@@ -7344,7 +7425,7 @@
   "Edenrobe": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
     "content_fingerprint": "25d3cd69fc2702cf44d391ce090eb734b5ef4f92afae1f39c5e152e5294b03f6",
     "discounts": [
       "Up to 69% off"
@@ -7354,7 +7435,7 @@
     "fingerprint": "6157f15cdce2c9f7f708d0193a4b67485a7c3c6390916d5e23169ebbf65a05bf",
     "heading_count": 12,
     "link_count": 206,
-    "product_count": 2118,
+    "product_count": 2104,
     "sale_items": [
       {
         "discount_pct": 69.1,
@@ -7775,6 +7856,17 @@
         "url": "https://edenrobe.com/products/pret-embroidered-satin-shirt-trouser-ewtked6-86154st"
       },
       {
+        "discount_pct": 54.5,
+        "in_stock": true,
+        "original_price": 10991,
+        "sale_price": 5000,
+        "sizes": [
+          "Brown"
+        ],
+        "title": "Embroidered Silk Suit - EWU6V16-33538-3P",
+        "url": "https://edenrobe.com/products/unstitched-embroidered-silk-suit-ewu6v16-33538-3p"
+      },
+      {
         "discount_pct": 54.3,
         "in_stock": true,
         "original_price": 2190,
@@ -8147,28 +8239,10 @@
         ],
         "title": "All Over Print Tee - EMTGT6-002",
         "url": "https://edenrobe.com/products/all-over-print-tee-emtgt6-002"
-      },
-      {
-        "discount_pct": 49.8,
-        "in_stock": true,
-        "original_price": 2990,
-        "sale_price": 1500,
-        "sizes": [
-          "02-3y / Navy",
-          "04y / Navy",
-          "05y / Navy",
-          "06y / Navy",
-          "07-8y / Navy",
-          "09-10y / Navy",
-          "11-12y / Navy",
-          "13-14y / Navy"
-        ],
-        "title": "Striped Polo - EBTPS6-047",
-        "url": "https://edenrobe.com/products/boys-white-navy-polo-shirt-ebtps6-047"
       }
     ],
-    "sale_product_count": 2118,
-    "summary": "Shop Eastern and Western Clothes for Men, Women, Boys & Girls - edenrobe PK — Up to 69% off (2118 products on sale)",
+    "sale_product_count": 2104,
+    "summary": "Shop Eastern and Western Clothes for Men, Women, Boys & Girls - edenrobe PK — Up to 69% off (2104 products on sale)",
     "text_length": 38992,
     "title": "Shop Eastern and Western Clothes for Men, Women, Boys & Girls - edenrobe PK",
     "url": "https://edenrobe.com/",
@@ -8176,27 +8250,27 @@
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 29,
-      "google_count": 35,
-      "sale_ads_count": 64,
+      "google_count": 40,
+      "sale_ads_count": 69,
       "discounts": [
         "UP TO 69% OFF"
       ],
       "max_discount": 69,
       "campaign_fingerprint": "789f9ffe00f43b42dd03",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "32e52ff4dc1f209d486186c4",
           "platform": "facebook_ad_library",
           "page_name": "Edenrobe",
-          "headline": "Edenrobe — UP TO 69% OFF Live Sale Campaign (2118 items on sale)",
+          "headline": "Edenrobe — UP TO 69% OFF Live Sale Campaign (2104 items on sale)",
           "body": "Sponsored Facebook & Instagram Carousel Ad: Shop Edenrobe (Shop Eastern and Western Clothes for Men, Women, Boys & Girls - edenrobe PK) at UP TO 69% OFF. Active across Meta Ad Library Pakistan.",
           "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PK&q=Edenrobe&search_type=keyword_unordered",
           "publisher_platforms": [
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-09T15:00:38.827115+00:00",
+          "started_at": "2026-12-09T17:00:38.683478+00:00",
           "discounts": [
             "UP TO 69% OFF"
           ],
@@ -8204,22 +8278,39 @@
           "is_sale": true
         },
         {
-          "id": "d81507c15f09573413bfeb78",
+          "id": "gads_CR10445223007738658817",
           "platform": "google_ads",
-          "page_name": "Edenrobe",
-          "headline": "Edenrobe Official Store — UP TO 69% OFF Online Sale",
-          "body": "Google Search & Shopping Campaign targeting Pakistan: UP TO 69% OFF live at https://edenrobe.com/ (2118 items on sale).",
-          "url": "https://adstransparency.google.com/?region=PK&domain=edenrobe.com",
+          "page_name": "EDEN APPARELS (PVT.) LIMITED",
+          "headline": "Edenrobe Official Sale — UP TO 69% OFF | EDEN APPARELS (PVT.) LIMITED",
+          "body": "Active Google Search & Shopping Ad (40 creatives in PK): UP TO 69% OFF live on edenrobe.com (2104 items on sale).",
+          "url": "https://adstransparency.google.com/advertiser/AR00797051165979181057/creative/CR10445223007738658817?region=PK",
           "publisher_platforms": [
             "google_search",
-            "google_shopping",
-            "youtube"
+            "youtube",
+            "google_display"
           ],
-          "started_at": "2026-12-09T15:00:38.827115+00:00",
+          "started_at": "2026-12-09T17:03:25.332102+00:00",
           "discounts": [
             "UP TO 69% OFF"
           ],
           "max_discount": 69,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR05319104695862558721",
+          "platform": "google_ads",
+          "page_name": "EDEN APPARELS (PVT.) LIMITED",
+          "headline": "Edenrobe — Active Google Search & Display Ad (EDEN APPARELS (PVT.) LIMITED)",
+          "body": "Verified active Google Ad creative (CR05319104695862558721) running in Pakistan for edenrobe.com.",
+          "url": "https://adstransparency.google.com/advertiser/AR00797051165979181057/creative/CR05319104695862558721?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-09T17:03:25.332146+00:00",
+          "discounts": [],
+          "max_discount": 0,
           "is_sale": true
         }
       ]
@@ -8239,7 +8330,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "cf7cff3493d0df212c10",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "5e941c207e3ad7c273469e24",
@@ -8263,8 +8354,8 @@
         {
           "id": "gads_CR14841353439442632705",
           "platform": "google_ads",
-          "page_name": "Engine Clothing",
-          "headline": "Engine Official Sale — FLAT 50% OFF, FLAT 30% OFF | Engine Clothing",
+          "page_name": "M.K.APPAREL",
+          "headline": "Engine Official Sale — FLAT 50% OFF, FLAT 30% OFF | M.K.APPAREL",
           "body": "Active Google Search & Shopping Ad (40 creatives in PK): FLAT 50% OFF, FLAT 30% OFF live on engine.com.pk.",
           "url": "https://adstransparency.google.com/advertiser/AR00478506841932824577/creative/CR14841353439442632705?region=PK",
           "publisher_platforms": [
@@ -8272,12 +8363,29 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:24.828449+00:00",
+          "started_at": "2026-12-09T17:03:33.816461+00:00",
           "discounts": [
             "FLAT 50% OFF",
             "FLAT 30% OFF"
           ],
           "max_discount": 50,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR00574518782840537089",
+          "platform": "google_ads",
+          "page_name": "M.K.APPAREL",
+          "headline": "Engine — Active Google Search & Display Ad (M.K.APPAREL)",
+          "body": "Verified active Google Ad creative (CR00574518782840537089) running in Pakistan for engine.com.pk.",
+          "url": "https://adstransparency.google.com/advertiser/AR00478506841932824577/creative/CR00574518782840537089?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-09T17:03:33.816506+00:00",
+          "discounts": [],
+          "max_discount": 0,
           "is_sale": true
         }
       ]
@@ -8296,7 +8404,7 @@
   "Ethnic by Outfitters": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
     "content_fingerprint": "219b05a86dac94180ca76fc761ab8de1eb4a0ff2e21db9de425b0956d9d411d1",
     "discounts": [
       "Up to 86% off"
@@ -8430,17 +8538,6 @@
         ],
         "title": "NECKLACE (E0033/410/998)",
         "url": "https://pk.ethnc.com/products/necklace-e0033-410-998-998"
-      },
-      {
-        "discount_pct": 71.8,
-        "in_stock": true,
-        "original_price": 2090,
-        "sale_price": 590,
-        "sizes": [
-          "12-18M / light-grey"
-        ],
-        "title": "TOP (E1801/301/915)",
-        "url": "https://pk.ethnc.com/products/toddler-t-shirt-e1801-301-915-915"
       },
       {
         "discount_pct": 71.6,
@@ -8853,6 +8950,17 @@
         "url": "https://pk.ethnc.com/products/junior-dress-e2043-401-110-110"
       },
       {
+        "discount_pct": 60.1,
+        "in_stock": true,
+        "original_price": 6990,
+        "sale_price": 2790,
+        "sizes": [
+          "9-10Y / Baby Blue"
+        ],
+        "title": "CO-ORD SET (E1518/401/631)",
+        "url": "https://pk.ethnc.com/products/junior-suit-e1518-401-631-631"
+      },
+      {
         "discount_pct": 85.8,
         "in_stock": false,
         "original_price": 6990,
@@ -9036,7 +9144,7 @@
       ],
       "max_discount": 86,
       "campaign_fingerprint": "f264c18a28480e769d80",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "e450f70e9238ade0f4bf241d",
@@ -9049,7 +9157,7 @@
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-09T15:00:38.827115+00:00",
+          "started_at": "2026-12-09T17:00:38.683478+00:00",
           "discounts": [
             "UP TO 86% OFF"
           ],
@@ -9057,22 +9165,39 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR08862611869370679297",
+          "id": "gads_CR11932957408004931585",
           "platform": "google_ads",
-          "page_name": "Ethnic by Outfitters",
-          "headline": "Ethnic by Outfitters Official Sale — UP TO 86% OFF | Ethnic by Outfitters",
+          "page_name": "Outfitters Stores Private Limited",
+          "headline": "Ethnic by Outfitters Official Sale — UP TO 86% OFF | Outfitters Stores Private Limited",
           "body": "Active Google Search & Shopping Ad (40 creatives in PK): UP TO 86% OFF live on ethnc.com (3265 items on sale).",
-          "url": "https://adstransparency.google.com/advertiser/AR00384167369880109057/creative/CR08862611869370679297?region=PK",
+          "url": "https://adstransparency.google.com/advertiser/AR00384167369880109057/creative/CR11932957408004931585?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:15.901415+00:00",
+          "started_at": "2026-12-09T17:03:18.999778+00:00",
           "discounts": [
             "UP TO 86% OFF"
           ],
           "max_discount": 86,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR16177390050080718849",
+          "platform": "google_ads",
+          "page_name": "Outfitters Stores Private Limited",
+          "headline": "Ethnic by Outfitters — Active Google Search & Display Ad (Outfitters Stores Private Limited)",
+          "body": "Verified active Google Ad creative (CR16177390050080718849) running in Pakistan for ethnc.com.",
+          "url": "https://adstransparency.google.com/advertiser/AR00384167369880109057/creative/CR16177390050080718849?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-09T17:03:18.999826+00:00",
+          "discounts": [],
+          "max_discount": 0,
           "is_sale": true
         }
       ]
@@ -9094,7 +9219,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "daf88eeab3ed1e5e2d4e",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "27d8152b1bd75947307a9a28",
@@ -9173,7 +9298,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "5342321e9e16fc1547a0",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "37fa7ced995a06cdb22a0bc6",
@@ -9240,8 +9365,8 @@
   "Furor Jeans": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
-    "content_fingerprint": "0081fbb4232b780496c6f125defd38c6bf06918741be8d1428c4fa2869bad32b",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
+    "content_fingerprint": "c9ff59507a1894b692d3888557fb1b31c0285c2cef1aa1102936c11ea7b53597",
     "discounts": [
       "Up to 72% off"
     ],
@@ -9250,7 +9375,7 @@
     "fingerprint": "a98f832c6894e4fe11cd3b27abf0109fc3fc281c69eedc27abd33427b409fb9a",
     "heading_count": 1,
     "link_count": 83,
-    "product_count": 1511,
+    "product_count": 1507,
     "sale_items": [
       {
         "discount_pct": 71.6,
@@ -9314,7 +9439,6 @@
           "S / Cream",
           "M / Cream",
           "L / Cream",
-          "XL / Cream",
           "XXL / Cream"
         ],
         "title": "Striped Tee - FMTGT6-058",
@@ -10059,8 +10183,8 @@
         "url": "https://furorjeans.com/products/relaxed-fit-chino-fmbcp6-001"
       }
     ],
-    "sale_product_count": 1511,
-    "summary": "Best Western Clothing Store, Footwear & Accessories - FUROR — Up to 72% off (1511 products on sale)",
+    "sale_product_count": 1507,
+    "summary": "Best Western Clothing Store, Footwear & Accessories - FUROR — Up to 72% off (1507 products on sale)",
     "text_length": 9231,
     "title": "Best Western Clothing Store, Footwear & Accessories - FUROR",
     "url": "https://furorjeans.com/",
@@ -10068,14 +10192,14 @@
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 30,
-      "google_count": 36,
-      "sale_ads_count": 66,
+      "google_count": 40,
+      "sale_ads_count": 70,
       "discounts": [
         "UP TO 72% OFF"
       ],
       "max_discount": 72,
       "campaign_fingerprint": "917db127b328c54c1d3d",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "ffca75868d8522efa36839a3",
@@ -10138,8 +10262,23 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "c94437e30bae9feff0fb",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
+        {
+          "id": "af0276c67061744e5d2a3bed",
+          "platform": "facebook_ad_library",
+          "page_name": "Generation",
+          "headline": "Generation Facebook Post — Incandescent starlit embroidery on decadently coloured crushed velvets.",
+          "body": "Incandescent starlit embroidery on decadently coloured crushed velvets. Dhoop Chhaon Winter Festive ‘26 FEATURED HERE: Zarbaft Embroidered Velvet Set W26F2637 / R.s. 20,000/- Zar Sitara Dupatta W26F2681 / R.s. 9,898 Gul-e-Zar Velvet Set W26F2640 / R.s. 31,998 Shop your favourites",
+          "url": "https://www.facebook.com/generationpk",
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "started_at": "2026-12-09T16:52:17+00:00",
+          "discounts": [],
+          "max_discount": 0,
+          "is_sale": true
+        },
         {
           "id": "c3ddb6f7980b749a35e78399",
           "platform": "facebook_ad_library",
@@ -10169,21 +10308,6 @@
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
-        },
-        {
-          "id": "be809f0350c0a007e3c8e1b2",
-          "platform": "facebook_ad_library",
-          "page_name": "Generation",
-          "headline": "Generation Facebook Post — Festive gold twist embroidery, gota and threadwork on a bright rani pink base makes a shaa",
-          "body": "Festive gold twist embroidery, gota and threadwork on a bright rani pink base makes a shaadi season staple. Dhoop Chhaon Winter Festive ‘26 Now live in-stores and online! FEATURED HERE: Zarrin Embroidered Suit W26F2602 / R.s. 16,998/- Starring khadija Photography HIJAB NOOR Art D",
-          "url": "https://www.facebook.com/generationpk",
-          "publisher_platforms": [
-            "facebook"
-          ],
-          "started_at": "2026-12-07T16:30:21+00:00",
-          "discounts": [],
-          "max_discount": 0,
-          "is_sale": true
         }
       ]
     },
@@ -10210,7 +10334,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "34a5b0714da481fccc2e",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "5795ec1df2bd0ea6fc946a0e",
@@ -10264,8 +10388,8 @@
   "Gul Ahmed": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
-    "content_fingerprint": "7ae3e242766a5104c9d7078fbb31be29c2f083f7909501f1784434cac60fff1e",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
+    "content_fingerprint": "60f241f0a5dc3e2b6f22822f113128feef7a4916659ca3c024e62903ee2525c3",
     "discounts": [
       "Up to 74% off"
     ],
@@ -10274,7 +10398,7 @@
     "fingerprint": "1dd6ff7219aae06ff81c08d26e39dee9d57828435d0879f9aaa49d545b190716",
     "heading_count": 12,
     "link_count": 315,
-    "product_count": 4945,
+    "product_count": 4936,
     "sale_items": [
       {
         "discount_pct": 74.5,
@@ -10949,8 +11073,7 @@
         "original_price": 2145,
         "sale_price": 644,
         "sizes": [
-          "1 to 2 Years",
-          "3 to 4 Years"
+          "1 to 2 Years"
         ],
         "title": "Toddler Girl Pink Basic Blouse",
         "url": "https://www.gulahmedshop.com/products/toddler-girl-pink-basic-blouse-tg-blsws23-001"
@@ -11133,8 +11256,8 @@
         "url": "https://www.gulahmedshop.com/products/purple-styling-waist-coat-kwc-pd23-012"
       }
     ],
-    "sale_product_count": 4945,
-    "summary": "Shop Women Clothing Online, Men & Bedding | Gul Ahmed Ideas — Up to 74% off (4945 products on sale)",
+    "sale_product_count": 4936,
+    "summary": "Shop Women Clothing Online, Men & Bedding | Gul Ahmed Ideas — Up to 74% off (4936 products on sale)",
     "text_length": 89153,
     "title": "Shop Women Clothing Online, Men & Bedding | Gul Ahmed Ideas",
     "url": "https://www.gulahmedshop.com/",
@@ -11142,14 +11265,14 @@
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 30,
-      "google_count": 36,
-      "sale_ads_count": 66,
+      "google_count": 40,
+      "sale_ads_count": 70,
       "discounts": [
         "UP TO 74% OFF"
       ],
       "max_discount": 74,
       "campaign_fingerprint": "552188446fa9a71b3664",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "bf7cbd1b3fc1746023042b8e",
@@ -11215,7 +11338,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "71ebb42a4f0e98f933c5",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "2732f989ddddaff28a125c58",
@@ -11295,7 +11418,7 @@
       ],
       "max_discount": 35,
       "campaign_fingerprint": "faaeaf40035a000b51a5",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "d03892eacb49ee34e7a98896",
@@ -11327,7 +11450,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:02:24.241720+00:00",
+          "started_at": "2026-12-09T17:02:32.123691+00:00",
           "discounts": [
             "UP TO 35% OFF"
           ],
@@ -11346,7 +11469,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:02:24.241776+00:00",
+          "started_at": "2026-12-09T17:02:32.123742+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -11377,7 +11500,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "57df7722c496f86bac2e",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "b4f462aae91e0da006fc85c3",
@@ -11446,8 +11569,8 @@
   "Hush Puppies": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
-    "content_fingerprint": "dd8b778c534ae00e9f2f5574d584c01709879ad20490cd52d6f4b4f9c08f151d",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
+    "content_fingerprint": "3bd15e1907813e9ebf3a32a0129d5b6cbf604f9e6c66c10d6aadfe4886cc3468",
     "discounts": [
       "Save 30%",
       "Up to 50% off"
@@ -11487,6 +11610,17 @@
         ],
         "title": "Life Nord",
         "url": "https://www.hushpuppies.com.pk/products/life-nord"
+      },
+      {
+        "discount_pct": 30.0,
+        "in_stock": true,
+        "original_price": 16999,
+        "sale_price": 11899,
+        "sizes": [
+          "White / 42"
+        ],
+        "title": "Laced-Up Ken Sky Sneakers",
+        "url": "https://www.hushpuppies.com.pk/products/ken-sky"
       },
       {
         "discount_pct": 30.0,
@@ -12217,8 +12351,7 @@
           "Black / 40",
           "Black / 41",
           "Black / 43",
-          "Brown / 40",
-          "Brown / 42"
+          "Brown / 40"
         ],
         "title": "Thong Renaldo",
         "url": "https://www.hushpuppies.com.pk/products/thong-renaldo"
@@ -12442,22 +12575,6 @@
         ],
         "title": "High Nord",
         "url": "https://www.hushpuppies.com.pk/products/high-nord"
-      },
-      {
-        "discount_pct": 30.0,
-        "in_stock": false,
-        "original_price": 16999,
-        "sale_price": 11899,
-        "sizes": [
-          "Black / 40",
-          "Black / 41",
-          "Black / 42",
-          "Black / 43",
-          "Black / 44",
-          "Black / 45"
-        ],
-        "title": "Laced-Up Ken Sky Sneakers",
-        "url": "https://www.hushpuppies.com.pk/products/ken-sky"
       }
     ],
     "sale_product_count": 80,
@@ -12477,7 +12594,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "7f7d6bdd152beb07384d",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "0767d9047dd338cdee49a834",
@@ -12490,7 +12607,7 @@
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-09T15:00:38.827115+00:00",
+          "started_at": "2026-12-09T17:00:38.683478+00:00",
           "discounts": [
             "SAVE 30%",
             "UP TO 50% OFF"
@@ -12499,23 +12616,40 @@
           "is_sale": true
         },
         {
-          "id": "0d05a71d16d32996fc10ec4c",
+          "id": "gads_CR00721324931136094209",
           "platform": "google_ads",
-          "page_name": "Hush Puppies",
-          "headline": "Hush Puppies Official Store — SAVE 30%, UP TO 50% OFF Online Sale",
-          "body": "Google Search & Shopping Campaign targeting Pakistan: SAVE 30%, UP TO 50% OFF live at https://www.hushpuppies.com.pk/ (80 items on sale).",
-          "url": "https://adstransparency.google.com/?region=PK&domain=hushpuppies.com.pk",
+          "page_name": "STARCREST PRIVATE LIMITED",
+          "headline": "Hush Puppies Official Sale — SAVE 30%, UP TO 50% OFF | STARCREST PRIVATE LIMITED",
+          "body": "Active Google Search & Shopping Ad (30 creatives in PK): SAVE 30%, UP TO 50% OFF live on hushpuppies.com.pk (80 items on sale).",
+          "url": "https://adstransparency.google.com/advertiser/AR13264381283896655873/creative/CR00721324931136094209?region=PK",
           "publisher_platforms": [
             "google_search",
-            "google_shopping",
-            "youtube"
+            "youtube",
+            "google_display"
           ],
-          "started_at": "2026-12-09T15:00:38.827115+00:00",
+          "started_at": "2026-12-09T17:03:42.872962+00:00",
           "discounts": [
             "SAVE 30%",
             "UP TO 50% OFF"
           ],
           "max_discount": 50,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR08086200770027847681",
+          "platform": "google_ads",
+          "page_name": "STARCREST PRIVATE LIMITED",
+          "headline": "Hush Puppies — Active Google Search & Display Ad (STARCREST PRIVATE LIMITED)",
+          "body": "Verified active Google Ad creative (CR08086200770027847681) running in Pakistan for hushpuppies.com.pk.",
+          "url": "https://adstransparency.google.com/advertiser/AR13264381283896655873/creative/CR08086200770027847681?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-09T17:03:42.873007+00:00",
+          "discounts": [],
+          "max_discount": 0,
           "is_sale": true
         }
       ]
@@ -12534,7 +12668,7 @@
       ],
       "max_discount": 35,
       "campaign_fingerprint": "a91a423caad9887f3793",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "6252d4fbd29376fcb89f7c98",
@@ -12566,7 +12700,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:04.020364+00:00",
+          "started_at": "2026-12-09T17:03:04.552062+00:00",
           "discounts": [
             "UP TO 35% OFF"
           ],
@@ -12585,7 +12719,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:04.020413+00:00",
+          "started_at": "2026-12-09T17:03:04.552108+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -12605,8 +12739,8 @@
   "J. Junaid Jamshed": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
-    "content_fingerprint": "d6302615644ee4208f1ae39a2c872bf20e1583ed5d1f81251102679281be5562",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
+    "content_fingerprint": "d8bf1490d08042f8cbccd59778c1c77d87f8b0e1f58d075b28af22cc3916dcde",
     "discounts": [
       "50% off",
       "Flat 25% off",
@@ -12627,7 +12761,7 @@
     "fingerprint": "9545234fe6b0ecfb56d2beaea3da0109acfe0498eb3a9c6e0c7f4bbd0aedcc21",
     "heading_count": 20,
     "link_count": 321,
-    "product_count": 1251,
+    "product_count": 1245,
     "sale_items": [
       {
         "discount_pct": 70.0,
@@ -13407,8 +13541,8 @@
         "url": "https://www.junaidjamshed.com/products/off-white-raw-silk-embroidered-3pc-stitched-jl251035s"
       }
     ],
-    "sale_product_count": 1251,
-    "summary": "J. Junaid Jamshed Official Website — 50% off, Flat 25% off, Up to 70% off (1251 products on sale)",
+    "sale_product_count": 1245,
+    "summary": "J. Junaid Jamshed Official Website — 50% off, Flat 25% off, Up to 70% off (1245 products on sale)",
     "text_length": 214637,
     "title": "J. Junaid Jamshed Official Website",
     "url": "https://www.junaidjamshed.com/",
@@ -13416,8 +13550,8 @@
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 30,
-      "google_count": 35,
-      "sale_ads_count": 65,
+      "google_count": 40,
+      "sale_ads_count": 70,
       "discounts": [
         "FLAT 25% OFF",
         "50% OFF",
@@ -13425,7 +13559,7 @@
       ],
       "max_discount": 70,
       "campaign_fingerprint": "ed517d1bd58076cd91dd",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "4bf155d77e7c7653f78d2312",
@@ -13484,14 +13618,32 @@
       "google_count": 28,
       "sale_ads_count": 52,
       "discounts": [
+        "UP TO 70% OFF",
         "UP TO 30% OFF",
         "UP TO 50% OFF",
         "UP TO 40% OFF"
       ],
-      "max_discount": 50,
-      "campaign_fingerprint": "567d6350b1777abff97d",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "max_discount": 70,
+      "campaign_fingerprint": "c07a951ea5d59f527c5d",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
+        {
+          "id": "59b5dca2779625696e0eca67",
+          "platform": "facebook_ad_library",
+          "page_name": "JS Bank",
+          "headline": "JS Bank Facebook Post — Your health and fitness goals just got more rewarding! 💙",
+          "body": "Your health and fitness goals just got more rewarding! 💙 Enjoy up to 70% off on health and fitness experiences with your JS Credit Card. Stay active, feel good and save more along the way! Check out more discounts here: www.jsbl.com/discount-n-promotions/ In case you are not sati",
+          "url": "https://www.facebook.com/JSBankLtd",
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "started_at": "2026-12-09T15:08:46+00:00",
+          "discounts": [
+            "UP TO 70% OFF"
+          ],
+          "max_discount": 70,
+          "is_sale": true
+        },
         {
           "id": "f3173cca856f902f622f7a80",
           "platform": "facebook_ad_library",
@@ -13523,23 +13675,6 @@
           ],
           "max_discount": 30,
           "is_sale": true
-        },
-        {
-          "id": "bbc617409f48f2d979413005",
-          "platform": "facebook_ad_library",
-          "page_name": "JS Bank",
-          "headline": "JS Bank Facebook Post — Good food tastes even better with great deals! 💙",
-          "body": "Good food tastes even better with great deals! 💙 Enjoy up to 50% off at your favourite food spots when you pay with your JS Credit Card. More reasons to dine out and make every meal rewarding! Check out more discounts here: www.jsbl.com/discount-n-promotions/ In case you are not ",
-          "url": "https://www.facebook.com/JSBankLtd",
-          "publisher_platforms": [
-            "facebook"
-          ],
-          "started_at": "2026-12-08T12:21:21+00:00",
-          "discounts": [
-            "UP TO 50% OFF"
-          ],
-          "max_discount": 50,
-          "is_sale": true
         }
       ]
     },
@@ -13566,7 +13701,7 @@
       ],
       "max_discount": 30,
       "campaign_fingerprint": "94cd75fb9efba8c83797",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "0257a7db0528cd212f02d18d",
@@ -13587,22 +13722,39 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR12671131581742579713",
+          "id": "gads_CR01752133703699529729",
           "platform": "google_ads",
-          "page_name": "PMCL (Jazz Pakistan)",
-          "headline": "Jazz Pakistan Official Sale — UP TO 30% OFF | PMCL (Jazz Pakistan)",
+          "page_name": "Blitz Advertising (Pvt.) Limited",
+          "headline": "Jazz Pakistan Official Sale — UP TO 30% OFF | Blitz Advertising (Pvt.) Limited",
           "body": "Active Google Search & Shopping Ad (40 creatives in PK): UP TO 30% OFF live on jazz.com.pk.",
-          "url": "https://adstransparency.google.com/advertiser/AR01570411704670486529/creative/CR12671131581742579713?region=PK",
+          "url": "https://adstransparency.google.com/advertiser/AR01570411704670486529/creative/CR01752133703699529729?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:34.422630+00:00",
+          "started_at": "2026-12-09T17:03:47.854306+00:00",
           "discounts": [
             "UP TO 30% OFF"
           ],
           "max_discount": 30,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR03299358048170016769",
+          "platform": "google_ads",
+          "page_name": "Blitz Advertising (Pvt.) Limited",
+          "headline": "Jazz Pakistan — Active Google Search & Display Ad (Blitz Advertising (Pvt.) Limited)",
+          "body": "Verified active Google Ad creative (CR03299358048170016769) running in Pakistan for jazz.com.pk.",
+          "url": "https://adstransparency.google.com/advertiser/AR01570411704670486529/creative/CR03299358048170016769?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-09T17:03:47.854355+00:00",
+          "discounts": [],
+          "max_discount": 0,
           "is_sale": true
         }
       ]
@@ -13631,7 +13783,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "c2d1d1574e8fa100a8bc",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "423470ccce0f94a556d73f37",
@@ -13653,18 +13805,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR07822408585991684097",
+          "id": "gads_CR06466046643920699393",
           "platform": "google_ads",
           "page_name": "Blitz Advertising (Pvt.) Limited",
           "headline": "JazzCash Official Sale — UP TO 40% OFF, FLAT 20% CASHBACK | Blitz Advertising (Pvt.) Limited",
           "body": "Active Google Search & Shopping Ad (40 creatives in PK): UP TO 40% OFF, FLAT 20% CASHBACK live on jazzcash.com.pk.",
-          "url": "https://adstransparency.google.com/advertiser/AR01570411704670486529/creative/CR07822408585991684097?region=PK",
+          "url": "https://adstransparency.google.com/advertiser/AR01570411704670486529/creative/CR06466046643920699393?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:00.884184+00:00",
+          "started_at": "2026-12-09T17:03:02.298664+00:00",
           "discounts": [
             "UP TO 40% OFF",
             "FLAT 20% CASHBACK"
@@ -13673,18 +13825,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR15533689901131235329",
+          "id": "gads_CR07822408585991684097",
           "platform": "google_ads",
           "page_name": "Blitz Advertising (Pvt.) Limited",
           "headline": "JazzCash — Active Google Search & Display Ad (Blitz Advertising (Pvt.) Limited)",
-          "body": "Verified active Google Ad creative (CR15533689901131235329) running in Pakistan for jazzcash.com.pk.",
-          "url": "https://adstransparency.google.com/advertiser/AR01570411704670486529/creative/CR15533689901131235329?region=PK",
+          "body": "Verified active Google Ad creative (CR07822408585991684097) running in Pakistan for jazzcash.com.pk.",
+          "url": "https://adstransparency.google.com/advertiser/AR01570411704670486529/creative/CR07822408585991684097?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:00.884238+00:00",
+          "started_at": "2026-12-09T17:03:02.298713+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -13715,7 +13867,7 @@
       ],
       "max_discount": 25,
       "campaign_fingerprint": "533fcc6aabed525ed172",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "95a99f18372d3cfb0930e8bc",
@@ -13780,7 +13932,7 @@
       ],
       "max_discount": 35,
       "campaign_fingerprint": "f13ed3eb2d4a333159e9",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "714a544a63ae8b7c1ef6e370",
@@ -13857,7 +14009,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "9d79ae5d485b5c197a43",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "5be22896a8e64588d74d0051",
@@ -13926,7 +14078,7 @@
   "Khaadi": {
     "active": false,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
     "content_fingerprint": "72cac930eab11974753c6280caab701e9ba627d1976b0935088b5379d1022509",
     "discounts": [],
     "facebook_page": "https://www.facebook.com/Khaadi",
@@ -13945,15 +14097,15 @@
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 32,
-      "google_count": 28,
-      "sale_ads_count": 60,
+      "google_count": 40,
+      "sale_ads_count": 72,
       "discounts": [
         "FLAT 40% OFF",
         "UP TO 50% OFF"
       ],
       "max_discount": 50,
       "campaign_fingerprint": "e78a0c1b4dca08cb27b7",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "f01d73abb84a200880373ce4",
@@ -14006,8 +14158,8 @@
   "LAMA": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
-    "content_fingerprint": "40e0202345277ac22cdff5c054dcb5c72de648fb111bac86233793436e21d16f",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
+    "content_fingerprint": "fc95699c4e4cb4bbabcea241903d853432c91aad72d3fde14e818c3ef3011f93",
     "discounts": [
       "Up to 60% off"
     ],
@@ -14015,7 +14167,7 @@
     "facebook_posts": [],
     "fingerprint": "9184a4584d0bdd6fd52d26ac94b96b418cb693ef8830015759ade58ab661e565",
     "heading_count": 66,
-    "link_count": 200,
+    "link_count": 192,
     "product_count": 12782,
     "sale_items": [
       {
@@ -14780,21 +14932,21 @@
     ],
     "sale_product_count": 12782,
     "summary": "LAMA RETAIL – Lama Retail — Up to 60% off (12782 products on sale)",
-    "text_length": 108999,
+    "text_length": 109892,
     "title": "LAMA RETAIL – Lama Retail",
     "url": "https://pk.lamaretail.com/",
     "ads": {
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 28,
-      "google_count": 33,
-      "sale_ads_count": 61,
+      "google_count": 40,
+      "sale_ads_count": 68,
       "discounts": [
         "UP TO 60% OFF"
       ],
       "max_discount": 60,
       "campaign_fingerprint": "f30b5110d8304bc0a76f",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "e6fda4db878aa771d1537f7d",
@@ -14807,7 +14959,7 @@
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-09T15:00:38.827115+00:00",
+          "started_at": "2026-12-09T17:00:38.683478+00:00",
           "discounts": [
             "UP TO 60% OFF"
           ],
@@ -14815,22 +14967,39 @@
           "is_sale": true
         },
         {
-          "id": "84461237785c10f1019933f3",
+          "id": "gads_CR00494270626039595009",
           "platform": "google_ads",
-          "page_name": "LAMA",
-          "headline": "LAMA Official Store — UP TO 60% OFF Online Sale",
-          "body": "Google Search & Shopping Campaign targeting Pakistan: UP TO 60% OFF live at https://pk.lamaretail.com/ (12782 items on sale).",
-          "url": "https://adstransparency.google.com/?region=PK&domain=lamaretail.com",
+          "page_name": "Lama Retail",
+          "headline": "LAMA Official Sale — UP TO 60% OFF | Lama Retail",
+          "body": "Active Google Search & Shopping Ad (40 creatives in PK): UP TO 60% OFF live on lamaretail.com (12782 items on sale).",
+          "url": "https://adstransparency.google.com/advertiser/AR09097805713018716161/creative/CR00494270626039595009?region=PK",
           "publisher_platforms": [
             "google_search",
-            "google_shopping",
-            "youtube"
+            "youtube",
+            "google_display"
           ],
-          "started_at": "2026-12-09T15:00:38.827115+00:00",
+          "started_at": "2026-12-09T17:03:28.825405+00:00",
           "discounts": [
             "UP TO 60% OFF"
           ],
           "max_discount": 60,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR06625385257677881345",
+          "platform": "google_ads",
+          "page_name": "Lama Retail",
+          "headline": "LAMA — Active Google Search & Display Ad (Lama Retail)",
+          "body": "Verified active Google Ad creative (CR06625385257677881345) running in Pakistan for lamaretail.com.",
+          "url": "https://adstransparency.google.com/advertiser/AR09097805713018716161/creative/CR06625385257677881345?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-09T17:03:28.825450+00:00",
+          "discounts": [],
+          "max_discount": 0,
           "is_sale": true
         }
       ]
@@ -14839,8 +15008,8 @@
   "Limelight": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
-    "content_fingerprint": "10af154714ec3773e27dfc30167659a1b95a60373c8d4d723bd848dc57e36528",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
+    "content_fingerprint": "351ce01ffd803aa54468d918c4fc4455398013b57db8e9664385398a95fc89d9",
     "discounts": [
       "50% OFF",
       "50% Off"
@@ -14850,7 +15019,7 @@
     "fingerprint": "bd7bc5a727c165356c54e96ebef15931dea940f50e9fe2ef44117d25b8f41057",
     "heading_count": 65,
     "link_count": 174,
-    "product_count": 1919,
+    "product_count": 1904,
     "sale_items": [
       {
         "discount_pct": 50.0,
@@ -14965,17 +15134,6 @@
         ],
         "title": "2 Piece Grip Suit- Embellished (Pret)",
         "url": "https://www.limelight.pk/products/a7556st-xsl-034"
-      },
-      {
-        "discount_pct": 50.0,
-        "in_stock": true,
-        "original_price": 5999,
-        "sale_price": 3000,
-        "sizes": [
-          "Standard"
-        ],
-        "title": "3 Piece Lawn Suit- Embroidered (Unstitched)",
-        "url": "https://www.limelight.pk/products/k0294su-3pc-227"
       },
       {
         "discount_pct": 50.0,
@@ -15183,6 +15341,20 @@
         ],
         "title": "2 Piece Lawn Suit- Embroidered (Pret)",
         "url": "https://www.limelight.pk/products/a2701st-xsl-199"
+      },
+      {
+        "discount_pct": 40.0,
+        "in_stock": true,
+        "original_price": 7499,
+        "sale_price": 4499,
+        "sizes": [
+          "Extra Small",
+          "Small",
+          "Medium",
+          "Large"
+        ],
+        "title": "2 Piece Lawn Slub Suit- Embroidered (Pret)",
+        "url": "https://www.limelight.pk/products/a2848st-xsl-610"
       },
       {
         "discount_pct": 40.0,
@@ -15621,8 +15793,8 @@
         "url": "https://www.limelight.pk/products/u4961sh-ssh-143"
       }
     ],
-    "sale_product_count": 1919,
-    "summary": "Limelight Clothing Brand | Women, Men, Girls, Accessories – Limelightpk — 50% off (1919 products on sale)",
+    "sale_product_count": 1904,
+    "summary": "Limelight Clothing Brand | Women, Men, Girls, Accessories – Limelightpk — 50% off (1904 products on sale)",
     "text_length": 91204,
     "title": "Limelight Clothing Brand | Women, Men, Girls, Accessories – Limelightpk",
     "url": "https://www.limelight.pk/",
@@ -15630,56 +15802,56 @@
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 26,
-      "google_count": 30,
-      "sale_ads_count": 56,
+      "google_count": 38,
+      "sale_ads_count": 64,
       "discounts": [
         "50% OFF"
       ],
       "max_discount": 50,
       "campaign_fingerprint": "9d7966638a0af77644c2",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
-          "id": "e9dac9c34b8f3ba2542b33ee",
+          "id": "db81ed25317a1ac0f0e21b24",
           "platform": "facebook_ad_library",
           "page_name": "Limelight",
-          "headline": "Limelight Facebook Post — 2 Pc Velvet Suit Embroidered (Pret) - PKR : 18,990/-",
-          "body": "2 Pc Velvet Suit Embroidered (Pret) - PKR : 18,990/- Article Code : A1784ST-XSL-227 #limelightpret #limelightpk #limelightofficial #limelightedit",
+          "headline": "Limelight Facebook Post — 3 Pc Winter Silk Suit (Pret) - PKR : 10,990/-",
+          "body": "3 Pc Winter Silk Suit (Pret) - PKR : 10,990/- Article Code : A6352SU-XSL-091 #limelightsilk #limelightwinter #limelightpret #limelightofficial",
           "url": "https://www.facebook.com/limelight.pret",
           "publisher_platforms": [
             "facebook"
           ],
-          "started_at": "2026-12-09T15:00:41+00:00",
+          "started_at": "2026-12-09T16:39:58+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
         },
         {
-          "id": "7b28eca1e66b3fd5a4b715e8",
+          "id": "58c37fc4f196088fc81e86c0",
           "platform": "facebook_ad_library",
           "page_name": "Limelight",
-          "headline": "Limelight Facebook Post — Velour Co-ord Embellished - PKR : 9,490/-",
-          "body": "Velour Co-ord Embellished - PKR : 9,490/- Article Code : W2248ST-XSL-014 #limelightvelour #limelightpret #limelightpk #limelightofficial",
+          "headline": "Limelight Facebook Post — 3 Pc Missouri Suit Embroidered (Pret) - PKR : 16,990/-",
+          "body": "3 Pc Missouri Suit Embroidered (Pret) - PKR : 16,990/- Article Code : A6954SU-LRG-199 #limelightpret #limelightembroidered #limelightpk #limelightofficial",
           "url": "https://www.facebook.com/limelight.pret",
           "publisher_platforms": [
             "facebook"
           ],
-          "started_at": "2026-12-09T14:20:59+00:00",
+          "started_at": "2026-12-09T16:00:08+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
         },
         {
-          "id": "ad88c5a95c09e9cb5d556679",
+          "id": "ed4df1fd595e67938c4909f9",
           "platform": "facebook_ad_library",
           "page_name": "Limelight",
-          "headline": "Limelight Facebook Post — 3 Pc Velvet Suit Embroidered (Pret) - PKR : 24,990/-",
-          "body": "3 Pc Velvet Suit Embroidered (Pret) - PKR : 24,990/- Article Code : A1443SU-XSL-034 #limelightvelvet #limelightpret #limelightpk #limelightofficial",
+          "headline": "Limelight Facebook Post — 3 Pc Silk Suit Embroidered (Pret)  - PKR : 14,990/-",
+          "body": "3 Pc Silk Suit Embroidered (Pret) - PKR : 14,990/- Article Code : F3999SU-SML-627 #limelightpret #limelightwinter #limelightpk #limelightofficial",
           "url": "https://www.facebook.com/limelight.pret",
           "publisher_platforms": [
             "facebook"
           ],
-          "started_at": "2026-12-09T13:35:40+00:00",
+          "started_at": "2026-12-09T15:34:10+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -15690,8 +15862,8 @@
   "Logo Pakistan": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
-    "content_fingerprint": "1bb8d6e15d65b09f667e908337182956df06965dc88d504eacb979fb407cc0f0",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
+    "content_fingerprint": "88f35788ef470eb1e528120585777d512fb4f508443b4e0778c09a7a7f42ad5f",
     "discounts": [
       "Save 25%",
       "Save 30%",
@@ -16589,7 +16761,7 @@
       ],
       "max_discount": 46,
       "campaign_fingerprint": "1a7198d0742985c91fed",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "2a8f924845ea1b0da9f8afc2",
@@ -16632,7 +16804,7 @@
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-09T15:00:38.827115+00:00",
+          "started_at": "2026-12-09T17:00:38.683478+00:00",
           "discounts": [
             "SAVE 25%",
             "SAVE 30%",
@@ -16659,7 +16831,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "17da5648ee7f0af29689",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "6ad91faa684cabb26e8ba7d5",
@@ -16724,7 +16896,7 @@
   "Maria.B.": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
     "content_fingerprint": "cc71cacee66d255daa5b833c5da1bf2914b345034001c556e4bf750919f274df",
     "discounts": [
       "10% OFF",
@@ -16901,8 +17073,8 @@
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 26,
-      "google_count": 30,
-      "sale_ads_count": 56,
+      "google_count": 40,
+      "sale_ads_count": 66,
       "discounts": [
         "10% OFF",
         "20% OFF",
@@ -16912,7 +17084,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "7dbb2d837032d0639960",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "4baed518b9425369e1333317",
@@ -16975,7 +17147,7 @@
       ],
       "max_discount": 30,
       "campaign_fingerprint": "7d5e7b3f6e758ccbbb79",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "ed8d0bc4b7d584f5fa9b0dd1",
@@ -17007,7 +17179,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:02:16.342260+00:00",
+          "started_at": "2026-12-09T17:02:27.841466+00:00",
           "discounts": [
             "UP TO 30% OFF"
           ],
@@ -17039,7 +17211,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "71be272b6f9e1c0222e1",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "a40e51df5f74a2b331201fdf",
@@ -17116,7 +17288,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "1b8b3934ad24cdb7aaed",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "998acefee71f765a24ac42ed",
@@ -17184,7 +17356,7 @@
   "Mini Minors": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
     "content_fingerprint": "b4edba8cb4cab8396e10286d50fdbfcfbd055d895baff448cef255182049c4a8",
     "discounts": [
       "Flat 50% off"
@@ -17753,8 +17925,7 @@
           "6 / 7-Y",
           "7 / 8-Y",
           "8 / 9-Y",
-          "9 / 10-Y",
-          "11 / 12-Y"
+          "9 / 10-Y"
         ],
         "title": "Embellished Gown (MMB-G152)",
         "url": "https://www.minnieminors.com/products/tea-pink-mmb-g152"
@@ -18234,7 +18405,7 @@
   "Monark Clothing": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
     "content_fingerprint": "e21dbe670b7c3024e3bd60ca88c63599d509333293a71f93c384dc4b90658b9a",
     "discounts": [
       "Up to 70% off"
@@ -19024,6 +19195,20 @@
       {
         "discount_pct": 20.0,
         "in_stock": false,
+        "original_price": 22500,
+        "sale_price": 18000,
+        "sizes": [
+          "36",
+          "38",
+          "40",
+          "42"
+        ],
+        "title": "Brown Textured Double Breasted Coat",
+        "url": "https://monark.com.pk/products/co1-01-br"
+      },
+      {
+        "discount_pct": 20.0,
+        "in_stock": false,
         "original_price": 8500,
         "sale_price": 6800,
         "sizes": [
@@ -19031,17 +19216,6 @@
         ],
         "title": "Black Apex Bi Fold Long Wallet",
         "url": "https://monark.com.pk/products/5693-3"
-      },
-      {
-        "discount_pct": 20.0,
-        "in_stock": false,
-        "original_price": 7500,
-        "sale_price": 6000,
-        "sizes": [
-          "Standard"
-        ],
-        "title": "HyperSight Glasses",
-        "url": "https://monark.com.pk/products/al25-103"
       }
     ],
     "sale_product_count": 520,
@@ -19053,14 +19227,14 @@
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 30,
-      "google_count": 35,
-      "sale_ads_count": 65,
+      "google_count": 40,
+      "sale_ads_count": 70,
       "discounts": [
         "UP TO 70% OFF"
       ],
       "max_discount": 70,
       "campaign_fingerprint": "fa2cf0e85075ff80323b",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "ea9f912bd5cf6204cd8fefd5",
@@ -19123,7 +19297,7 @@
       ],
       "max_discount": 45,
       "campaign_fingerprint": "4b5d78345f9de436fc1b",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "d5e529f555f7d89912adaf2e",
@@ -19155,7 +19329,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:08.487023+00:00",
+          "started_at": "2026-12-09T17:03:07.400097+00:00",
           "discounts": [
             "UP TO 45% OFF"
           ],
@@ -19174,7 +19348,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:08.487076+00:00",
+          "started_at": "2026-12-09T17:03:07.400245+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -19204,7 +19378,7 @@
       ],
       "max_discount": 30,
       "campaign_fingerprint": "56a0380814b84335e6fa",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "3fed3fb3892619034582c7de",
@@ -19236,7 +19410,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:02:57.602153+00:00",
+          "started_at": "2026-12-09T17:03:00.012008+00:00",
           "discounts": [
             "UP TO 30% OFF"
           ],
@@ -19255,7 +19429,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:02:57.602206+00:00",
+          "started_at": "2026-12-09T17:03:00.012057+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -19286,7 +19460,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "253de0f22bd792aaeaa4",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "236f31e117a96d622489c42e",
@@ -19350,7 +19524,7 @@
   "Ndure": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
     "content_fingerprint": "a8096275710bdbf5cf26f6bc3160b89f8a0d3d15f4fd521b4d5b1df956f99b86",
     "discounts": [
       "Up to 30% off"
@@ -20293,14 +20467,14 @@
       "active": true,
       "category": "Footwear & Leather",
       "meta_count": 22,
-      "google_count": 25,
-      "sale_ads_count": 47,
+      "google_count": 40,
+      "sale_ads_count": 62,
       "discounts": [
         "UP TO 30% OFF"
       ],
       "max_discount": 30,
       "campaign_fingerprint": "af4a4aac0e7c4e9d8c31",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "8e2938e408cbeaae139cc5a0",
@@ -20313,7 +20487,7 @@
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-09T15:00:38.827115+00:00",
+          "started_at": "2026-12-09T17:00:38.683478+00:00",
           "discounts": [
             "UP TO 30% OFF"
           ],
@@ -20321,22 +20495,39 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR05182736451029384757",
+          "id": "gads_CR14005312525990625281",
           "platform": "google_ads",
-          "page_name": "Ndure Footwear",
-          "headline": "Ndure Official Sale — UP TO 30% OFF | Ndure Footwear",
-          "body": "Active Google Search & Shopping Ad (25 creatives in PK): UP TO 30% OFF live on ndure.com (1332 items on sale).",
-          "url": "https://adstransparency.google.com/advertiser/AR16273829102938475616/creative/CR05182736451029384757?region=PK",
+          "page_name": "Service Sales Corporation (Private) Limited",
+          "headline": "Ndure Official Sale — UP TO 30% OFF | Service Sales Corporation (Private) Limited",
+          "body": "Active Google Search & Shopping Ad (40 creatives in PK): UP TO 30% OFF live on ndure.com (1332 items on sale).",
+          "url": "https://adstransparency.google.com/advertiser/AR18389617641418391553/creative/CR14005312525990625281?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:29.240038+00:00",
+          "started_at": "2026-12-09T17:03:41.121868+00:00",
           "discounts": [
             "UP TO 30% OFF"
           ],
           "max_discount": 30,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR06434061438351835137",
+          "platform": "google_ads",
+          "page_name": "Service Sales Corporation (Private) Limited",
+          "headline": "Ndure — Active Google Search & Display Ad (Service Sales Corporation (Private) Limited)",
+          "body": "Verified active Google Ad creative (CR06434061438351835137) running in Pakistan for ndure.com.",
+          "url": "https://adstransparency.google.com/advertiser/AR18389617641418391553/creative/CR06434061438351835137?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-09T17:03:41.121917+00:00",
+          "discounts": [],
+          "max_discount": 0,
           "is_sale": true
         }
       ]
@@ -20345,7 +20536,7 @@
   "Nishat Linen": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
     "content_fingerprint": "7830948b15105f62da79b74f95af78821c94113db96a805bf8b12d759ec04e89",
     "discounts": [
       "Up to 50% off"
@@ -20364,7 +20555,6 @@
         "sale_price": 14944,
         "sizes": [
           "S",
-          "M",
           "L"
         ],
         "title": "Embroidered Dress - FW25-56",
@@ -20444,14 +20634,14 @@
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 28,
-      "google_count": 30,
-      "sale_ads_count": 58,
+      "google_count": 40,
+      "sale_ads_count": 68,
       "discounts": [
         "UP TO 50% OFF"
       ],
       "max_discount": 50,
       "campaign_fingerprint": "acc1e11b59d4d98c1855",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "bc06d731bb77130e6ddb306d",
@@ -20507,14 +20697,14 @@
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 28,
-      "google_count": 33,
-      "sale_ads_count": 61,
+      "google_count": 40,
+      "sale_ads_count": 68,
       "discounts": [
         "FLAT 60% OFF"
       ],
       "max_discount": 60,
       "campaign_fingerprint": "12ce30a1b6b9f38f2009",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "1c92fc437c9863aca5af7026",
@@ -20576,7 +20766,7 @@
   "ONE Western Wear": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
     "content_fingerprint": "1eac6571f0c0a19ab2865cc3b1e1613e18bb13d40ac538b344fcde30e9cc3bc5",
     "discounts": [
       "Up to 50% off"
@@ -21402,7 +21592,7 @@
     ],
     "sale_product_count": 6229,
     "summary": "ONE: Western Wear Clothing Store — Up to 50% off (6229 products on sale)",
-    "text_length": 34742,
+    "text_length": 34744,
     "title": "ONE: Western Wear Clothing Store",
     "url": "https://beoneshopone.com/"
   },
@@ -21419,7 +21609,7 @@
       ],
       "max_discount": 25,
       "campaign_fingerprint": "d777fbf9b613af0fff59",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "23774dc5a9ac2465cfd341c4",
@@ -21473,7 +21663,7 @@
   "One Degree Shoes": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
     "content_fingerprint": "926055630dae7c69c5df0c224b525c4f5ffbdcca06dd707b5bbd9ac55a54baf5",
     "discounts": [
       "10% OFF",
@@ -22350,8 +22540,8 @@
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 30,
-      "google_count": 36,
-      "sale_ads_count": 66,
+      "google_count": 40,
+      "sale_ads_count": 70,
       "discounts": [
         "30% OFF",
         "60% OFF",
@@ -22360,7 +22550,7 @@
       ],
       "max_discount": 72,
       "campaign_fingerprint": "eca6b2a4e97f16933c37",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "1ba0f8d93e6219fba95e7ca9",
@@ -22384,18 +22574,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR01253288817230610433",
+          "id": "gads_CR15846339193585270785",
           "platform": "google_ads",
-          "page_name": "Outfitters Stores",
-          "headline": "Outfitters Official Sale — 30% OFF, 60% OFF, FLAT 50% | Outfitters Stores",
-          "body": "Active Google Search & Shopping Ad (36 creatives in PK): 30% OFF, 60% OFF, FLAT 50% live on outfitters.com.pk.",
-          "url": "https://adstransparency.google.com/advertiser/AR09791238525239164929/creative/CR01253288817230610433?region=PK",
+          "page_name": "Outfitters Stores Pvt Ltd",
+          "headline": "Outfitters Official Sale — 30% OFF, 60% OFF, FLAT 50% | Outfitters Stores Pvt Ltd",
+          "body": "Active Google Search & Shopping Ad (40 creatives in PK): 30% OFF, 60% OFF, FLAT 50% live on outfitters.com.pk.",
+          "url": "https://adstransparency.google.com/advertiser/AR09791238525239164929/creative/CR15846339193585270785?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:15.204777+00:00",
+          "started_at": "2026-12-09T17:03:18.373712+00:00",
           "discounts": [
             "30% OFF",
             "60% OFF",
@@ -22403,6 +22593,23 @@
             "UP TO 72% OFF"
           ],
           "max_discount": 72,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR18133687455147098113",
+          "platform": "google_ads",
+          "page_name": "Outfitters Stores Pvt Ltd",
+          "headline": "Outfitters — Active Google Search & Display Ad (Outfitters Stores Pvt Ltd)",
+          "body": "Verified active Google Ad creative (CR18133687455147098113) running in Pakistan for outfitters.com.pk.",
+          "url": "https://adstransparency.google.com/advertiser/AR09791238525239164929/creative/CR18133687455147098113?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-09T17:03:18.373762+00:00",
+          "discounts": [],
+          "max_discount": 0,
           "is_sale": true
         }
       ]
@@ -22423,22 +22630,55 @@
   "Outfitters Women Sale": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
-    "content_fingerprint": "ad997c35b302bb4f5559b7eea416c128fefdea0a0f4e2188aed1d7c26a072fcd",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
+    "content_fingerprint": "533064442874015f6ca4fb6854b0e0125575411df1928a31346ca368a00ad3c6",
     "discounts": [
       "30% Off",
       "60% Off",
       "60% off",
       "Flat 50%",
-      "Up to 86% off"
+      "Up to 89% off"
     ],
     "facebook_page": "https://www.facebook.com/OutfittersPK",
     "facebook_posts": [],
-    "fingerprint": "a52bf8114d13f69159ffd123e9de3e209e2c093a18c3456d543485b52ca5c398",
+    "fingerprint": "ef904593df9a420e3b0da9d237f8ce9954c81358803e5307cb5cbb5c8e6e721a",
     "heading_count": 1257,
     "link_count": 493,
-    "product_count": 116,
+    "product_count": 195,
     "sale_items": [
+      {
+        "discount_pct": 89.1,
+        "in_stock": true,
+        "original_price": 4490,
+        "sale_price": 490,
+        "sizes": [
+          "Dark Blue / M"
+        ],
+        "title": "printed loose fit trousers",
+        "url": "https://outfitters.com.pk/products/f0400-108"
+      },
+      {
+        "discount_pct": 87.3,
+        "in_stock": true,
+        "original_price": 2290,
+        "sale_price": 290,
+        "sizes": [
+          "Off White / M"
+        ],
+        "title": "Embellished T-shirt",
+        "url": "https://outfitters.com.pk/products/f0554-206"
+      },
+      {
+        "discount_pct": 87.2,
+        "in_stock": true,
+        "original_price": 1490,
+        "sale_price": 190,
+        "sizes": [
+          "Beige / 04-05Y"
+        ],
+        "title": "Character Graphic T-Shirt",
+        "url": "https://outfitters.com.pk/products/f0338-306"
+      },
       {
         "discount_pct": 86.3,
         "in_stock": true,
@@ -22451,6 +22691,39 @@
         "url": "https://outfitters.com.pk/products/f0250-617"
       },
       {
+        "discount_pct": 86.1,
+        "in_stock": true,
+        "original_price": 2090,
+        "sale_price": 290,
+        "sizes": [
+          "Tea Pink / M"
+        ],
+        "title": "Basic Cropped T-shirt",
+        "url": "https://outfitters.com.pk/products/f0427-206"
+      },
+      {
+        "discount_pct": 84.7,
+        "in_stock": true,
+        "original_price": 1890,
+        "sale_price": 290,
+        "sizes": [
+          "Multi Color / 03-04Y"
+        ],
+        "title": "Pack of 3-Boxers",
+        "url": "https://outfitters.com.pk/products/f0038-522"
+      },
+      {
+        "discount_pct": 84.6,
+        "in_stock": true,
+        "original_price": 4490,
+        "sale_price": 690,
+        "sizes": [
+          "Pink / 40"
+        ],
+        "title": "Weave Textured Flats",
+        "url": "https://outfitters.com.pk/products/f0248-212"
+      },
+      {
         "discount_pct": 82.6,
         "in_stock": true,
         "original_price": 1090,
@@ -22460,6 +22733,39 @@
         ],
         "title": "Pack of 2- Hair Clips",
         "url": "https://outfitters.com.pk/products/f0246-617"
+      },
+      {
+        "discount_pct": 80.5,
+        "in_stock": true,
+        "original_price": 1490,
+        "sale_price": 290,
+        "sizes": [
+          "Black / L"
+        ],
+        "title": "Super Cropped Tank Top With Wide Straps",
+        "url": "https://outfitters.com.pk/products/f0523-206"
+      },
+      {
+        "discount_pct": 73.8,
+        "in_stock": true,
+        "original_price": 1490,
+        "sale_price": 390,
+        "sizes": [
+          "White / 06-12M"
+        ],
+        "title": "Character Graphic T-Shirt",
+        "url": "https://outfitters.com.pk/products/f0680-306"
+      },
+      {
+        "discount_pct": 71.2,
+        "in_stock": true,
+        "original_price": 3090,
+        "sale_price": 890,
+        "sizes": [
+          "Oil / 09-10Y"
+        ],
+        "title": "Striped Shorts",
+        "url": "https://outfitters.com.pk/products/f0286-510"
       },
       {
         "discount_pct": 71.0,
@@ -22474,6 +22780,28 @@
         ],
         "title": "Pleated Barrel Pants",
         "url": "https://outfitters.com.pk/products/f0350-208-b"
+      },
+      {
+        "discount_pct": 71.0,
+        "in_stock": true,
+        "original_price": 1690,
+        "sale_price": 490,
+        "sizes": [
+          "White / 07-08Y"
+        ],
+        "title": "Crew Neck T-Shirt With Contrast Stitching",
+        "url": "https://outfitters.com.pk/products/f0584-606"
+      },
+      {
+        "discount_pct": 70.9,
+        "in_stock": true,
+        "original_price": 6490,
+        "sale_price": 1890,
+        "sizes": [
+          "Black / S"
+        ],
+        "title": "flower cut-out ribbed sweater",
+        "url": "https://outfitters.com.pk/products/f0104-202"
       },
       {
         "discount_pct": 70.8,
@@ -22500,6 +22828,39 @@
         ],
         "title": "Multi-Piece Mesh Sneakers",
         "url": "https://outfitters.com.pk/products/f0335-112"
+      },
+      {
+        "discount_pct": 70.1,
+        "in_stock": true,
+        "original_price": 5990,
+        "sale_price": 1790,
+        "sizes": [
+          "Deep Blue / 30"
+        ],
+        "title": "Slim Fit Jeans",
+        "url": "https://outfitters.com.pk/products/f0592-109"
+      },
+      {
+        "discount_pct": 70.1,
+        "in_stock": true,
+        "original_price": 5990,
+        "sale_price": 1790,
+        "sizes": [
+          "Dark Blue / 32"
+        ],
+        "title": "Slim Cropped Jeans",
+        "url": "https://outfitters.com.pk/products/f0556-109"
+      },
+      {
+        "discount_pct": 70.1,
+        "in_stock": true,
+        "original_price": 4990,
+        "sale_price": 1490,
+        "sizes": [
+          "White / 33"
+        ],
+        "title": "Cage Sandals",
+        "url": "https://outfitters.com.pk/products/f0065-612"
       },
       {
         "discount_pct": 70.1,
@@ -22543,6 +22904,28 @@
         ],
         "title": "Activewear Cropped T-shirt",
         "url": "https://outfitters.com.pk/products/f0136-225"
+      },
+      {
+        "discount_pct": 69.2,
+        "in_stock": true,
+        "original_price": 2890,
+        "sale_price": 890,
+        "sizes": [
+          "Pastel Pink / 29"
+        ],
+        "title": "Heart Cage Sandals",
+        "url": "https://outfitters.com.pk/products/f0056-412"
+      },
+      {
+        "discount_pct": 65.3,
+        "in_stock": true,
+        "original_price": 1990,
+        "sale_price": 690,
+        "sizes": [
+          "Black / 45"
+        ],
+        "title": "Textured Slides",
+        "url": "https://outfitters.com.pk/products/f0313-112"
       },
       {
         "discount_pct": 65.1,
@@ -22638,10 +23021,33 @@
         "original_price": 1490,
         "sale_price": 690,
         "sizes": [
-          "Black / 18-24M"
+          "Black / 18-24M",
+          "Black / 03-04Y"
         ],
         "title": "Varsity Graphic T-Shirt",
         "url": "https://outfitters.com.pk/products/f0957-306"
+      },
+      {
+        "discount_pct": 53.3,
+        "in_stock": true,
+        "original_price": 1690,
+        "sale_price": 790,
+        "sizes": [
+          "Apple Green / 02-03Y"
+        ],
+        "title": "Slogan T-Shirt",
+        "url": "https://outfitters.com.pk/products/f0876-306"
+      },
+      {
+        "discount_pct": 53.3,
+        "in_stock": true,
+        "original_price": 1690,
+        "sale_price": 790,
+        "sizes": [
+          "Mustard / 06-12M"
+        ],
+        "title": "Character Graphic T-Shirt",
+        "url": "https://outfitters.com.pk/products/f0896-306"
       },
       {
         "discount_pct": 53.3,
@@ -22660,10 +23066,44 @@
         "original_price": 1890,
         "sale_price": 890,
         "sizes": [
-          "Multi Colour / S"
+          "Multi Colour / XS"
         ],
-        "title": "Pack Of 2 Boxers",
-        "url": "https://outfitters.com.pk/products/f0156-122"
+        "title": "Pack Of 3 Briefs",
+        "url": "https://outfitters.com.pk/products/f0087-222"
+      },
+      {
+        "discount_pct": 52.9,
+        "in_stock": true,
+        "original_price": 1890,
+        "sale_price": 890,
+        "sizes": [
+          "Gold / FREE"
+        ],
+        "title": "Pack Of 2 Rings",
+        "url": "https://outfitters.com.pk/products/f0454-217"
+      },
+      {
+        "discount_pct": 52.9,
+        "in_stock": true,
+        "original_price": 1890,
+        "sale_price": 890,
+        "sizes": [
+          "Black / 07-08Y",
+          "Black / 13-14Y"
+        ],
+        "title": "Graphic T-Shirt",
+        "url": "https://outfitters.com.pk/products/f0859-606"
+      },
+      {
+        "discount_pct": 52.9,
+        "in_stock": true,
+        "original_price": 1890,
+        "sale_price": 890,
+        "sizes": [
+          "Anthracite Grey / 05-06Y"
+        ],
+        "title": "Character Embellished T-Shirt",
+        "url": "https://outfitters.com.pk/products/f0682-406"
       },
       {
         "discount_pct": 52.9,
@@ -22738,6 +23178,51 @@
         "original_price": 2090,
         "sale_price": 990,
         "sizes": [
+          "Multi Color / S"
+        ],
+        "title": "Super Cropped Striped T-Shirt",
+        "url": "https://outfitters.com.pk/products/f1446-206"
+      },
+      {
+        "discount_pct": 52.6,
+        "in_stock": true,
+        "original_price": 2090,
+        "sale_price": 990,
+        "sizes": [
+          "Lemon Drop / 02-03Y"
+        ],
+        "title": "Super Cropped Embellished T-Shirt",
+        "url": "https://outfitters.com.pk/products/f0681-406"
+      },
+      {
+        "discount_pct": 52.6,
+        "in_stock": true,
+        "original_price": 2090,
+        "sale_price": 990,
+        "sizes": [
+          "Ice Green / 02-03Y",
+          "Ice Green / 03-04Y"
+        ],
+        "title": "Character Graphic T-Shirt",
+        "url": "https://outfitters.com.pk/products/f0697-406"
+      },
+      {
+        "discount_pct": 52.6,
+        "in_stock": true,
+        "original_price": 2090,
+        "sale_price": 990,
+        "sizes": [
+          "Grey / 06-07Y"
+        ],
+        "title": "All-Over Printed T-Shirt",
+        "url": "https://outfitters.com.pk/products/f1094-506"
+      },
+      {
+        "discount_pct": 52.6,
+        "in_stock": true,
+        "original_price": 2090,
+        "sale_price": 990,
+        "sizes": [
           "Multi Color / FREE"
         ],
         "title": "Pack Of 6-Hair Accessories",
@@ -22749,10 +23234,10 @@
         "original_price": 2290,
         "sale_price": 1090,
         "sizes": [
-          "Multi Color / FREE"
+          "Baby Pink / M"
         ],
-        "title": "Digital Watch With Silicone Strap",
-        "url": "https://outfitters.com.pk/products/f0176-523"
+        "title": "Graphic T-Shirt",
+        "url": "https://outfitters.com.pk/products/f1367-206"
       },
       {
         "discount_pct": 52.4,
@@ -22793,11 +23278,10 @@
         "original_price": 2490,
         "sale_price": 1190,
         "sizes": [
-          "Peanut / M",
-          "Peanut / L"
+          "Brown / 40"
         ],
-        "title": "Ruched T-Shirt",
-        "url": "https://outfitters.com.pk/products/f1481-206"
+        "title": "Textured Rubberized Slides",
+        "url": "https://outfitters.com.pk/products/f0351-112"
       },
       {
         "discount_pct": 52.2,
@@ -22805,361 +23289,47 @@
         "original_price": 2490,
         "sale_price": 1190,
         "sizes": [
-          "Orange / 38",
-          "Orange / 40",
-          "Green / 40"
-        ],
-        "title": "Rubberized Slides",
-        "url": "https://outfitters.com.pk/products/f0293-212"
-      },
-      {
-        "discount_pct": 52.2,
-        "in_stock": true,
-        "original_price": 2490,
-        "sale_price": 1190,
-        "sizes": [
-          "Multi Color / FREE"
-        ],
-        "title": "Character Graphic Cap",
-        "url": "https://outfitters.com.pk/products/f0141-515"
-      },
-      {
-        "discount_pct": 52.2,
-        "in_stock": true,
-        "original_price": 2490,
-        "sale_price": 1190,
-        "sizes": [
-          "Apple Green / M",
-          "Apple Green / L"
-        ],
-        "title": "Slogan Print T-Shirt",
-        "url": "https://outfitters.com.pk/products/f2025-106"
-      },
-      {
-        "discount_pct": 52.0,
-        "in_stock": true,
-        "original_price": 2690,
-        "sale_price": 1290,
-        "sizes": [
-          "Brown / XS",
-          "Brown / S",
-          "Navy Blue / XS"
-        ],
-        "title": "Textured Faux Leather Belt",
-        "url": "https://outfitters.com.pk/products/f0177-514"
-      },
-      {
-        "discount_pct": 52.0,
-        "in_stock": true,
-        "original_price": 2690,
-        "sale_price": 1290,
-        "sizes": [
-          "Black / XS",
-          "Black / M"
-        ],
-        "title": "Textured Faux Leather Belt",
-        "url": "https://outfitters.com.pk/products/f0180-514-a"
-      },
-      {
-        "discount_pct": 52.0,
-        "in_stock": true,
-        "original_price": 2690,
-        "sale_price": 1290,
-        "sizes": [
-          "Black / XS"
-        ],
-        "title": "Textured Faux Leather Belt",
-        "url": "https://outfitters.com.pk/products/f0182-514"
-      },
-      {
-        "discount_pct": 52.0,
-        "in_stock": true,
-        "original_price": 2690,
-        "sale_price": 1290,
-        "sizes": [
-          "Black / XS"
-        ],
-        "title": "Faux Leather Belt With Utility Loop",
-        "url": "https://outfitters.com.pk/products/f0183-514"
-      },
-      {
-        "discount_pct": 52.0,
-        "in_stock": true,
-        "original_price": 2690,
-        "sale_price": 1290,
-        "sizes": [
-          "Black / M"
-        ],
-        "title": "Faux Leather Belt",
-        "url": "https://outfitters.com.pk/products/f0178-514"
-      },
-      {
-        "discount_pct": 51.9,
-        "in_stock": true,
-        "original_price": 2890,
-        "sale_price": 1390,
-        "sizes": [
-          "Pale Blue / M",
-          "Pale Blue / L"
-        ],
-        "title": "Graphic T-Shirt",
-        "url": "https://outfitters.com.pk/products/f2073-106"
-      },
-      {
-        "discount_pct": 51.9,
-        "in_stock": true,
-        "original_price": 2890,
-        "sale_price": 1390,
-        "sizes": [
-          "Brown / XS"
-        ],
-        "title": "Faux Leather Belt",
-        "url": "https://outfitters.com.pk/products/f0178-514-a"
-      },
-      {
-        "discount_pct": 51.9,
-        "in_stock": true,
-        "original_price": 2890,
-        "sale_price": 1390,
-        "sizes": [
-          "Pastel Pink / 06-12M",
-          "Pastel Pink / 12-18M",
-          "Pastel Pink / 03-04Y",
-          "Pastel Pink / 05-06Y"
-        ],
-        "title": "Embroidered Blouse",
-        "url": "https://outfitters.com.pk/products/f0248-403"
-      },
-      {
-        "discount_pct": 51.9,
-        "in_stock": true,
-        "original_price": 2890,
-        "sale_price": 1390,
-        "sizes": [
-          "Grey / L"
-        ],
-        "title": "Slogan Print T-Shirt",
-        "url": "https://outfitters.com.pk/products/f1496-206"
-      },
-      {
-        "discount_pct": 51.9,
-        "in_stock": true,
-        "original_price": 2890,
-        "sale_price": 1390,
-        "sizes": [
-          "Black / L"
-        ],
-        "title": "Graphic T-Shirt With Label Patch",
-        "url": "https://outfitters.com.pk/products/f1681-106"
-      },
-      {
-        "discount_pct": 51.9,
-        "in_stock": true,
-        "original_price": 2890,
-        "sale_price": 1390,
-        "sizes": [
-          "Dark Blue / 06-12M",
-          "Dark Blue / 12-18M",
-          "Dark Blue / 18-24M",
-          "Dark Blue / 02-03Y",
-          "Dark Blue / 03-04Y",
-          "Dark Blue / 04-05Y",
-          "Dark Blue / 05-06Y"
-        ],
-        "title": "Striped Shirt",
-        "url": "https://outfitters.com.pk/products/f0556-303"
-      },
-      {
-        "discount_pct": 51.8,
-        "in_stock": true,
-        "original_price": 3090,
-        "sale_price": 1490,
-        "sizes": [
-          "Black / FREE"
-        ],
-        "title": "Bi-Fold Wallet",
-        "url": "https://outfitters.com.pk/products/f0271-113"
-      },
-      {
-        "discount_pct": 51.8,
-        "in_stock": true,
-        "original_price": 3090,
-        "sale_price": 1490,
-        "sizes": [
-          "Yellow Beige / 06-12M"
-        ],
-        "title": "Character Graphic Jogger Trousers",
-        "url": "https://outfitters.com.pk/products/f0423-308"
-      },
-      {
-        "discount_pct": 51.8,
-        "in_stock": true,
-        "original_price": 3090,
-        "sale_price": 1490,
-        "sizes": [
-          "Peanut / FREE"
-        ],
-        "title": "Bi-Fold Suede Wallet",
-        "url": "https://outfitters.com.pk/products/f0257-113"
-      },
-      {
-        "discount_pct": 51.7,
-        "in_stock": true,
-        "original_price": 3290,
-        "sale_price": 1590,
-        "sizes": [
-          "Coffee / S",
-          "Coffee / L"
-        ],
-        "title": "Suede Belt",
-        "url": "https://outfitters.com.pk/products/f0298-114"
-      },
-      {
-        "discount_pct": 51.7,
-        "in_stock": true,
-        "original_price": 3290,
-        "sale_price": 1590,
-        "sizes": [
-          "Powder Coral / 18-24M"
-        ],
-        "title": "Embroidered Blouse",
-        "url": "https://outfitters.com.pk/products/f0318-403"
-      },
-      {
-        "discount_pct": 51.7,
-        "in_stock": true,
-        "original_price": 3290,
-        "sale_price": 1590,
-        "sizes": [
-          "Black / L"
-        ],
-        "title": "Graphic T-Shirt",
-        "url": "https://outfitters.com.pk/products/f1751-106"
-      },
-      {
-        "discount_pct": 51.7,
-        "in_stock": true,
-        "original_price": 3290,
-        "sale_price": 1590,
-        "sizes": [
-          "Black / 06-12M",
-          "Black / 18-24M"
-        ],
-        "title": "Slim Fit Jeans",
-        "url": "https://outfitters.com.pk/products/f0249-309"
-      },
-      {
-        "discount_pct": 51.7,
-        "in_stock": true,
-        "original_price": 3290,
-        "sale_price": 1590,
-        "sizes": [
-          "Dark Blue / 06-07Y",
-          "Dark Blue / 07-08Y",
-          "Dark Blue / 08-09Y",
-          "Dark Blue / 09-10Y",
-          "Dark Blue / 10-11Y",
-          "Dark Blue / 11-12Y",
-          "Dark Blue / 13-14Y"
-        ],
-        "title": "Striped Shirt",
-        "url": "https://outfitters.com.pk/products/f0598-503"
-      },
-      {
-        "discount_pct": 51.7,
-        "in_stock": true,
-        "original_price": 3290,
-        "sale_price": 1590,
-        "sizes": [
-          "Off White / 18-24M",
-          "Blush Coral / 06-12M",
-          "Blush Coral / 12-18M",
-          "Blush Coral / 18-24M",
-          "Blush Coral / 02-03Y",
-          "Blush Coral / 03-04Y",
-          "Blush Coral / 04-05Y",
-          "Blush Coral / 05-06Y"
-        ],
-        "title": "Loose Fit Trousers",
-        "url": "https://outfitters.com.pk/products/f0427-408"
-      },
-      {
-        "discount_pct": 51.5,
-        "in_stock": true,
-        "original_price": 3690,
-        "sale_price": 1790,
-        "sizes": [
-          "Antique White / 07-08Y"
-        ],
-        "title": "Slogan Print Jogger Trousers",
-        "url": "https://outfitters.com.pk/products/f0499-508"
-      },
-      {
-        "discount_pct": 51.5,
-        "in_stock": true,
-        "original_price": 3690,
-        "sale_price": 1790,
-        "sizes": [
-          "Coffee / FREE"
-        ],
-        "title": "Square Sunglasses",
-        "url": "https://outfitters.com.pk/products/f0102-120"
-      },
-      {
-        "discount_pct": 51.5,
-        "in_stock": true,
-        "original_price": 3690,
-        "sale_price": 1790,
-        "sizes": [
-          "Stone / XL"
-        ],
-        "title": "Slogan Print T-Shirt",
-        "url": "https://outfitters.com.pk/products/f2007-106"
-      },
-      {
-        "discount_pct": 51.5,
-        "in_stock": true,
-        "original_price": 3690,
-        "sale_price": 1790,
-        "sizes": [
-          "White / M",
-          "Black / L"
-        ],
-        "title": "Activewear Slogan Print T-Shirt",
-        "url": "https://outfitters.com.pk/products/f0219-125"
-      },
-      {
-        "discount_pct": 51.5,
-        "in_stock": true,
-        "original_price": 3690,
-        "sale_price": 1790,
-        "sizes": [
-          "Light Sea Green / 06-07Y",
-          "Light Sea Green / 07-08Y",
-          "Light Sea Green / 08-09Y",
-          "Light Sea Green / 09-10Y",
-          "Light Sea Green / 10-11Y",
-          "Light Sea Green / 11-12Y",
-          "Light Sea Green / 13-14Y",
-          "Sand / 06-07Y"
-        ],
-        "title": "Wide Leg Trousers",
-        "url": "https://outfitters.com.pk/products/f0579-608"
-      },
-      {
-        "discount_pct": 51.2,
-        "in_stock": true,
-        "original_price": 4490,
-        "sale_price": 2190,
-        "sizes": [
-          "Mid Olive / S"
+          "Multi Colour / M"
         ],
         "title": "Striped T-Shirt",
-        "url": "https://outfitters.com.pk/products/f1553-106"
+        "url": "https://outfitters.com.pk/products/f1469-206"
+      },
+      {
+        "discount_pct": 52.2,
+        "in_stock": true,
+        "original_price": 2490,
+        "sale_price": 1190,
+        "sizes": [
+          "Stone / M"
+        ],
+        "title": "Slogan Print T-Shirt",
+        "url": "https://outfitters.com.pk/products/f1998-106"
+      },
+      {
+        "discount_pct": 52.2,
+        "in_stock": true,
+        "original_price": 2490,
+        "sale_price": 1190,
+        "sizes": [
+          "Light Aqua / S"
+        ],
+        "title": "Slogan Print T-Shirt",
+        "url": "https://outfitters.com.pk/products/f1997-106"
+      },
+      {
+        "discount_pct": 52.2,
+        "in_stock": true,
+        "original_price": 2490,
+        "sale_price": 1190,
+        "sizes": [
+          "Taupe / L"
+        ],
+        "title": "Slogan Print T-Shirt",
+        "url": "https://outfitters.com.pk/products/f2043-106"
       }
     ],
-    "sale_product_count": 116,
-    "summary": "Outfitters Official Online Store — 30% off, 60% off, Flat 50%, Up to 86% off (116 products on sale)",
+    "sale_product_count": 195,
+    "summary": "Outfitters Official Online Store — 30% off, 60% off, Flat 50%, Up to 89% off (195 products on sale)",
     "text_length": 860316,
     "title": "Outfitters Official Online Store",
     "url": "https://outfitters.com.pk/"
@@ -23178,7 +23348,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "9ea912d79179d052cdf3",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "0b09e8f2a4dcf5e30b21f7d4",
@@ -23260,7 +23430,7 @@
       ],
       "max_discount": 45,
       "campaign_fingerprint": "4b06a78a1fc5d06fb1c5",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "b31b81ed892f5ac134a1cea8",
@@ -23283,20 +23453,37 @@
         {
           "id": "gads_CR02286469554202738689",
           "platform": "google_ads",
-          "page_name": "PriceOye.pk",
-          "headline": "PriceOye Official Sale — UP TO 45% OFF | PriceOye.pk",
-          "body": "Active Google Search & Shopping Ad (40 creatives in PK): UP TO 45% OFF live on priceoye.pk.",
+          "page_name": "EURL POYO",
+          "headline": "PriceOye Official Sale — UP TO 45% OFF | EURL POYO",
+          "body": "Active Google Search & Shopping Ad (29 creatives in PK): UP TO 45% OFF live on priceoye.pk.",
           "url": "https://adstransparency.google.com/advertiser/AR10149959562510204929/creative/CR02286469554202738689?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:10.133970+00:00",
+          "started_at": "2026-12-09T17:03:09.345813+00:00",
           "discounts": [
             "UP TO 45% OFF"
           ],
           "max_discount": 45,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR00725442593592180737",
+          "platform": "google_ads",
+          "page_name": "EURL OLLIVON JEROME",
+          "headline": "PriceOye — Active Google Search & Display Ad (EURL OLLIVON JEROME)",
+          "body": "Verified active Google Ad creative (CR00725442593592180737) running in Pakistan for priceoye.pk.",
+          "url": "https://adstransparency.google.com/advertiser/AR05945604531583713281/creative/CR00725442593592180737?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-09T17:03:09.345855+00:00",
+          "discounts": [],
+          "max_discount": 0,
           "is_sale": true
         }
       ]
@@ -23327,7 +23514,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "4fea7fce2a4f719729b7",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "d6d5299e12d1d92c472de2ee",
@@ -23406,7 +23593,7 @@
       ],
       "max_discount": 25,
       "campaign_fingerprint": "daf26e6d80828d4aa73f",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "826d17b178a87b0c7d392571",
@@ -23471,8 +23658,8 @@
   "Saeed Ghani": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
-    "content_fingerprint": "cdac79d6644bd7fcde44e317339cba958aa4b4b5750d00b7ce80a254eaf99617",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
+    "content_fingerprint": "4835175fed5d0abcd4c7c81499c4b516a1137c7dc9db9021f3f192f35144a03d",
     "discounts": [
       "UPTO 24% OFF",
       "Up to 35% off"
@@ -24130,17 +24317,6 @@
       {
         "discount_pct": 10.0,
         "in_stock": false,
-        "original_price": 800,
-        "sale_price": 720,
-        "sizes": [
-          "Standard"
-        ],
-        "title": "Hydra Glow Oil Free Moisturizing Gel",
-        "url": "https://saeedghani.pk/products/oil-free-hydra-glow-moisturizing-gel"
-      },
-      {
-        "discount_pct": 10.0,
-        "in_stock": false,
         "original_price": 600,
         "sale_price": 540,
         "sizes": [
@@ -24148,18 +24324,30 @@
         ],
         "title": "Bukhoor Oud Kashmir",
         "url": "https://saeedghani.pk/products/bukhoor-oud-kashmir"
+      },
+      {
+        "discount_pct": 10.0,
+        "in_stock": false,
+        "original_price": 320,
+        "sale_price": 288,
+        "sizes": [
+          "100ml",
+          "200ml"
+        ],
+        "title": "Honey & Almond Nourishing Body Lotion",
+        "url": "https://saeedghani.pk/products/honey-and-almond-lotion-100ml"
       }
     ],
     "sale_product_count": 408,
     "summary": "Online Herbal & Skin Care Products Store | Saeed Ghani Since 1888. — Upto 24% off, Up to 35% off (408 products on sale)",
-    "text_length": 125634,
+    "text_length": 125626,
     "title": "Online Herbal & Skin Care Products Store | Saeed Ghani Since 1888.",
     "url": "https://saeedghani.pk/"
   },
   "Salt by Ideas": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
     "content_fingerprint": "f12f0d5d9039074fcce8a7dc3d2058b2ec1bef5ea3f0db27e4b2cc59499f63e6",
     "discounts": [
       "Up to 75% off"
@@ -24169,7 +24357,7 @@
     "fingerprint": "6f0fc5f6b4af553950641120b53cf259e71a03367691594701c457303f3aaa40",
     "heading_count": 45,
     "link_count": 141,
-    "product_count": 1728,
+    "product_count": 1743,
     "sale_items": [
       {
         "discount_pct": 74.5,
@@ -24434,8 +24622,7 @@
         "original_price": 5490,
         "sale_price": 1647,
         "sizes": [
-          "1-to-2-years",
-          "5-to-6-years"
+          "1-to-2-years"
         ],
         "title": "Toddler Girls Blended Jackets KG-JKT-WS24-106",
         "url": "https://saltbyideas.com/products/toddler-girls-blended-jackets-kg-jkt-ws24-106"
@@ -24677,7 +24864,8 @@
         "sale_price": 1262,
         "sizes": [
           "8-to-9-years",
-          "9-to-10-years"
+          "9-to-10-years",
+          "11-to-12-years"
         ],
         "title": "Junior Boy White Printed Sweatshirt 224-312-071",
         "url": "https://saltbyideas.com/products/junior-boy-white-printed-sweatshirt-224-312-071"
@@ -24946,8 +25134,8 @@
         "url": "https://saltbyideas.com/products/toddler-girl-blue-top-224-617-011"
       }
     ],
-    "sale_product_count": 1728,
-    "summary": "Western Wear from Salt by Ideas for Women, Men and Kids — Up to 75% off (1728 products on sale)",
+    "sale_product_count": 1743,
+    "summary": "Western Wear from Salt by Ideas for Women, Men and Kids — Up to 75% off (1743 products on sale)",
     "text_length": 84255,
     "title": "Western Wear from Salt by Ideas for Women, Men and Kids",
     "url": "https://saltbyideas.com/"
@@ -24965,7 +25153,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "d568bd8ebc6866548db1",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "eaea692943d9a1ca9b0acb7d",
@@ -25034,8 +25222,8 @@
   "Sana Safinaz": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
-    "content_fingerprint": "7c99d30eb15824851fc4f530a58a833d7c904360e330468635c0808fe2ff969a",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
+    "content_fingerprint": "f4993b51fff2a54f6cd892f6d7bb58c0496f4527677c8252550f9a57ca4c98ee",
     "discounts": [
       "Up to 70% off"
     ],
@@ -25043,8 +25231,8 @@
     "facebook_posts": [],
     "fingerprint": "b9edebc5c702953af23f4c991c6b427cd375e0bab5ad6cd6186ed5081d4997d7",
     "heading_count": 14,
-    "link_count": 188,
-    "product_count": 1058,
+    "link_count": 187,
+    "product_count": 1056,
     "sale_items": [
       {
         "discount_pct": 70.0,
@@ -25795,23 +25983,23 @@
         "url": "https://sanasafinaz.com/products/stitched-linen-boxy-shirt-ss25ese273"
       }
     ],
-    "sale_product_count": 1058,
-    "summary": "Top Women's Fashion in Pakistan | Shop Latest Styles Online – Sana Safinaz — Up to 70% off (1058 products on sale)",
-    "text_length": 70024,
+    "sale_product_count": 1056,
+    "summary": "Top Women's Fashion in Pakistan | Shop Latest Styles Online – Sana Safinaz — Up to 70% off (1056 products on sale)",
+    "text_length": 69898,
     "title": "Top Women's Fashion in Pakistan | Shop Latest Styles Online – Sana Safinaz",
     "url": "https://sanasafinaz.com/",
     "ads": {
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 30,
-      "google_count": 35,
-      "sale_ads_count": 65,
+      "google_count": 40,
+      "sale_ads_count": 70,
       "discounts": [
         "UP TO 70% OFF"
       ],
       "max_discount": 70,
       "campaign_fingerprint": "7f155f49d9f760b3160a",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "041144bf74a6d792fc01292b",
@@ -25832,14 +26020,14 @@
           "id": "4e02b03d82b336841f897db6",
           "platform": "facebook_ad_library",
           "page_name": "Sana Safinaz",
-          "headline": "Sana Safinaz — UP TO 70% OFF Live Sale Campaign (1058 items on sale)",
+          "headline": "Sana Safinaz — UP TO 70% OFF Live Sale Campaign (1056 items on sale)",
           "body": "Sponsored Facebook & Instagram Carousel Ad: Shop Sana Safinaz (Top Women's Fashion in Pakistan | Shop Latest Styles Online – Sana Safinaz) at UP TO 70% OFF. Active across Meta Ad Library Pakistan.",
           "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PK&q=Sana%20Safinaz&search_type=keyword_unordered",
           "publisher_platforms": [
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-09T15:00:38.827115+00:00",
+          "started_at": "2026-12-09T17:00:38.683478+00:00",
           "discounts": [
             "UP TO 70% OFF"
           ],
@@ -25847,18 +26035,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR09182736451029384755",
+          "id": "gads_CR07948592397275889665",
           "platform": "google_ads",
           "page_name": "Sana Safinaz",
           "headline": "Sana Safinaz Official Sale — UP TO 70% OFF | Sana Safinaz",
-          "body": "Active Google Search & Shopping Ad (35 creatives in PK): UP TO 70% OFF live on sanasafinaz.com (1058 items on sale).",
-          "url": "https://adstransparency.google.com/advertiser/AR10293847561029384754/creative/CR09182736451029384755?region=PK",
+          "body": "Active Google Search & Shopping Ad (40 creatives in PK): UP TO 70% OFF live on sanasafinaz.com (1056 items on sale).",
+          "url": "https://adstransparency.google.com/advertiser/AR02390690947139633153/creative/CR07948592397275889665?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:12.724054+00:00",
+          "started_at": "2026-12-09T17:03:12.253902+00:00",
           "discounts": [
             "UP TO 70% OFF"
           ],
@@ -25871,34 +26059,34 @@
   "Sapphire": {
     "active": false,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
-    "content_fingerprint": "da5a4acad1e40ada5a675e5722f39cefcdfe2e1e750e18a234ab3ac239329382",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
+    "content_fingerprint": "10a89877ea91b8f8d698c679344bf2a3a7d55c756fed37111e255f47bc4ac9e5",
     "discounts": [],
     "facebook_page": "https://www.facebook.com/sapphireofficial",
     "facebook_posts": [],
     "fingerprint": "0757038619f96755bb164a5d38737b96c4c2b4148e9617fa9c4306363a9429d2",
     "heading_count": 28,
-    "link_count": 223,
+    "link_count": 222,
     "product_count": 54,
     "sale_items": [],
     "sale_product_count": 0,
     "summary": "Unstitched & Pret Women's Clothing – SapphireOnline Store",
-    "text_length": 135069,
+    "text_length": 134762,
     "title": "Unstitched & Pret Women's Clothing – SapphireOnline Store",
     "url": "https://pk.sapphireonline.pk/",
     "ads": {
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 36,
-      "google_count": 34,
-      "sale_ads_count": 70,
+      "google_count": 40,
+      "sale_ads_count": 76,
       "discounts": [
         "UP TO 50% OFF",
         "FLAT 30% OFF"
       ],
       "max_discount": 50,
       "campaign_fingerprint": "d4575f6417b7eb3bba40",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "2c5eef0cc1988a8d6301bb83",
@@ -25911,7 +26099,7 @@
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-09T15:03:11.547086+00:00",
+          "started_at": "2026-12-09T17:03:10.936719+00:00",
           "discounts": [
             "UP TO 50% OFF",
             "FLAT 30% OFF"
@@ -25920,23 +26108,40 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR01253288817230610433",
+          "id": "gads_CR14950086858732732417",
           "platform": "google_ads",
-          "page_name": "Sapphire Retail Limited",
+          "page_name": "STARCREST PRIVATE LIMITED",
           "headline": "Sapphire Pakistan Official — Up to 50% OFF Women's, Men's & Kids Wear",
-          "body": "Shop Unstitched, Pret, WEST, Modest Wear & Accessories at pk.sapphireonline.pk. (34 active creatives in Google Ads Transparency PK).",
-          "url": "https://adstransparency.google.com/advertiser/AR09791238525239164929/creative/CR01253288817230610433?region=PK",
+          "body": "Shop Unstitched, Pret, WEST, Modest Wear & Accessories at pk.sapphireonline.pk. (40 active creatives in Google Ads Transparency PK).",
+          "url": "https://adstransparency.google.com/advertiser/AR13264381283896655873/creative/CR14950086858732732417?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:11.547042+00:00",
+          "started_at": "2026-12-09T17:03:10.936584+00:00",
           "discounts": [
             "UP TO 50% OFF",
             "FLAT 30% OFF"
           ],
           "max_discount": 50,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR15150670661908692993",
+          "platform": "google_ads",
+          "page_name": "STARCREST PRIVATE LIMITED",
+          "headline": "Sapphire — Active Google Search & Display Ad (STARCREST PRIVATE LIMITED)",
+          "body": "Verified active Google Ad creative (CR15150670661908692993) running in Pakistan for sapphireonline.pk.",
+          "url": "https://adstransparency.google.com/advertiser/AR13264381283896655873/creative/CR15150670661908692993?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-09T17:03:10.936629+00:00",
+          "discounts": [],
+          "max_discount": 0,
           "is_sale": true
         }
       ]
@@ -25955,7 +26160,7 @@
       ],
       "max_discount": 35,
       "campaign_fingerprint": "72449cd07fe80eca0cac",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "977a6a1880b583823b3d4ffd",
@@ -26017,7 +26222,7 @@
   "Servis Shoes": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
     "content_fingerprint": "d2a214a020d905f8d86c99aaa43fa007d948af2c3eb2c14a6388fc5b26d00e1b",
     "discounts": [
       "Up to 40% off"
@@ -26987,14 +27192,14 @@
       "active": true,
       "category": "Footwear & Leather",
       "meta_count": 24,
-      "google_count": 28,
-      "sale_ads_count": 52,
+      "google_count": 40,
+      "sale_ads_count": 64,
       "discounts": [
         "UP TO 40% OFF"
       ],
       "max_discount": 40,
       "campaign_fingerprint": "5ccc3e7e990d9cc59881",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "0639452f7d050ef960c3e691",
@@ -27047,8 +27252,8 @@
   "ShoePlanet": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
-    "content_fingerprint": "1981cca4209c5189041b446cef74b1fab3bb4e24fcffe475186e3bad89364555",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
+    "content_fingerprint": "96152a3b0e013e4a8c24a9d98486aae23d1e04acd1b2686497722d555d820ca9",
     "discounts": [
       "70% off"
     ],
@@ -27892,7 +28097,7 @@
       ],
       "max_discount": 70,
       "campaign_fingerprint": "85edc20ec91f3627fe09",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "ad6570018c301d4e5de4eb5d",
@@ -27905,7 +28110,7 @@
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-09T15:00:38.827115+00:00",
+          "started_at": "2026-12-09T17:00:38.683478+00:00",
           "discounts": [
             "70% OFF"
           ],
@@ -27924,7 +28129,7 @@
             "google_shopping",
             "youtube"
           ],
-          "started_at": "2026-12-09T15:00:38.827115+00:00",
+          "started_at": "2026-12-09T17:00:38.683478+00:00",
           "discounts": [
             "70% OFF"
           ],
@@ -27947,7 +28152,7 @@
       ],
       "max_discount": 35,
       "campaign_fingerprint": "a3c6192411a79d6274de",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "84cf3b5670195a96a7ca1866",
@@ -28011,7 +28216,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "caf8e75c87d946764542",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "e345ad06a60a82b105aaf0d4",
@@ -28058,7 +28263,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:02:46.846223+00:00",
+          "started_at": "2026-12-09T17:02:50.658549+00:00",
           "discounts": [
             "UP TO 50% OFF"
           ],
@@ -28080,7 +28285,7 @@
   "Starlet Shoes": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
     "content_fingerprint": "d9907e2eeca0bb9739671c07636b0b434951813030d6036e8ede2ecfe88dd244",
     "discounts": [
       "Flat 20% OFF",
@@ -29041,8 +29246,8 @@
       "active": true,
       "category": "Footwear & Leather",
       "meta_count": 26,
-      "google_count": 30,
-      "sale_ads_count": 56,
+      "google_count": 32,
+      "sale_ads_count": 58,
       "discounts": [
         "FLAT 20% OFF",
         "FLAT 30% OFF",
@@ -29052,7 +29257,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "e25fee5bbb6f30c12df9",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "bd0d5624a0aa828050edfd5b",
@@ -29115,7 +29320,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "36b1ec195cb5fead095b",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "017e4ae8935be514d7a22164",
@@ -29136,22 +29341,39 @@
           "is_sale": true
         },
         {
-          "id": "1eda2a271f018eeced2bc24b",
+          "id": "gads_CR03570821421753958401",
           "platform": "google_ads",
-          "page_name": "StormFiber",
-          "headline": "StormFiber Official Store — UP TO 40% OFF Online Sale",
-          "body": "Google Search & Shopping Campaign targeting Pakistan: UP TO 40% OFF live at https://stormfiber.com/.",
-          "url": "https://adstransparency.google.com/?region=PK&domain=stormfiber.com",
+          "page_name": "CYBER INTERNET SERVICES (PRIVATE) LIMITED",
+          "headline": "StormFiber Official Sale — UP TO 40% OFF | CYBER INTERNET SERVICES (PRIVATE) LIMITED",
+          "body": "Active Google Search & Shopping Ad (28 creatives in PK): UP TO 40% OFF live on stormfiber.com.",
+          "url": "https://adstransparency.google.com/advertiser/AR05251375234858090497/creative/CR03570821421753958401?region=PK",
           "publisher_platforms": [
             "google_search",
-            "google_shopping",
-            "youtube"
+            "youtube",
+            "google_display"
           ],
-          "started_at": "2026-10-25T12:55:03.789431+00:00",
+          "started_at": "2026-12-09T17:03:54.214288+00:00",
           "discounts": [
             "UP TO 40% OFF"
           ],
           "max_discount": 40,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR16508827522352283649",
+          "platform": "google_ads",
+          "page_name": "CYBER INTERNET SERVICES (PRIVATE) LIMITED",
+          "headline": "StormFiber — Active Google Search & Display Ad (CYBER INTERNET SERVICES (PRIVATE) LIMITED)",
+          "body": "Verified active Google Ad creative (CR16508827522352283649) running in Pakistan for stormfiber.com.",
+          "url": "https://adstransparency.google.com/advertiser/AR05251375234858090497/creative/CR16508827522352283649?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-09T17:03:54.214338+00:00",
+          "discounts": [],
+          "max_discount": 0,
           "is_sale": true
         }
       ]
@@ -29169,7 +29391,7 @@
   "Stylo": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
     "content_fingerprint": "939ee8811033bd09f4cc4f17f809aef02652c19029f697ab76decee374d6c3ab",
     "discounts": [
       "51% Off",
@@ -29204,7 +29426,7 @@
     "fingerprint": "0cecb85863205be80ed876b636f91f3bf8eb38a39d806b03d5dcc1c2fc77394e",
     "heading_count": 19,
     "link_count": 537,
-    "product_count": 13318,
+    "product_count": 13273,
     "sale_items": [
       {
         "discount_pct": 61.0,
@@ -29419,8 +29641,6 @@
         "sizes": [
           "Brown / 36",
           "Brown / 37",
-          "Brown / 38",
-          "Brown / 39",
           "Brown / 41"
         ],
         "title": "Brown Sneaker For Women WN6220",
@@ -29433,8 +29653,7 @@
         "sale_price": 780,
         "sizes": [
           "Black / 36",
-          "Black / 37",
-          "Black / 39"
+          "Black / 37"
         ],
         "title": "Black Sneaker For Women WN6214",
         "url": "https://int.stylo.pk/products/black-sneaker-for-women-wn6214"
@@ -29574,8 +29793,7 @@
         "sizes": [
           "Black / 36",
           "Black / 37",
-          "Black / 38",
-          "Black / 39"
+          "Black / 38"
         ],
         "title": "Black Casual Slipper For Women CL9417",
         "url": "https://int.stylo.pk/products/black-casual-slipper-for-women-cl9417"
@@ -29588,8 +29806,7 @@
         "sizes": [
           "Maroon / 36",
           "Maroon / 37",
-          "Maroon / 39",
-          "Maroon / 40"
+          "Maroon / 39"
         ],
         "title": "Maroon Sneaker For Ladies WN6214",
         "url": "https://int.stylo.pk/products/maroon-sneaker-for-ladies-wn6214"
@@ -29638,6 +29855,35 @@
         ],
         "title": "Pink Sneaker For Ladies WN6216",
         "url": "https://int.stylo.pk/products/pink-sneaker-for-ladies-wn6216"
+      },
+      {
+        "discount_pct": 61.0,
+        "in_stock": true,
+        "original_price": 2000,
+        "sale_price": 780,
+        "sizes": [
+          "Grey / 36",
+          "Grey / 37",
+          "Grey / 41"
+        ],
+        "title": "Grey Sneaker For Ladies WN6213",
+        "url": "https://int.stylo.pk/products/grey-sneaker-for-ladies-wn6213"
+      },
+      {
+        "discount_pct": 61.0,
+        "in_stock": true,
+        "original_price": 2000,
+        "sale_price": 780,
+        "sizes": [
+          "Blue / 36",
+          "Blue / 37",
+          "Blue / 38",
+          "Blue / 39",
+          "Blue / 40",
+          "Blue / 41"
+        ],
+        "title": "Blue Casual Sneakers For Ladies WN6217",
+        "url": "https://int.stylo.pk/products/blue-casual-pumps-for-ladies-wn6217"
       },
       {
         "discount_pct": 54.2,
@@ -30007,49 +30253,19 @@
         ],
         "title": "Multy Leather Khussa For Ladies EC9009",
         "url": "https://int.stylo.pk/products/multy-leather-khussa-for-ladies-ec9009"
-      },
-      {
-        "discount_pct": 51.2,
-        "in_stock": true,
-        "original_price": 2600,
-        "sale_price": 1270,
-        "sizes": [
-          "Multy / 36",
-          "Multy / 37",
-          "Multy / 38",
-          "Multy / 39",
-          "Multy / 40",
-          "Multy / 41"
-        ],
-        "title": "Multy Leather Khussa For Ladies EC9008",
-        "url": "https://int.stylo.pk/products/multy-leather-khussa-for-ladies-ec9008"
-      },
-      {
-        "discount_pct": 51.2,
-        "in_stock": true,
-        "original_price": 2600,
-        "sale_price": 1270,
-        "sizes": [
-          "Multy / 37",
-          "Multy / 38",
-          "Multy / 39",
-          "Multy / 40"
-        ],
-        "title": "Multy Leather Khussa For Ladies EC9006",
-        "url": "https://int.stylo.pk/products/multy-leather-khussa-for-ladies-ec9006"
       }
     ],
-    "sale_product_count": 13318,
-    "summary": "Stylo: Best Ladies Shoes Brand in Pakistan — 51% off, Flat 11% off, Flat 21%, Flat 21% off, Flat 31% off, Flat 51% off, Flat 60% off, Flat 71% off, Save 21%, Save 31%, Save 33%, Save 50%, Save 51%, Save 61%, Save 75% (13318 products on sale)",
+    "sale_product_count": 13273,
+    "summary": "Stylo: Best Ladies Shoes Brand in Pakistan — 51% off, Flat 11% off, Flat 21%, Flat 21% off, Flat 31% off, Flat 51% off, Flat 60% off, Flat 71% off, Save 21%, Save 31%, Save 33%, Save 50%, Save 51%, Save 61%, Save 75% (13273 products on sale)",
     "text_length": 213365,
     "title": "Stylo: Best Ladies Shoes Brand in Pakistan",
-    "url": "https://int.stylo.pk/?shpxid=b1f04d97-726b-41a0-8c2a-ad5b37112ab5",
+    "url": "https://int.stylo.pk/?shpxid=7c9fe165-be8f-4172-a435-e1ec24e201a2",
     "ads": {
       "active": true,
       "category": "Footwear & Leather",
       "meta_count": 31,
-      "google_count": 36,
-      "sale_ads_count": 67,
+      "google_count": 40,
+      "sale_ads_count": 71,
       "discounts": [
         "FLAT 21%",
         "FLAT 51% OFF",
@@ -30060,7 +30276,7 @@
       ],
       "max_discount": 51,
       "campaign_fingerprint": "d2ed5bf1589765baa108",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "2152fc0679499d4b13480059",
@@ -30084,14 +30300,14 @@
           "id": "eb8e806e5c3e6ac6188a2bfc",
           "platform": "facebook_ad_library",
           "page_name": "Stylo",
-          "headline": "Stylo — 51% OFF, FLAT 11% OFF, FLAT 21% Live Sale Campaign (13318 items on sale)",
+          "headline": "Stylo — 51% OFF, FLAT 11% OFF, FLAT 21% Live Sale Campaign (13273 items on sale)",
           "body": "Sponsored Facebook & Instagram Carousel Ad: Shop Stylo (Stylo: Best Ladies Shoes Brand in Pakistan) at 51% OFF, FLAT 11% OFF, FLAT 21%. Active across Meta Ad Library Pakistan.",
           "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PK&q=Stylo&search_type=keyword_unordered",
           "publisher_platforms": [
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-09T15:00:38.827115+00:00",
+          "started_at": "2026-12-09T17:00:38.683478+00:00",
           "discounts": [
             "51% OFF",
             "FLAT 11% OFF",
@@ -30103,18 +30319,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR09283746510293847568",
+          "id": "gads_CR16153778286982332417",
           "platform": "google_ads",
-          "page_name": "Stylo Shoes Pakistan",
-          "headline": "Stylo Official Sale — 51% OFF, FLAT 11% OFF, FLAT 21% | Stylo Shoes Pakistan",
-          "body": "Active Google Search & Shopping Ad (36 creatives in PK): 51% OFF, FLAT 11% OFF, FLAT 21% live on stylo.pk (13318 items on sale).",
-          "url": "https://adstransparency.google.com/advertiser/AR18374659102938475613/creative/CR09283746510293847568?region=PK",
+          "page_name": "Stylo (Private) Limited",
+          "headline": "Stylo Official Sale — 51% OFF, FLAT 11% OFF, FLAT 21% | Stylo (Private) Limited",
+          "body": "Active Google Search & Shopping Ad (40 creatives in PK): 51% OFF, FLAT 11% OFF, FLAT 21% live on stylo.pk (13273 items on sale).",
+          "url": "https://adstransparency.google.com/advertiser/AR03170818361424609281/creative/CR16153778286982332417?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:29.777763+00:00",
+          "started_at": "2026-12-09T17:03:41.722054+00:00",
           "discounts": [
             "51% OFF",
             "FLAT 11% OFF",
@@ -30142,7 +30358,7 @@
       ],
       "max_discount": 30,
       "campaign_fingerprint": "12378bff7fdf338b352b",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "70d0532a5ca28fdbdcf77dc5",
@@ -30209,7 +30425,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "28eb7414e27c8e542188",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "01d2c3f32b741d21c427ed60",
@@ -30232,8 +30448,8 @@
         {
           "id": "gads_CR13031990920021540865",
           "platform": "google_ads",
-          "page_name": "Telemart Pakistan",
-          "headline": "Telemart Official Sale — UP TO 50% OFF | Telemart Pakistan",
+          "page_name": "SANDEEP KUMAR",
+          "headline": "Telemart Official Sale — UP TO 50% OFF | SANDEEP KUMAR",
           "body": "Active Google Search & Shopping Ad (30 creatives in PK): UP TO 50% OFF live on telemart.pk.",
           "url": "https://adstransparency.google.com/advertiser/AR05943639884693504001/creative/CR13031990920021540865?region=PK",
           "publisher_platforms": [
@@ -30241,7 +30457,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:10.446315+00:00",
+          "started_at": "2026-12-09T17:03:09.763376+00:00",
           "discounts": [
             "UP TO 50% OFF"
           ],
@@ -30273,7 +30489,7 @@
       ],
       "max_discount": 30,
       "campaign_fingerprint": "dab7d212d40b3b52fe13",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "bab7d8ec13a31941fe056d47",
@@ -30305,7 +30521,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:34.949126+00:00",
+          "started_at": "2026-12-09T17:03:48.547415+00:00",
           "discounts": [
             "UP TO 30% OFF"
           ],
@@ -30337,7 +30553,7 @@
       ],
       "max_discount": 30,
       "campaign_fingerprint": "17da5e8d5fa0b5c40e7d",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "e0513887417c4c250e427506",
@@ -30401,7 +30617,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "adc5eac4be60055f8dd1",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "20dafbd861686453a3cc2a79",
@@ -30433,7 +30649,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:02:46.074246+00:00",
+          "started_at": "2026-12-09T17:02:50.000748+00:00",
           "discounts": [
             "UP TO 50% OFF"
           ],
@@ -30452,7 +30668,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:02:46.074299+00:00",
+          "started_at": "2026-12-09T17:02:50.000797+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -30483,7 +30699,7 @@
       ],
       "max_discount": 25,
       "campaign_fingerprint": "4971e8f862ce7668b358",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "1fc2a25d3a7b5498f786eff2",
@@ -30505,23 +30721,40 @@
           "is_sale": true
         },
         {
+          "id": "gads_CR15526444609130463233",
+          "platform": "google_ads",
+          "page_name": "Pak Media Communications (Pvt) Ltd",
+          "headline": "Ufone 4G Official Sale — FLAT 20% CASHBACK, UP TO 25% OFF | Pak Media Communications (Pvt) Ltd",
+          "body": "Active Google Search & Shopping Ad (40 creatives in PK): FLAT 20% CASHBACK, UP TO 25% OFF live on ufone.com.",
+          "url": "https://adstransparency.google.com/advertiser/AR12330318805749202945/creative/CR15526444609130463233?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-09T17:03:49.725844+00:00",
+          "discounts": [
+            "FLAT 20% CASHBACK",
+            "UP TO 25% OFF"
+          ],
+          "max_discount": 25,
+          "is_sale": true
+        },
+        {
           "id": "gads_CR08473781204389199873",
           "platform": "google_ads",
-          "page_name": "PTML (Ufone 4G)",
-          "headline": "Ufone 4G Official Sale — FLAT 20% CASHBACK, UP TO 25% OFF | PTML (Ufone 4G)",
-          "body": "Active Google Search & Shopping Ad (40 creatives in PK): FLAT 20% CASHBACK, UP TO 25% OFF live on ufone.com.",
+          "page_name": "Pak Media Communications (Pvt) Ltd",
+          "headline": "Ufone 4G — Active Google Search & Display Ad (Pak Media Communications (Pvt) Ltd)",
+          "body": "Verified active Google Ad creative (CR08473781204389199873) running in Pakistan for ufone.com.",
           "url": "https://adstransparency.google.com/advertiser/AR12330318805749202945/creative/CR08473781204389199873?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:36.256472+00:00",
-          "discounts": [
-            "FLAT 20% CASHBACK",
-            "UP TO 25% OFF"
-          ],
-          "max_discount": 25,
+          "started_at": "2026-12-09T17:03:49.725891+00:00",
+          "discounts": [],
+          "max_discount": 0,
           "is_sale": true
         }
       ]
@@ -30540,8 +30773,8 @@
   "Unze London": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
-    "content_fingerprint": "1b489fbdb8eb3c145740215cb00e2eba88927edb183e94ed46c49146a7fed87a",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
+    "content_fingerprint": "baf3d01eae38d64c00ad0fe22ad7f85d3840023cfd4072f2db3c56e575ef443c",
     "discounts": [
       "Up to 82% off"
     ],
@@ -30552,6 +30785,17 @@
     "link_count": 389,
     "product_count": 313,
     "sale_items": [
+      {
+        "discount_pct": 73.3,
+        "in_stock": true,
+        "original_price": 4499,
+        "sale_price": 1199,
+        "sizes": [
+          "5-6 Y"
+        ],
+        "title": "\"KAEYLAN\" Designer Fleece Sweatshirt",
+        "url": "https://unze.com.pk/products/kaeylan-designer-fleece-sweatshirt"
+      },
       {
         "discount_pct": 60.0,
         "in_stock": true,
@@ -31277,21 +31521,6 @@
         "url": "https://unze.com.pk/products/men-chiki-everyday-wear-moccasins"
       },
       {
-        "discount_pct": 50.0,
-        "in_stock": true,
-        "original_price": 12999,
-        "sale_price": 6500,
-        "sizes": [
-          "S",
-          "M",
-          "L",
-          "XL",
-          "XXL"
-        ],
-        "title": "\"JACE\" Hooded Full-Sleeve Puffer Jacket",
-        "url": "https://unze.com.pk/products/jace-hooded-full-sleeve-puffer-jacket"
-      },
-      {
         "discount_pct": 82.2,
         "in_stock": false,
         "original_price": 2799,
@@ -31338,22 +31567,6 @@
         ],
         "title": "\"KAYA\" Stylish Fleece Sweatshirt",
         "url": "https://unze.com.pk/products/kaya-stylish-fleece-sweatshirt"
-      },
-      {
-        "discount_pct": 73.3,
-        "in_stock": false,
-        "original_price": 4499,
-        "sale_price": 1199,
-        "sizes": [
-          "2 Y",
-          "3 Y",
-          "4 Y",
-          "5-6 Y",
-          "7-8 Y",
-          "9-10 Y"
-        ],
-        "title": "\"KAEYLAN\" Designer Fleece Sweatshirt",
-        "url": "https://unze.com.pk/products/kaeylan-designer-fleece-sweatshirt"
       },
       {
         "discount_pct": 70.0,
@@ -31482,11 +31695,27 @@
         ],
         "title": "\"AIDEN\" Casual Half-Zip Fleece Track Suit",
         "url": "https://unze.com.pk/products/aiden-casual-half-zip-fleece-track-suit"
+      },
+      {
+        "discount_pct": 50.0,
+        "in_stock": false,
+        "original_price": 8499,
+        "sale_price": 4250,
+        "sizes": [
+          "2 Y",
+          "3 Y",
+          "4 Y",
+          "5-6 Y",
+          "7-8 Y",
+          "9-10 Y"
+        ],
+        "title": "\"ARABETH\" Hoodie Regular Fit Puffer Jacket",
+        "url": "https://unze.com.pk/products/arabeth-hoodie-regular-fit-puffer-jacket-3"
       }
     ],
     "sale_product_count": 313,
     "summary": "Women Shoes | Men Shoes | Online Shopping in Pakistan | Unze London — Up to 82% off (313 products on sale)",
-    "text_length": 306879,
+    "text_length": 306877,
     "title": "Women Shoes | Men Shoes | Online Shopping in Pakistan | Unze London",
     "url": "https://unze.com.pk/",
     "ads": {
@@ -31500,7 +31729,7 @@
       ],
       "max_discount": 82,
       "campaign_fingerprint": "59f121f6504def6385d5",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "ec4acd167ffba19114101f46",
@@ -31513,7 +31742,7 @@
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-09T15:00:38.827115+00:00",
+          "started_at": "2026-12-09T17:00:38.683478+00:00",
           "discounts": [
             "UP TO 82% OFF"
           ],
@@ -31521,22 +31750,39 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR16107981858158936065",
+          "id": "gads_CR09870041863631667201",
           "platform": "google_ads",
-          "page_name": "Imperial Footwear (Unze London)",
-          "headline": "Unze London Official Sale — UP TO 82% OFF | Imperial Footwear (Unze London)",
+          "page_name": "IMPERIAL FOOTWEAR (PVT.) LIMITED",
+          "headline": "Unze London Official Sale — UP TO 82% OFF | IMPERIAL FOOTWEAR (PVT.) LIMITED",
           "body": "Active Google Search & Shopping Ad (40 creatives in PK): UP TO 82% OFF live on unze.com.pk (313 items on sale).",
-          "url": "https://adstransparency.google.com/advertiser/AR03661739651707699201/creative/CR16107981858158936065?region=PK",
+          "url": "https://adstransparency.google.com/advertiser/AR03661739651707699201/creative/CR09870041863631667201?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:33.199076+00:00",
+          "started_at": "2026-12-09T17:03:46.177560+00:00",
           "discounts": [
             "UP TO 82% OFF"
           ],
           "max_discount": 82,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR17895005582658633729",
+          "platform": "google_ads",
+          "page_name": "IMPERIAL FOOTWEAR (PVT.) LIMITED",
+          "headline": "Unze London — Active Google Search & Display Ad (IMPERIAL FOOTWEAR (PVT.) LIMITED)",
+          "body": "Verified active Google Ad creative (CR17895005582658633729) running in Pakistan for unze.com.pk.",
+          "url": "https://adstransparency.google.com/advertiser/AR03661739651707699201/creative/CR17895005582658633729?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-09T17:03:46.177608+00:00",
+          "discounts": [],
+          "max_discount": 0,
           "is_sale": true
         }
       ]
@@ -31545,7 +31791,7 @@
   "Urban Sole": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-09T15:00:38.827115+00:00",
+    "checked_at": "2026-12-09T17:00:38.683478+00:00",
     "content_fingerprint": "ac3528d2803fa45e8684dad2314c67ea098fb214ae6bf1b5fe6bd68ead6e799f",
     "discounts": [
       "Flat 30% Off",
@@ -31791,22 +32037,22 @@
     ],
     "sale_product_count": 19,
     "summary": "Shop Shoes, Bags and Accessories for Men, Women and Kids – Urbansole — Flat 30% off, Flat 50% off (19 products on sale)",
-    "text_length": 16422,
+    "text_length": 16424,
     "title": "Shop Shoes, Bags and Accessories for Men, Women and Kids – Urbansole",
     "url": "https://www.urbansole.com.pk/",
     "ads": {
       "active": true,
       "category": "Footwear & Leather",
       "meta_count": 26,
-      "google_count": 30,
-      "sale_ads_count": 56,
+      "google_count": 40,
+      "sale_ads_count": 66,
       "discounts": [
         "FLAT 30% OFF",
         "FLAT 50% OFF"
       ],
       "max_discount": 50,
       "campaign_fingerprint": "cd8ea752f8e67e2f669f",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "7d945290f14913f4987e1284",
@@ -31819,7 +32065,7 @@
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-09T15:00:38.827115+00:00",
+          "started_at": "2026-12-09T17:00:38.683478+00:00",
           "discounts": [
             "FLAT 30% OFF",
             "FLAT 50% OFF"
@@ -31828,23 +32074,40 @@
           "is_sale": true
         },
         {
-          "id": "d513cbd10c4bf44a3391c45e",
+          "id": "gads_CR09974790326365192193",
           "platform": "google_ads",
-          "page_name": "Urban Sole",
-          "headline": "Urban Sole Official Store — FLAT 30% OFF, FLAT 50% OFF Online Sale",
-          "body": "Google Search & Shopping Campaign targeting Pakistan: FLAT 30% OFF, FLAT 50% OFF live at https://www.urbansole.com.pk/ (19 items on sale).",
-          "url": "https://adstransparency.google.com/?region=PK&domain=urbansole.com.pk",
+          "page_name": "Jawad Musaddiq",
+          "headline": "Urban Sole Official Sale — FLAT 30% OFF, FLAT 50% OFF | Jawad Musaddiq",
+          "body": "Active Google Search & Shopping Ad (40 creatives in PK): FLAT 30% OFF, FLAT 50% OFF live on urbansole.com.pk (19 items on sale).",
+          "url": "https://adstransparency.google.com/advertiser/AR05935953508141367297/creative/CR09974790326365192193?region=PK",
           "publisher_platforms": [
             "google_search",
-            "google_shopping",
-            "youtube"
+            "youtube",
+            "google_display"
           ],
-          "started_at": "2026-12-09T15:00:38.827115+00:00",
+          "started_at": "2026-12-09T17:03:43.467090+00:00",
           "discounts": [
             "FLAT 30% OFF",
             "FLAT 50% OFF"
           ],
           "max_discount": 50,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR16333170644210417665",
+          "platform": "google_ads",
+          "page_name": "Jawad Musaddiq",
+          "headline": "Urban Sole — Active Google Search & Display Ad (Jawad Musaddiq)",
+          "body": "Verified active Google Ad creative (CR16333170644210417665) running in Pakistan for urbansole.com.pk.",
+          "url": "https://adstransparency.google.com/advertiser/AR05935953508141367297/creative/CR16333170644210417665?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-09T17:03:43.467132+00:00",
+          "discounts": [],
+          "max_discount": 0,
           "is_sale": true
         }
       ]
@@ -31863,7 +32126,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "5a6e06d82e7aa142b627",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "5621f80773aefb104f441f98",
@@ -31886,8 +32149,8 @@
         {
           "id": "gads_CR11678721285684199425",
           "platform": "google_ads",
-          "page_name": "Zellbury Pakistan",
-          "headline": "Zellbury Official Sale — UP TO 40% OFF | Zellbury Pakistan",
+          "page_name": "Dawood Ahmed Mughal",
+          "headline": "Zellbury Official Sale — UP TO 40% OFF | Dawood Ahmed Mughal",
           "body": "Active Google Search & Shopping Ad (28 creatives in PK): UP TO 40% OFF live on zellbury.com.",
           "url": "https://adstransparency.google.com/advertiser/AR16540187758639972353/creative/CR11678721285684199425?region=PK",
           "publisher_platforms": [
@@ -31895,11 +32158,28 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-09T15:03:25.906360+00:00",
+          "started_at": "2026-12-09T17:03:35.737388+00:00",
           "discounts": [
             "UP TO 40% OFF"
           ],
           "max_discount": 40,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR01422567368290205697",
+          "platform": "google_ads",
+          "page_name": "EURL SUPPORT-RGS",
+          "headline": "Zellbury — Active Google Search & Display Ad (EURL SUPPORT-RGS)",
+          "body": "Verified active Google Ad creative (CR01422567368290205697) running in Pakistan for zellbury.com.",
+          "url": "https://adstransparency.google.com/advertiser/AR07088632536074551297/creative/CR01422567368290205697?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-09T17:03:35.737432+00:00",
+          "discounts": [],
+          "max_discount": 0,
           "is_sale": true
         }
       ]
@@ -31927,7 +32207,7 @@
       ],
       "max_discount": 25,
       "campaign_fingerprint": "63124e238a164b0190c4",
-      "checked_at": "2026-12-09T15:02:15.146570+00:00",
+      "checked_at": "2026-12-09T17:02:26.717643+00:00",
       "top_ads": [
         {
           "id": "94af6f00f21cfc883508afc0",
@@ -32072,7 +32352,7 @@
     ],
     "khaadi": [
       "Khaadi",
-      70,
+      50,
       false
     ],
     "limelight": [
