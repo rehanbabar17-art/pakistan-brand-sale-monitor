@@ -38,10 +38,18 @@ def save_sent_alerts(alerts_dict):
     SENT_ALERTS_PATH.write_text(json.dumps(alerts_dict, indent=2) + "\n", encoding="utf-8")
 
 
-def is_duplicate(alert_text, sent_alerts):
+def is_duplicate(alert_text, sent_alerts, ttl_days=None):
     alert_hash = hashlib.sha256(alert_text.encode("utf-8")).hexdigest()[:16]
     if alert_hash in sent_alerts:
-        return True
+        if ttl_days is None:
+            return True
+        try:
+            prev_ts = datetime.fromisoformat(sent_alerts[alert_hash].replace("Z", "+00:00"))
+            age_days = (datetime.now(timezone.utc) - prev_ts).total_seconds() / 86400
+            if age_days < ttl_days:
+                return True
+        except Exception:
+            return True
     sent_alerts[alert_hash] = datetime.now(timezone.utc).isoformat()
     # Keep up to 2500 entries so active brand hashes are never evicted
     if len(sent_alerts) > 2500:
@@ -49,6 +57,15 @@ def is_duplicate(alert_text, sent_alerts):
         for k, _ in oldest:
             del sent_alerts[k]
     return False
+
+
+SALE_LAUNCH_RE = re.compile(
+    r"\b(sale\s+is\s+(?:now\s+)?live|now\s+live|live\s+in[\s-]*stores|live\s+online|"
+    r"sale\s+is\s+here|year[\s-]*end\s+sale|mid[\s-]*winter\s+sale|winter\s+clearance\s+sale|"
+    r"end\s+of\s+season\s+sale|mega\s+sale|flash\s+sale|new\s+year\s+sale|"
+    r"blessed\s+friday|black\s+friday|11\.11|12\.12|azadi\s+sale|eid\s+sale)\b",
+    re.I,
+)
 DISCOUNT_RE = re.compile(
     r"\b(?:(?:up\s*to|flat)\s*)?\d{1,3}(?:\.\d+)?\s*%\s*(?:off|discount)\b"
     r"|\b(?:save|flat)\s+(?:up\s*to\s*)?\d{1,3}(?:\.\d+)?\s*%",
@@ -800,9 +817,10 @@ def check_brand(brand_url, fb_page_url=None):
     sale_product_count = shopify_count if shopify_count > 0 else (len(products) if active else 0)
     fingerprint = make_fingerprint(title, headings, products, discounts)
     content_fingerprint = make_content_fingerprint(title, headings, links, discounts, lower_text)
+    cleaned_discounts = clean_discounts(discounts) if discounts else []
     summary = title.strip() or "Active sale page"
-    if discounts:
-        summary += f" — {', '.join(clean_discounts(discounts))}"
+    if cleaned_discounts:
+        summary += f" — {', '.join(cleaned_discounts)}"
     if card_promos:
         card_str = ", ".join(cp["details"] for cp in card_promos[:2])
         summary += f" | Card Promo: {card_str}"
@@ -823,7 +841,7 @@ def check_brand(brand_url, fb_page_url=None):
         "link_count": len(links),
         "heading_count": len(headings),
         "text_length": len(lower_text),
-        "discounts": discounts,
+        "discounts": cleaned_discounts,
     }, final_url
 def extract_product_price(page_html):
     patterns = (
@@ -921,6 +939,8 @@ def send_ntfy_alerts(alerts):
         tag = "bell"
         if "card promo:" in lower_title:
             tag = "credit_card,tada"
+        elif "sale launch:" in lower_title:
+            tag = "fire,mega"
         elif "top deal" in lower_title or "50%" in lower_title or "60%" in lower_title or "70%" in lower_title:
             tag = "fire,loudspeaker" if ("ad" in lower_title or "campaign" in lower_title) else "fire"
         elif "ad" in lower_title or "campaign" in lower_title:
@@ -1129,6 +1149,18 @@ def discount_tier_bucket(pct):
         return 0
 
 
+def is_sale_catalog_surge(previous, current):
+    """
+    Detect when a brand that already has stale clearance items (e.g. 40 leftover items at 71% off)
+    launches a real storewide sale causing its sale catalog to surge dramatically (e.g. 40 -> 309).
+    """
+    if not previous or not isinstance(previous, dict) or not current or not current.get("active"):
+        return False
+    prev_count = int(previous.get("sale_product_count") or previous.get("product_count") or 0)
+    curr_count = int(current.get("sale_product_count") or current.get("product_count") or 0)
+    return curr_count >= 50 and prev_count > 0 and curr_count >= max(prev_count * 2, prev_count + 50)
+
+
 def is_significant_brand_sale_change(previous, current):
     """
     Return True ONLY when a brand has a significant sale event worth notifying:
@@ -1269,9 +1301,11 @@ def run(config_path, state_path, telegram_config, force_alert=False, links_confi
             bkey = normalize_brand_key(name)
             disc = max_discount_percent(result.get("discounts", []))
             tier_key = f"sig_sale::{bkey}::tier_{discount_tier_bucket(disc)}"
+            bucket_14d = int(time.time() // (14 * 86400))
 
+            # 1. Standard sale activation / >=10% tier jump (21-day TTL so new seasonal sales aren't permanently muted)
             if is_significant_brand_sale_change(previous, result) or force_alert:
-                if bkey not in alerted_brands_this_run and (force_alert or not is_duplicate(tier_key, sent)):
+                if bkey not in alerted_brands_this_run and (force_alert or not is_duplicate(tier_key, sent, ttl_days=21)):
                     alerted_brands_this_run.add(bkey)
                     sale_count = result.get("sale_product_count") or result.get("product_count") or 0
                     count_info = f" ({sale_count} products on sale)" if sale_count > 0 else ""
@@ -1283,6 +1317,62 @@ def run(config_path, state_path, telegram_config, force_alert=False, links_confi
                         alerts.append(f"{name} has a new sale active{count_info}\n{result['summary']}\n{final_url}")
             elif result.get("active"):
                 is_duplicate(tier_key, sent)
+
+            # 2. Major sale catalog surge (catches new storewide sales launching on brands that already kept clearance items active)
+            if is_sale_catalog_surge(previous, result):
+                prev_cnt = int((previous or {}).get("sale_product_count") or (previous or {}).get("product_count") or 0)
+                curr_cnt = int(result.get("sale_product_count") or result.get("product_count") or 0)
+                surge_key = f"sig_surge::{bkey}::{bucket_14d}"
+                if bkey not in alerted_brands_this_run and (force_alert or not is_duplicate(surge_key, sent)):
+                    alerted_brands_this_run.add(bkey)
+                    fb_note = ""
+                    fb_posts = result.get("facebook_posts") or []
+                    if fb_posts:
+                        fb_note = f"\nFB: {fb_posts[0].get('message', '')[:200]}"
+                    disc_label = f" (up to {disc:.0f}% off)" if disc > 0 else ""
+                    alerts.insert(
+                        0,
+                        f"SALE LAUNCH: {name} — {prev_cnt} -> {curr_cnt} products on sale{disc_label}!"
+                        f"{fb_note}\n{result['summary']}\n{final_url}",
+                    )
+
+            # 3. Dedicated alert pipeline for brand-new Facebook sale launch posts (last 48h, max 1 alert per brand/tier/14d)
+            fb_posts = result.get("facebook_posts") or []
+            prev_fb_sigs = {
+                (int(p.get("created_time") or 0), " ".join((p.get("message") or "").split())[:60].lower())
+                for p in ((previous or {}).get("facebook_posts") or [])
+                if isinstance(p, dict)
+            }
+            now_ts = time.time()
+            for fbp in fb_posts:
+                if not isinstance(fbp, dict):
+                    continue
+                fp_ts = int(fbp.get("created_time") or 0)
+                fp_msg = str(fbp.get("message") or "").strip()
+                if not fp_msg:
+                    continue
+                fp_sig = (fp_ts, " ".join(fp_msg.split())[:60].lower())
+                if fp_sig in prev_fb_sigs and not force_alert:
+                    continue
+                if fp_ts and (now_ts - fp_ts) > 48 * 3600 and not force_alert:
+                    continue
+                fp_discs = fbp.get("discounts") or []
+                fp_max_disc = max_discount_percent(fp_discs)
+                has_launch_phrase = bool(SALE_LAUNCH_RE.search(fp_msg))
+                if not (has_launch_phrase or fp_max_disc >= 20):
+                    continue
+                fb_key = f"sig_fb_sale::{bkey}::tier_{discount_tier_bucket(fp_max_disc)}::{bucket_14d}"
+                if bkey in alerted_brands_this_run:
+                    is_duplicate(fb_key, sent)
+                    continue
+                if force_alert or not is_duplicate(fb_key, sent):
+                    alerted_brands_this_run.add(bkey)
+                    fp_label = f" — {', '.join(fp_discs[:2])}" if fp_discs else ""
+                    alerts.insert(
+                        0,
+                        f"SALE LAUNCH: {name}{fp_label} (Facebook)\n{fp_msg[:260]}\n{final_url}",
+                    )
+                    break
 
             # Separate alert pipeline for card/bank-specific promos (e.g. PayPak, HBL, Meezan, Alfalah)
             # so a new card offer notifies even if the brand already had an active storewide sale.
