@@ -12,7 +12,7 @@
       ],
       "max_discount": 35,
       "campaign_fingerprint": "54ef9321db1c119b3d58",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "82a8b79f38ec6865600a2159",
@@ -79,7 +79,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "4ed1cb3561b95074f207",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "391edc7ce2111afe1e2e6379",
@@ -156,8 +156,23 @@
       ],
       "max_discount": 30,
       "campaign_fingerprint": "c61ca9541a594679b080",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
+        {
+          "id": "14ef31a2b3c186b2213b643a",
+          "platform": "facebook_ad_library",
+          "page_name": "Agha Noor",
+          "headline": "Agha Noor Facebook Post — #AghaNoor’s festive formals : Perfect for dawat’s and post wedding festivities, shop all n",
+          "body": "#AghaNoor’s festive formals : Perfect for dawat’s and post wedding festivities, shop all new in stores and online on www.aghanoorofficial.com, we ship worldwide!",
+          "url": "https://www.facebook.com/aghanoorpk",
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "started_at": "2026-12-25T08:43:32+00:00",
+          "discounts": [],
+          "max_discount": 0,
+          "is_sale": true
+        },
         {
           "id": "a6d2a34520a227ecf3d52c04",
           "platform": "facebook_ad_library",
@@ -187,21 +202,6 @@
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
-        },
-        {
-          "id": "dc7e4c8bc488543d2a2a08ee",
-          "platform": "facebook_ad_library",
-          "page_name": "Agha Noor",
-          "headline": "Agha Noor Facebook Post — Agha Noor’s Festive Formals : Elevate your everyday in our gorgeous sets, with the most in",
-          "body": "Agha Noor’s Festive Formals : Elevate your everyday in our gorgeous sets, with the most intricate detailing, style up or down according to the occasion. Explore all new arrivals on www.aghanoorofficial.com",
-          "url": "https://www.facebook.com/aghanoorpk",
-          "publisher_platforms": [
-            "facebook"
-          ],
-          "started_at": "2026-12-24T08:37:38+00:00",
-          "discounts": [],
-          "max_discount": 0,
-          "is_sale": true
         }
       ]
     },
@@ -228,7 +228,7 @@
       ],
       "max_discount": 35,
       "campaign_fingerprint": "a960358ee8dd2c0325fa",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "0baa35be743ba1a931b47f9f",
@@ -275,7 +275,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:32.720978+00:00",
+          "started_at": "2026-12-25T09:02:44.321055+00:00",
           "discounts": [
             "UP TO 35% OFF"
           ],
@@ -297,8 +297,8 @@
   "Alkaram Studio": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
-    "content_fingerprint": "e082152e893dd814ac0a9825ac773fbefbfebfef112302ecec76ddc078bd61cc",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
+    "content_fingerprint": "ed116b3af5a872dd5225a550377cec217712fa01858a0f368a256fca17ca3f9a",
     "discounts": [
       "30% off",
       "40% off",
@@ -795,6 +795,20 @@
       {
         "discount_pct": 40.0,
         "in_stock": true,
+        "original_price": 6390,
+        "sale_price": 3834,
+        "sizes": [
+          "6 / Red",
+          "8 / Red",
+          "10 / Red",
+          "16 / Red"
+        ],
+        "title": "READY TO WEAR",
+        "url": "https://www.alkaramstudio.com/products/rtw-shirt-shalwar-bj187-9-2p25-red"
+      },
+      {
+        "discount_pct": 40.0,
+        "in_stock": true,
         "original_price": 6290,
         "sale_price": 3774,
         "sizes": [
@@ -979,17 +993,6 @@
         ],
         "title": "UNSTITCHED",
         "url": "https://www.alkaramstudio.com/products/2-piece-dyed-jacquard-suit-with-dyed-cambric-trouser-j-10-25-1-white"
-      },
-      {
-        "discount_pct": 40.0,
-        "in_stock": true,
-        "original_price": 4490,
-        "sale_price": 2694,
-        "sizes": [
-          "Blue / KHADDAR"
-        ],
-        "title": "UNSTITCHED",
-        "url": "https://www.alkaramstudio.com/products/rts-shirt-trouser-fw-122-1-25-1-blue"
       }
     ],
     "sale_product_count": 1542,
@@ -1012,7 +1015,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "e54d7391dcf4a188ebf7",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "37b3637a46b0bff569519bc9",
@@ -1043,7 +1046,7 @@
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-25T07:00:47.628002+00:00",
+          "started_at": "2026-12-25T09:00:35.968685+00:00",
           "discounts": [
             "30% OFF",
             "40% OFF",
@@ -1055,18 +1058,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR12541046849231912961",
+          "id": "gads_CR17163921497983549441",
           "platform": "google_ads",
           "page_name": "AL-KARAM TEXTILE MILLS (PRIVATE) LIMITED",
           "headline": "Alkaram Studio Official Sale — 30% OFF, 40% OFF, FLAT 30% | AL-KARAM TEXTILE MILLS (PRIVATE) LIMITED",
           "body": "Active Google Search & Shopping Ad (40 creatives in PK): 30% OFF, 40% OFF, FLAT 30% live on alkaramstudio.com (1542 items on sale).",
-          "url": "https://adstransparency.google.com/advertiser/AR04513419159559733249/creative/CR12541046849231912961?region=PK",
+          "url": "https://adstransparency.google.com/advertiser/AR04513419159559733249/creative/CR17163921497983549441?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:38.855760+00:00",
+          "started_at": "2026-12-25T09:02:49.328062+00:00",
           "discounts": [
             "30% OFF",
             "40% OFF",
@@ -1096,7 +1099,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "c949392a7e94e0e2cfa0",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "c442a711791b7e451b88867b",
@@ -1165,49 +1168,52 @@
   "Asim Jofa": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
-    "content_fingerprint": "f3c7cffc83d9c024da2e5322f31342ca4bf04fe4b8996a434acad722e0ab0ada",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
+    "content_fingerprint": "ad5835103030dcf664954bdc11d64f1ada88ab84ad2c99528d57b726198d2a81",
     "discounts": [
       "30% off",
       "40% off",
       "50% off",
+      "Up to 50% off",
       "Up to 60% off",
       "Upto50% off"
     ],
     "facebook_page": "https://www.facebook.com/asimjofaofficial",
     "facebook_posts": [
       {
-        "created_time": 1798182008,
+        "created_time": 1798189216,
         "discounts": [
           "30% off",
           "Upto50% off"
         ],
-        "message": "⏰ 24 HOURS. Countless reasons to shop! The Asim Jofa Year-End Sale is almost over! UP TO 50%, 40% & 30% OFF Your favorites are calling. Don't wait! SHOP NOW! #asimjofa #asimjofayearendsale #yearendsale [ Asim Jofa, Year End Sale, Pakistani Fashion, Upto50% off, sale alert, Fashio",
+        "message": "⏳ YOUR LAST 24 HOURS TO SAVE! The Asim Jofa Year-End Sale is almost at its end! Shop now and enjoy UP TO 50%, 40% & 30% OFF on selected styles. Your dream look at an amazing price? Don't let it slip away! 🛍️ SHOP NOW! #asimjofa #asimjofayearendsale #yearendsale [ Asim Jofa, Year ",
         "url": "https://www.facebook.com/asimjofaofficial"
       },
       {
-        "created_time": 1798122656,
+        "created_time": 1798187481,
         "discounts": [
+          "Up to 50% off",
+          "40% off",
           "30% off",
           "Upto50% off"
         ],
-        "message": "🚨 THE FINAL 48 HOURS ARE HERE! Your last chance to enjoy the Asim Jofa Year-End Sale! Get UP TO 50%, 40% & 30% OFF on your favourite styles. Don't miss out on the deals you've been waiting for! 🛍️ Shop Now! #asimjofa #asimjofayearendsale #yearendsale [ Asim Jofa, Year End Sale, P",
+        "message": "LAST CHANCE TO SAVE! ⏳ The Asim Jofa Year-End Sale is almost over! UP TO 50% OFF | 40% OFF | 30% OFF Your favorite designs at prices you'll love. Hurry, shop now! #asimjofa #asimjofayearendsale #yearendsale [ Asim Jofa, Year End Sale, Pakistani Fashion, Upto50% off, sale alert, F",
         "url": "https://www.facebook.com/asimjofaofficial"
       },
       {
-        "created_time": 1798121982,
+        "created_time": 1798185615,
         "discounts": [
           "30% off",
           "Upto50% off"
         ],
-        "message": "🚨 Time is running out! Your favourite Asim Jofa styles are waiting for you at incredible prices! UP TO 50%, 40% & 30% OFF The Year-End Sale is ending soon. Hurry, shop now! #asimjofa #asimjofayearendsale #yearendsale [ Asim Jofa, Year End Sale, Pakistani Fashion, Upto50% off, sal",
+        "message": "Your favorite styles. Unmissable prices. One last chance! The Asim Jofa Year-End Sale is ending soon. Enjoy UP TO 50%, 40% & 30% OFF before the offers are gone! Don't miss your chance. Shop now! #asimjofa #asimjofayearendsale #yearendsale [ Asim Jofa, Year End Sale, Pakistani Fas",
         "url": "https://www.facebook.com/asimjofaofficial"
       }
     ],
-    "fingerprint": "93058ec9fe1df2f8d5db9bd1d0c2c8cbecc4719e278100fab3140a19435e9198",
+    "fingerprint": "a8d38f81cce527fcfbb98b7e837bfe8ba8ae4c9b4e7b5cc3dcc536ede11c1d28",
     "heading_count": 28,
     "link_count": 255,
-    "product_count": 879,
+    "product_count": 878,
     "sale_items": [
       {
         "discount_pct": 60.0,
@@ -1859,19 +1865,19 @@
         "url": "https://asimjofa.com/products/ajso-407-unstitched-2-pcs-shirt-dupatta"
       },
       {
-        "discount_pct": 30.0,
-        "in_stock": false,
-        "original_price": 9374,
-        "sale_price": 6562,
+        "discount_pct": 60.0,
+        "in_stock": true,
+        "original_price": 6250,
+        "sale_price": 2500,
         "sizes": [
           "Standard"
         ],
-        "title": "AJULFH-08 Embroidered Chiffon Unstitched 3 Pcs",
-        "url": "https://asimjofa.com/products/ajulfh-08-embroidered-chiffon-unstitched-3-pcs"
+        "title": "AJSO-363 Unstitched 2 Pcs Shirt Dupatta",
+        "url": "https://asimjofa.com/products/ajso-363-unstitched-2-pcs-shirt-dupatta"
       }
     ],
-    "sale_product_count": 879,
-    "summary": "Asim Jofa | Luxury Designer Clothing & Fashion Brand in Pakistan — 30% off, 40% off, 50% off, Up to 60% off, Upto50% off (879 products on sale)",
+    "sale_product_count": 878,
+    "summary": "Asim Jofa | Luxury Designer Clothing & Fashion Brand in Pakistan — 30% off, 40% off, 50% off, Up to 50% off, Up to 60% off, Upto50% off (878 products on sale)",
     "text_length": 98637,
     "title": "Asim Jofa | Luxury Designer Clothing & Fashion Brand in Pakistan",
     "url": "https://asimjofa.com/",
@@ -1879,32 +1885,32 @@
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 28,
-      "google_count": 33,
-      "sale_ads_count": 61,
+      "google_count": 40,
+      "sale_ads_count": 68,
       "discounts": [
         "UP TO 50%",
         "30% OFF",
         "UPTO50% OFF",
-        "GET UP TO 50%",
+        "UP TO 50% OFF",
         "40% OFF",
         "50% OFF",
         "UP TO 60% OFF"
       ],
       "max_discount": 60,
       "campaign_fingerprint": "16bd023dc164c6a47eec",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
-          "id": "922f6b7eab2b334528a8b247",
+          "id": "47062d5a3a8c22691a3a83a0",
           "platform": "facebook_ad_library",
           "page_name": "Asim Jofa",
-          "headline": "Asim Jofa Facebook Post — ⏰ 24 HOURS. Countless reasons to shop!",
-          "body": "⏰ 24 HOURS. Countless reasons to shop! The Asim Jofa Year-End Sale is almost over! UP TO 50%, 40% & 30% OFF Your favorites are calling. Don't wait! SHOP NOW! #asimjofa #asimjofayearendsale #yearendsale [ Asim Jofa, Year End Sale, Pakistani Fashion, Upto50% off, sale alert, Fashio",
+          "headline": "Asim Jofa Facebook Post — ⏳ YOUR LAST 24 HOURS TO SAVE!",
+          "body": "⏳ YOUR LAST 24 HOURS TO SAVE! The Asim Jofa Year-End Sale is almost at its end! Shop now and enjoy UP TO 50%, 40% & 30% OFF on selected styles. Your dream look at an amazing price? Don't let it slip away! 🛍️ SHOP NOW! #asimjofa #asimjofayearendsale #yearendsale [ Asim Jofa, Year ",
           "url": "https://www.facebook.com/asimjofaofficial",
           "publisher_platforms": [
             "facebook"
           ],
-          "started_at": "2026-12-25T07:00:08+00:00",
+          "started_at": "2026-12-25T09:00:16+00:00",
           "discounts": [
             "UP TO 50%",
             "30% OFF",
@@ -1914,18 +1920,19 @@
           "is_sale": true
         },
         {
-          "id": "493cb2addb957e4850914898",
+          "id": "62685172bbfa94688c38ef57",
           "platform": "facebook_ad_library",
           "page_name": "Asim Jofa",
-          "headline": "Asim Jofa Facebook Post — 🚨 THE FINAL 48 HOURS ARE HERE!",
-          "body": "🚨 THE FINAL 48 HOURS ARE HERE! Your last chance to enjoy the Asim Jofa Year-End Sale! Get UP TO 50%, 40% & 30% OFF on your favourite styles. Don't miss out on the deals you've been waiting for! 🛍️ Shop Now! #asimjofa #asimjofayearendsale #yearendsale [ Asim Jofa, Year End Sale, P",
+          "headline": "Asim Jofa Facebook Post — LAST CHANCE TO SAVE! ⏳",
+          "body": "LAST CHANCE TO SAVE! ⏳ The Asim Jofa Year-End Sale is almost over! UP TO 50% OFF | 40% OFF | 30% OFF Your favorite designs at prices you'll love. Hurry, shop now! #asimjofa #asimjofayearendsale #yearendsale [ Asim Jofa, Year End Sale, Pakistani Fashion, Upto50% off, sale alert, F",
           "url": "https://www.facebook.com/asimjofaofficial",
           "publisher_platforms": [
             "facebook"
           ],
-          "started_at": "2026-12-24T14:30:56+00:00",
+          "started_at": "2026-12-25T08:31:21+00:00",
           "discounts": [
-            "GET UP TO 50%",
+            "UP TO 50% OFF",
+            "40% OFF",
             "30% OFF",
             "UPTO50% OFF"
           ],
@@ -1933,16 +1940,16 @@
           "is_sale": true
         },
         {
-          "id": "fdb11beacf7899bb486b1f85",
+          "id": "41d829a01fa93b109412b807",
           "platform": "facebook_ad_library",
           "page_name": "Asim Jofa",
-          "headline": "Asim Jofa Facebook Post — 🚨 Time is running out!",
-          "body": "🚨 Time is running out! Your favourite Asim Jofa styles are waiting for you at incredible prices! UP TO 50%, 40% & 30% OFF The Year-End Sale is ending soon. Hurry, shop now! #asimjofa #asimjofayearendsale #yearendsale [ Asim Jofa, Year End Sale, Pakistani Fashion, Upto50% off, sal",
+          "headline": "Asim Jofa Facebook Post — Your favorite styles. Unmissable prices. One last chance!",
+          "body": "Your favorite styles. Unmissable prices. One last chance! The Asim Jofa Year-End Sale is ending soon. Enjoy UP TO 50%, 40% & 30% OFF before the offers are gone! Don't miss your chance. Shop now! #asimjofa #asimjofayearendsale #yearendsale [ Asim Jofa, Year End Sale, Pakistani Fas",
           "url": "https://www.facebook.com/asimjofaofficial",
           "publisher_platforms": [
             "facebook"
           ],
-          "started_at": "2026-12-24T14:19:42+00:00",
+          "started_at": "2026-12-25T08:00:15+00:00",
           "discounts": [
             "UP TO 50%",
             "30% OFF",
@@ -1969,7 +1976,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "51bcc4f97ef7aa47c73a",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "e20a71853cf5e59e15146677",
@@ -2019,7 +2026,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:16.561545+00:00",
+          "started_at": "2026-12-25T09:02:28.828485+00:00",
           "discounts": [
             "UP TO 40% OFF"
           ],
@@ -2041,7 +2048,7 @@
   "Bacha Party": {
     "active": false,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
     "content_fingerprint": "8855508aade16ec573d21e6a485dfd0a7624085c1a14b5ecdd6485de0c6839a4",
     "discounts": [],
     "facebook_page": "https://www.facebook.com/bachapartyofficial",
@@ -2071,7 +2078,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "d692cc99f041f48096cf",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "b1f26141c8efa274d06ccf60",
@@ -2108,18 +2115,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR10390028718025211905",
+          "id": "gads_CR02466200638321590273",
           "platform": "google_ads",
           "page_name": "Adgroov Communications (Pvt.) Ltd.",
           "headline": "Bank Alfalah Official Sale — UP TO 50% OFF, FLAT 40% OFF | Adgroov Communications (Pvt.) Ltd.",
           "body": "Active Google Search & Shopping Ad (30 creatives in PK): UP TO 50% OFF, FLAT 40% OFF live on bankalfalah.com.",
-          "url": "https://adstransparency.google.com/advertiser/AR16317847240280375297/creative/CR10390028718025211905?region=PK",
+          "url": "https://adstransparency.google.com/advertiser/AR16317847240280375297/creative/CR02466200638321590273?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:10.787552+00:00",
+          "started_at": "2026-12-25T09:02:23.140758+00:00",
           "discounts": [
             "UP TO 50% OFF",
             "FLAT 40% OFF"
@@ -2153,7 +2160,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "53f4307aaf465869816e",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "fa0f3385ef6057c358f7c850",
@@ -2217,7 +2224,7 @@
       ],
       "max_discount": 35,
       "campaign_fingerprint": "91c914cc56841a48db58",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "472e0cd4390bac2d68cfc4a9",
@@ -2235,21 +2242,6 @@
           "is_sale": true
         },
         {
-          "id": "008a6ec06a5ec5dfa82f06e7",
-          "platform": "facebook_ad_library",
-          "page_name": "BankIslami",
-          "headline": "BankIslami Facebook Post — For medical treatment, education, a wedding in the family or settling a conventional loan,",
-          "body": "For medical treatment, education, a wedding in the family or settling a conventional loan, meet your dire needs with BankIslami Islamic Personal Finance. Shariah-compliant financing when you need it most. Finance What Matters: - Marriage expenses - Medical expenses - Education - ",
-          "url": "https://www.facebook.com/bipl.official",
-          "publisher_platforms": [
-            "facebook"
-          ],
-          "started_at": "2026-12-22T10:24:40+00:00",
-          "discounts": [],
-          "max_discount": 0,
-          "is_sale": true
-        },
-        {
           "id": "18d9513fbf76f978bd1a5164",
           "platform": "facebook_ad_library",
           "page_name": "BankIslami",
@@ -2261,6 +2253,25 @@
             "instagram"
           ],
           "started_at": "2026-10-25T12:55:03.789431+00:00",
+          "discounts": [
+            "UP TO 35% OFF"
+          ],
+          "max_discount": 35,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR09689672762120994817",
+          "platform": "google_ads",
+          "page_name": "WPP MEDIA PK (PRIVATE) LIMITED",
+          "headline": "BankIslami Official Sale — UP TO 35% OFF | WPP MEDIA PK (PRIVATE) LIMITED",
+          "body": "Active Google Search & Shopping Ad (26 creatives in PK): UP TO 35% OFF live on bankislami.com.pk.",
+          "url": "https://adstransparency.google.com/advertiser/AR02222157117639360513/creative/CR09689672762120994817?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-25T09:02:30.795688+00:00",
           "discounts": [
             "UP TO 35% OFF"
           ],
@@ -2292,7 +2303,7 @@
       ],
       "max_discount": 30,
       "campaign_fingerprint": "613c7a0ff67325b3a1b8",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "f2a138bd4e423ad6080af19b",
@@ -2354,8 +2365,8 @@
   "Bata Pakistan": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
-    "content_fingerprint": "21b50992709615462528af4984c4136fb14665b526e723ead11a8bd84f1104b2",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
+    "content_fingerprint": "1f748be2fe9d1355b11c254714b9a9d410d40a2ad02f141b65d9708cb1276f8f",
     "discounts": [
       "10% off",
       "Up to 50% off",
@@ -3126,7 +3137,7 @@
       ],
       "max_discount": 70,
       "campaign_fingerprint": "2249d06be2a6745811d7",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "a46fdc00c2e4b29446624a00",
@@ -3179,7 +3190,7 @@
   "Beechtree": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
     "content_fingerprint": "e1efee892cf7892c1c5930679b0ea8856dd1d635a6cde4c731a954c67efc9a4d",
     "discounts": [
       "30% off",
@@ -3221,7 +3232,7 @@
     "fingerprint": "45f5964f2b9a5c7a257f30ab69dcec5c21e16f2e9b8cf10a9f560ff576f38db1",
     "heading_count": 11,
     "link_count": 111,
-    "product_count": 595,
+    "product_count": 596,
     "sale_items": [
       {
         "discount_pct": 50.0,
@@ -4043,8 +4054,8 @@
         "url": "https://beechtree.pk/products/bt2260001pt1515-off-white"
       }
     ],
-    "sale_product_count": 595,
-    "summary": "Beechtree - Ready to Wear and Unstitched Suits For Women – BEECHTREE — 30% off, Flat 30%, Flat 40%, Flat 50%, Flat 30% off (595 products on sale)",
+    "sale_product_count": 596,
+    "summary": "Beechtree - Ready to Wear and Unstitched Suits For Women – BEECHTREE — 30% off, Flat 30%, Flat 40%, Flat 50%, Flat 30% off (596 products on sale)",
     "text_length": 41310,
     "title": "Beechtree - Ready to Wear and Unstitched Suits For Women – BEECHTREE",
     "url": "https://beechtree.pk/",
@@ -4063,7 +4074,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "84d9391ac4fa0c9e7f2b",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "8405c8b7c1a3da5db305180b",
@@ -4125,7 +4136,7 @@
   "Bonanza Satrangi": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
     "content_fingerprint": "6b41f45844c03ea9f4f168bb48de37b8523ef10768a17c645216e7bbc489d082",
     "discounts": [
       "Upto 50% off",
@@ -4133,6 +4144,14 @@
     ],
     "facebook_page": "https://www.facebook.com/bonanzagt",
     "facebook_posts": [
+      {
+        "created_time": 1798183316,
+        "discounts": [
+          "Upto 50% off"
+        ],
+        "message": "A scent for every mood and every occasion! ✨ Explore our fragrances and enjoy upto 50% off from our Big Bag Sale. Shop in-store & online now. (Bonanza Satrangi, Big Bag Sale, Upto 50% off, Fragrances, Cosmetics)",
+        "url": "https://www.facebook.com/bonanzagt"
+      },
       {
         "created_time": 1798130741,
         "discounts": [
@@ -4153,7 +4172,7 @@
     "fingerprint": "50ab0dc3e3430fe2a88cceaa46992850b2432db5649d32d2100a0c2e07d83f7d",
     "heading_count": 34,
     "link_count": 99,
-    "product_count": 1548,
+    "product_count": 1547,
     "sale_items": [
       {
         "discount_pct": 60.0,
@@ -4944,8 +4963,8 @@
         "url": "https://bonanzasatrangi.com/products/wp3ppbs26b1f16"
       }
     ],
-    "sale_product_count": 1548,
-    "summary": "Bonanza Satrangi | Women's & Men's Clothing Pakistan — Upto 50% off, Up to 60% off (1548 products on sale)",
+    "sale_product_count": 1547,
+    "summary": "Bonanza Satrangi | Women's & Men's Clothing Pakistan — Upto 50% off, Up to 60% off (1547 products on sale)",
     "text_length": 37599,
     "title": "Bonanza Satrangi | Women's & Men's Clothing Pakistan",
     "url": "https://bonanzasatrangi.com/",
@@ -4961,8 +4980,25 @@
       ],
       "max_discount": 60,
       "campaign_fingerprint": "5061266b8f02b8107513",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
+        {
+          "id": "57db7be9273dcef39fc9fa6b",
+          "platform": "facebook_ad_library",
+          "page_name": "Bonanza Satrangi",
+          "headline": "Bonanza Satrangi Facebook Post — A scent for every mood and every occasion! ✨ Explore our fragrances and enjoy upto 50% off",
+          "body": "A scent for every mood and every occasion! ✨ Explore our fragrances and enjoy upto 50% off from our Big Bag Sale. Shop in-store & online now. (Bonanza Satrangi, Big Bag Sale, Upto 50% off, Fragrances, Cosmetics)",
+          "url": "https://www.facebook.com/bonanzagt",
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "started_at": "2026-12-25T07:21:56+00:00",
+          "discounts": [
+            "UPTO 50% OFF"
+          ],
+          "max_discount": 50,
+          "is_sale": true
+        },
         {
           "id": "539dd9c84b087e105877b50d",
           "platform": "facebook_ad_library",
@@ -4996,25 +5032,6 @@
           ],
           "max_discount": 50,
           "is_sale": true
-        },
-        {
-          "id": "eece5902b4e862d2147b4642",
-          "platform": "facebook_ad_library",
-          "page_name": "Bonanza Satrangi",
-          "headline": "Bonanza Satrangi — UPTO 50% OFF, UP TO 60% OFF Live Sale Campaign (1548 items on sale)",
-          "body": "Sponsored Facebook & Instagram Carousel Ad: Shop Bonanza Satrangi (Bonanza Satrangi | Women's & Men's Clothing Pakistan) at UPTO 50% OFF, UP TO 60% OFF. Active across Meta Ad Library Pakistan.",
-          "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PK&q=Bonanza%20Satrangi&search_type=keyword_unordered",
-          "publisher_platforms": [
-            "facebook",
-            "instagram"
-          ],
-          "started_at": "2026-12-25T07:00:47.628002+00:00",
-          "discounts": [
-            "UPTO 50% OFF",
-            "UP TO 60% OFF"
-          ],
-          "max_discount": 60,
-          "is_sale": true
         }
       ]
     }
@@ -5033,7 +5050,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "c168a2d2452c6bf08f22",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "ee14d282dba4f50be084d2c9",
@@ -5090,8 +5107,8 @@
   "Brand Tijara (Sales Aggregator)": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
-    "content_fingerprint": "a7edee2e376143c4ce1b91e2be9696d2665bff429bb22eeaab54aadbca9919aa",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
+    "content_fingerprint": "2586a98b8cbce210949bd04809e562b71d6c5a3323eeeb8933696d6594b9963d",
     "discounts": [
       "Flat 50% off",
       "Up to 70% off",
@@ -5123,14 +5140,14 @@
     "sale_items": [],
     "sale_product_count": 0,
     "summary": "Brands on Sale · Brand Tijara — Flat 50% off, Up to 70% off, Up to 10% off, Up to 20% off, Up to 23% off, Up to 25% off, Up to 26% off, Up to 30% off, Up to 35% off, Up to 40% off, Up to 43% off, Up to 45% off, Up to 49% off, Up to 50% off, Up to 52% off, Up to 55% off, Up to 60% off, Up to 61% off, Up to 65% off, Up to 82% off",
-    "text_length": 14486,
+    "text_length": 14487,
     "title": "Brands on Sale · Brand Tijara",
     "url": "https://www.brandtijara.com/brands-on-sale"
   },
   "Breakout": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
     "content_fingerprint": "8fccf3e8b9a75ab9ce39fb3a35260beaa37983149e9dd8c436221de51da24084",
     "discounts": [],
     "facebook_page": "https://www.facebook.com/Breakout.clothing",
@@ -5156,7 +5173,7 @@
       ],
       "max_discount": 0,
       "campaign_fingerprint": "7de7bff44440b330ed19",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "01c9f6b658ad30db02f165d2",
@@ -5169,7 +5186,7 @@
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-25T07:00:47.628002+00:00",
+          "started_at": "2026-12-25T09:00:35.968685+00:00",
           "discounts": [
             "SEASON SALE"
           ],
@@ -5177,21 +5194,38 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR04754746268046065665",
+          "id": "gads_CR07413967778941501441",
           "platform": "google_ads",
-          "page_name": "Breakout Pakistan",
-          "headline": "Breakout Official Sale — SEASON SALE | Breakout Pakistan",
+          "page_name": "Retail Concepts",
+          "headline": "Breakout Official Sale — SEASON SALE | Retail Concepts",
           "body": "Active Google Search & Shopping Ad (40 creatives in PK): SEASON SALE live on breakout.com.pk (52 items on sale).",
-          "url": "https://adstransparency.google.com/advertiser/AR16622709190091079681/creative/CR04754746268046065665?region=PK",
+          "url": "https://adstransparency.google.com/advertiser/AR16622709190091079681/creative/CR07413967778941501441?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:45.397497+00:00",
+          "started_at": "2026-12-25T09:02:59.130237+00:00",
           "discounts": [
             "SEASON SALE"
           ],
+          "max_discount": 0,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR03615320727504289793",
+          "platform": "google_ads",
+          "page_name": "Retail Concepts",
+          "headline": "Breakout — Active Google Search & Display Ad (Retail Concepts)",
+          "body": "Verified active Google Ad creative (CR03615320727504289793) running in Pakistan for breakout.com.pk.",
+          "url": "https://adstransparency.google.com/advertiser/AR16622709190091079681/creative/CR03615320727504289793?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-25T09:02:59.130282+00:00",
+          "discounts": [],
           "max_discount": 0,
           "is_sale": true
         }
@@ -5212,7 +5246,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "d65fba573dbdb3b2c991",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "f09c01bca4a73a65a09203d4",
@@ -5230,21 +5264,6 @@
           "is_sale": true
         },
         {
-          "id": "4fd8c99303e7b5de2d6d5fac",
-          "platform": "facebook_ad_library",
-          "page_name": "Broadway Pizza",
-          "headline": "Broadway Pizza Facebook Post — The countdown is on, and the pizzas are doubled!",
-          "body": "The countdown is on, and the pizzas are doubled! Kick off 2027 with our Crazy New Year Doubles Deal for Crazy Low Prices 2 small pizzas for Rs. 789, 2 medium pizzas for Rs. 1998 & 2 large pizzas for Rs. 2798/- Available for dine-in & delivery as well. Order now! #Broadwaypizza #N",
-          "url": "https://www.facebook.com/Broadwaypizzaa",
-          "publisher_platforms": [
-            "facebook"
-          ],
-          "started_at": "2026-12-19T06:05:17+00:00",
-          "discounts": [],
-          "max_discount": 0,
-          "is_sale": true
-        },
-        {
           "id": "e9353567b5ccf5e04c72c1ab",
           "platform": "facebook_ad_library",
           "page_name": "Broadway Pizza",
@@ -5256,6 +5275,26 @@
             "instagram"
           ],
           "started_at": "2026-10-25T12:55:03.789431+00:00",
+          "discounts": [
+            "FLAT 50% OFF",
+            "UP TO 40% OFF"
+          ],
+          "max_discount": 50,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR06841997183017811969",
+          "platform": "google_ads",
+          "page_name": "J & S Corporation",
+          "headline": "Broadway Pizza Official Sale — FLAT 50% OFF, UP TO 40% OFF | J & S Corporation",
+          "body": "Active Google Search & Shopping Ad (40 creatives in PK): FLAT 50% OFF, UP TO 40% OFF live on broadwaypizza.com.pk.",
+          "url": "https://adstransparency.google.com/advertiser/AR15892543584172244993/creative/CR06841997183017811969?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-25T09:02:10.778761+00:00",
           "discounts": [
             "FLAT 50% OFF",
             "UP TO 40% OFF"
@@ -5289,7 +5328,7 @@
       ],
       "max_discount": 35,
       "campaign_fingerprint": "6092a49c6a51291a8422",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "4f9e55a67604b1f4d0ee6c0b",
@@ -5354,7 +5393,7 @@
       ],
       "max_discount": 30,
       "campaign_fingerprint": "3442d23b2a95ec7335fa",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "dfd1eb092461c0365d48822a",
@@ -5432,7 +5471,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "96e459dfdc56be8853cc",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "04bff0a1dfc763ace501fa09",
@@ -5509,7 +5548,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "a9a290e2a628cb728ec4",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "ea0aa296d578a6957d9636fa",
@@ -5541,7 +5580,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:08.412724+00:00",
+          "started_at": "2026-12-25T09:02:20.712834+00:00",
           "discounts": [
             "UP TO 40% OFF"
           ],
@@ -5560,7 +5599,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:08.412763+00:00",
+          "started_at": "2026-12-25T09:02:20.712883+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -5590,7 +5629,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "3388ba8f7f8d20f60456",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "b9bf59734b99f69dd12458a7",
@@ -5655,7 +5694,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "ee84e0ea6f20d3072d88",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "aa5c20a6c7802448a4e19169",
@@ -5722,7 +5761,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "5626963bc0458d7a7cc1",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "c80a26ea725d90d2172fa103",
@@ -5800,7 +5839,7 @@
       ],
       "max_discount": 60,
       "campaign_fingerprint": "ae78aa7d414a19e2cedd",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "9a15b3cec8309b23b77ce717",
@@ -5821,18 +5860,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR04919879308081627137",
+          "id": "gads_CR03863479531230724097",
           "platform": "google_ads",
           "page_name": "Chase Value",
           "headline": "Chase Value Official Sale — UP TO 60% OFF | Chase Value",
           "body": "Active Google Search & Shopping Ad (40 creatives in PK): UP TO 60% OFF live on chasevalue.pk.",
-          "url": "https://adstransparency.google.com/advertiser/AR17482489487299706881/creative/CR04919879308081627137?region=PK",
+          "url": "https://adstransparency.google.com/advertiser/AR17482489487299706881/creative/CR03863479531230724097?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:30.122092+00:00",
+          "started_at": "2026-12-25T09:02:41.906212+00:00",
           "discounts": [
             "UP TO 60% OFF"
           ],
@@ -5840,18 +5879,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR12048653656476614657",
+          "id": "gads_CR11439723088854384641",
           "platform": "google_ads",
           "page_name": "Chase Value",
           "headline": "Chase Value — Active Google Search & Display Ad (Chase Value)",
-          "body": "Verified active Google Ad creative (CR12048653656476614657) running in Pakistan for chasevalue.pk.",
-          "url": "https://adstransparency.google.com/advertiser/AR17482489487299706881/creative/CR12048653656476614657?region=PK",
+          "body": "Verified active Google Ad creative (CR11439723088854384641) running in Pakistan for chasevalue.pk.",
+          "url": "https://adstransparency.google.com/advertiser/AR17482489487299706881/creative/CR11439723088854384641?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:30.122131+00:00",
+          "started_at": "2026-12-25T09:02:41.906262+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -5881,7 +5920,7 @@
       ],
       "max_discount": 25,
       "campaign_fingerprint": "435e2d3b7291f15d985c",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "48b4fb6b0196ade4312a76a9",
@@ -5902,18 +5941,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR01546230325829435393",
+          "id": "gads_CR11977056757810724865",
           "platform": "google_ads",
           "page_name": "I O Digital",
           "headline": "Cheezious Official Sale — UP TO 25% OFF | I O Digital",
           "body": "Active Google Search & Shopping Ad (40 creatives in PK): UP TO 25% OFF live on cheezious.com.",
-          "url": "https://adstransparency.google.com/advertiser/AR04146464094456643585/creative/CR01546230325829435393?region=PK",
+          "url": "https://adstransparency.google.com/advertiser/AR04146464094456643585/creative/CR11977056757810724865?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:01:54.195182+00:00",
+          "started_at": "2026-12-25T09:02:05.266746+00:00",
           "discounts": [
             "UP TO 25% OFF"
           ],
@@ -5921,18 +5960,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR11977056757810724865",
+          "id": "gads_CR06110513649204330497",
           "platform": "google_ads",
           "page_name": "I O Digital",
           "headline": "Cheezious — Active Google Search & Display Ad (I O Digital)",
-          "body": "Verified active Google Ad creative (CR11977056757810724865) running in Pakistan for cheezious.com.",
-          "url": "https://adstransparency.google.com/advertiser/AR04146464094456643585/creative/CR11977056757810724865?region=PK",
+          "body": "Verified active Google Ad creative (CR06110513649204330497) running in Pakistan for cheezious.com.",
+          "url": "https://adstransparency.google.com/advertiser/AR04146464094456643585/creative/CR06110513649204330497?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:01:54.195240+00:00",
+          "started_at": "2026-12-25T09:02:05.266791+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -5952,8 +5991,8 @@
   "ChenOne": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
-    "content_fingerprint": "7562b82004ddfa4c578d7a9ac59fda5b667e8b79cb9ede6f78c5c9736064e7ac",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
+    "content_fingerprint": "b88041219f392d2c1d85101ca26a635c696823b25dd4367d35fa94241b84aa54",
     "discounts": [
       "Flat 40% off",
       "Flat 50% off",
@@ -6722,8 +6761,8 @@
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 30,
-      "google_count": 36,
-      "sale_ads_count": 66,
+      "google_count": 40,
+      "sale_ads_count": 70,
       "discounts": [
         "FLAT 50% OFF",
         "FLAT 40% OFF",
@@ -6731,8 +6770,23 @@
       ],
       "max_discount": 74,
       "campaign_fingerprint": "b0dda326adb564332f20",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
+        {
+          "id": "5932aa59fc25ced295e5d1df",
+          "platform": "facebook_ad_library",
+          "page_name": "ChenOne",
+          "headline": "ChenOne Facebook Post — Excited to announce a new milestone in retail convenience! 🤝✨",
+          "body": "Excited to announce a new milestone in retail convenience! 🤝✨ We officially signed a strategic partnership between ChenOne Group and Yango Pay Later, bringing flexible, seamless payment solutions to our valued shoppers. The signing ceremony was graced by the CEO of ChenOne Group ",
+          "url": "https://www.facebook.com/ChenOneOfficial",
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "started_at": "2026-12-25T08:14:56+00:00",
+          "discounts": [],
+          "max_discount": 0,
+          "is_sale": true
+        },
         {
           "id": "1bbc3a1f79018f3b0a27fdf4",
           "platform": "facebook_ad_library",
@@ -6762,28 +6816,7 @@
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-25T07:00:47.628002+00:00",
-          "discounts": [
-            "FLAT 40% OFF",
-            "FLAT 50% OFF",
-            "UP TO 74% OFF"
-          ],
-          "max_discount": 74,
-          "is_sale": true
-        },
-        {
-          "id": "f9dc0a119560fbb256628ab3",
-          "platform": "google_ads",
-          "page_name": "ChenOne",
-          "headline": "ChenOne Official Store — FLAT 40% OFF, FLAT 50% OFF, UP TO 74% OFF Online Sale",
-          "body": "Google Search & Shopping Campaign targeting Pakistan: FLAT 40% OFF, FLAT 50% OFF, UP TO 74% OFF live at https://chenone.com/en-pakistan (338 items on sale).",
-          "url": "https://adstransparency.google.com/?region=PK&domain=chenone.com",
-          "publisher_platforms": [
-            "google_search",
-            "google_shopping",
-            "youtube"
-          ],
-          "started_at": "2026-12-25T07:00:47.628002+00:00",
+          "started_at": "2026-12-25T09:00:35.968685+00:00",
           "discounts": [
             "FLAT 40% OFF",
             "FLAT 50% OFF",
@@ -6798,7 +6831,7 @@
   "Cougar": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
     "content_fingerprint": "234eb99d7daa6b80ad085cecb1c8438028fc1ee2b48d06158e13525892165b47",
     "discounts": [
       "50% off",
@@ -6842,15 +6875,15 @@
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 26,
-      "google_count": 30,
-      "sale_ads_count": 56,
+      "google_count": 40,
+      "sale_ads_count": 66,
       "discounts": [
         "FLAT 30%",
         "50% OFF"
       ],
       "max_discount": 50,
       "campaign_fingerprint": "0062742b263c699328fd",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "24bdf963c04de71f5b6c1664",
@@ -6914,7 +6947,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "cce27779970f55da6519",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "b700362fc6f709f9977f84af",
@@ -6991,8 +7024,23 @@
       ],
       "max_discount": 70,
       "campaign_fingerprint": "9cef0348d908a3fad920",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
+        {
+          "id": "e75a14bf22a7ad26ad68a9a1",
+          "platform": "facebook_ad_library",
+          "page_name": "Daraz Pakistan",
+          "headline": "Daraz Pakistan Facebook Post — Brand Rush Hour goes live TONIGHT at 8 PM sharp!",
+          "body": "Brand Rush Hour goes live TONIGHT at 8 PM sharp! Add to Cart now before it’s all gone—you don’t want to regret missing out! 🛒 #darazpk #daraz1sale #oneforeveryone",
+          "url": "https://www.facebook.com/darazpk",
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "started_at": "2026-12-25T08:33:17+00:00",
+          "discounts": [],
+          "max_discount": 0,
+          "is_sale": true
+        },
         {
           "id": "4c36f9e5985ba69ca9474cb8",
           "platform": "facebook_ad_library",
@@ -7024,24 +7072,6 @@
           ],
           "max_discount": 70,
           "is_sale": true
-        },
-        {
-          "id": "815aa03932ab424b2d095783",
-          "platform": "facebook_ad_library",
-          "page_name": "Daraz Pakistan",
-          "headline": "Daraz Pakistan Facebook Post — Big deals. Bigger savings!",
-          "body": "Big deals. Bigger savings! Get up to 60% OFF on Electronics, up to Rs. 10,000 OFF on Home Appliances, and an extra 12% OFF on Fashion & Beauty with vouchers. Shop the Daraz 1.1 Sale from 25 Dec (8 PM) to 3 Jan! #DarazPK #1sale #TheNumber1Sale",
-          "url": "https://www.facebook.com/darazpk",
-          "publisher_platforms": [
-            "facebook"
-          ],
-          "started_at": "2026-12-24T10:46:27+00:00",
-          "discounts": [
-            "GET UP TO 60%",
-            "12% OFF"
-          ],
-          "max_discount": 60,
-          "is_sale": true
         }
       ]
     },
@@ -7070,7 +7100,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "ccb39b52b71f7984c078",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "8db89611e5602687a27f2f66",
@@ -7153,7 +7183,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "aae52d36352ef56bc4e8",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "b9a980c51d5e29f74055e8c5",
@@ -7190,18 +7220,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR16017804630322839553",
+          "id": "gads_CR14111298403161866241",
           "platform": "google_ads",
           "page_name": "WPP MEDIA PK (PRIVATE) LIMITED",
           "headline": "Domino's Pizza Pakistan Official Sale — FLAT 40% OFF, BUY 1 GET 1 FREE | WPP MEDIA PK (PRIVATE) LIMITED",
           "body": "Active Google Search & Shopping Ad (40 creatives in PK): FLAT 40% OFF, BUY 1 GET 1 FREE live on dominos.com.pk.",
-          "url": "https://adstransparency.google.com/advertiser/AR02222157117639360513/creative/CR16017804630322839553?region=PK",
+          "url": "https://adstransparency.google.com/advertiser/AR02222157117639360513/creative/CR14111298403161866241?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:01:54.849095+00:00",
+          "started_at": "2026-12-25T09:02:05.944882+00:00",
           "discounts": [
             "FLAT 40% OFF",
             "BUY 1 GET 1 FREE"
@@ -7235,7 +7265,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "32c6bb8bdd5c44ddf992",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "705ba2b7a7dfca71fc60afaf",
@@ -7267,7 +7297,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:21.315455+00:00",
+          "started_at": "2026-12-25T09:02:32.626339+00:00",
           "discounts": [
             "UP TO 40% OFF"
           ],
@@ -7286,7 +7316,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:21.315498+00:00",
+          "started_at": "2026-12-25T09:02:32.626385+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -7319,7 +7349,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "e079e0c5a79494333aab",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "0d6da7c17bcf4bbf96c476d5",
@@ -7408,7 +7438,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "d551fc83ed250707dcb2",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "9f5db60b3223d8e4215a2c22",
@@ -7476,7 +7506,7 @@
   "Edenrobe": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
     "content_fingerprint": "b78583b6da501fbe977b3e738a490d84181d7ea513d9e1907a93613c2e9d3372",
     "discounts": [
       "Up to 68% off"
@@ -7486,7 +7516,7 @@
     "fingerprint": "e75aa4be0f13b8874787ad15f7ca2a97a41d01828a438124ce6ca8a1e1a56b95",
     "heading_count": 12,
     "link_count": 210,
-    "product_count": 2253,
+    "product_count": 2245,
     "sale_items": [
       {
         "discount_pct": 67.9,
@@ -7685,7 +7715,6 @@
           "04y / Black",
           "05y / Black",
           "06y / Black",
-          "07-8y / Black",
           "09-10y / Black",
           "11-12y / Black",
           "13-14y / Black"
@@ -8406,8 +8435,8 @@
         "url": "https://edenrobe.com/products/mens-camel-waist-coat-emtwce5-36002"
       }
     ],
-    "sale_product_count": 2253,
-    "summary": "Shop Eastern and Western Clothes for Men, Women, Boys & Girls - edenrobe PK — Up to 68% off (2253 products on sale)",
+    "sale_product_count": 2245,
+    "summary": "Shop Eastern and Western Clothes for Men, Women, Boys & Girls - edenrobe PK — Up to 68% off (2245 products on sale)",
     "text_length": 38893,
     "title": "Shop Eastern and Western Clothes for Men, Women, Boys & Girls - edenrobe PK",
     "url": "https://edenrobe.com/",
@@ -8415,27 +8444,27 @@
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 29,
-      "google_count": 35,
-      "sale_ads_count": 64,
+      "google_count": 40,
+      "sale_ads_count": 69,
       "discounts": [
         "UP TO 68% OFF"
       ],
       "max_discount": 68,
       "campaign_fingerprint": "789f9ffe00f43b42dd03",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "8f1a69ee9480bb23b2ac5be4",
           "platform": "facebook_ad_library",
           "page_name": "Edenrobe",
-          "headline": "Edenrobe — UP TO 68% OFF Live Sale Campaign (2253 items on sale)",
+          "headline": "Edenrobe — UP TO 68% OFF Live Sale Campaign (2245 items on sale)",
           "body": "Sponsored Facebook & Instagram Carousel Ad: Shop Edenrobe (Shop Eastern and Western Clothes for Men, Women, Boys & Girls - edenrobe PK) at UP TO 68% OFF. Active across Meta Ad Library Pakistan.",
           "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PK&q=Edenrobe&search_type=keyword_unordered",
           "publisher_platforms": [
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-25T07:00:47.628002+00:00",
+          "started_at": "2026-12-25T09:00:35.968685+00:00",
           "discounts": [
             "UP TO 68% OFF"
           ],
@@ -8443,22 +8472,39 @@
           "is_sale": true
         },
         {
-          "id": "be06cba31a9017922871e000",
+          "id": "gads_CR18231752519271317505",
           "platform": "google_ads",
-          "page_name": "Edenrobe",
-          "headline": "Edenrobe Official Store — UP TO 68% OFF Online Sale",
-          "body": "Google Search & Shopping Campaign targeting Pakistan: UP TO 68% OFF live at https://edenrobe.com/ (2253 items on sale).",
-          "url": "https://adstransparency.google.com/?region=PK&domain=edenrobe.com",
+          "page_name": "EDEN APPARELS (PVT.) LIMITED",
+          "headline": "Edenrobe Official Sale — UP TO 68% OFF | EDEN APPARELS (PVT.) LIMITED",
+          "body": "Active Google Search & Shopping Ad (40 creatives in PK): UP TO 68% OFF live on edenrobe.com (2245 items on sale).",
+          "url": "https://adstransparency.google.com/advertiser/AR00797051165979181057/creative/CR18231752519271317505?region=PK",
           "publisher_platforms": [
             "google_search",
-            "google_shopping",
-            "youtube"
+            "youtube",
+            "google_display"
           ],
-          "started_at": "2026-12-25T07:00:47.628002+00:00",
+          "started_at": "2026-12-25T09:02:57.383257+00:00",
           "discounts": [
             "UP TO 68% OFF"
           ],
           "max_discount": 68,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR10445223007738658817",
+          "platform": "google_ads",
+          "page_name": "EDEN APPARELS (PVT.) LIMITED",
+          "headline": "Edenrobe — Active Google Search & Display Ad (EDEN APPARELS (PVT.) LIMITED)",
+          "body": "Verified active Google Ad creative (CR10445223007738658817) running in Pakistan for edenrobe.com.",
+          "url": "https://adstransparency.google.com/advertiser/AR00797051165979181057/creative/CR10445223007738658817?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-25T09:02:57.383299+00:00",
+          "discounts": [],
+          "max_discount": 0,
           "is_sale": true
         }
       ]
@@ -8478,7 +8524,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "cf7cff3493d0df212c10",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "5e941c207e3ad7c273469e24",
@@ -8511,7 +8557,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:46.553892+00:00",
+          "started_at": "2026-12-25T09:03:02.189561+00:00",
           "discounts": [
             "FLAT 50% OFF",
             "FLAT 30% OFF"
@@ -8535,7 +8581,7 @@
   "Ethnic by Outfitters": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
     "content_fingerprint": "9fe31342353693ff07c133613e57de0a15619b0e8036a8b940bf62e8a1e1e0ab",
     "discounts": [
       "Flat 40% off",
@@ -8903,17 +8949,6 @@
         "url": "https://pk.ethnc.com/products/casual-tights-e3004-102-901-901"
       },
       {
-        "discount_pct": 60.4,
-        "in_stock": true,
-        "original_price": 1490,
-        "sale_price": 590,
-        "sizes": [
-          "12-18M / White"
-        ],
-        "title": "TOP (E1601/301/001)",
-        "url": "https://pk.ethnc.com/products/toddler-top-e1601-301-001-001"
-      },
-      {
         "discount_pct": 60.3,
         "in_stock": true,
         "original_price": 1990,
@@ -9101,6 +9136,17 @@
         "url": "https://pk.ethnc.com/products/toddler-dress-e1206-301-999-999"
       },
       {
+        "discount_pct": 59.2,
+        "in_stock": true,
+        "original_price": 1690,
+        "sale_price": 690,
+        "sizes": [
+          "FREE / light-pink"
+        ],
+        "title": "HAT (E0391/411/316)",
+        "url": "https://pk.ethnc.com/products/hat-e0391-411-316-316"
+      },
+      {
         "discount_pct": 86.0,
         "in_stock": false,
         "original_price": 3490,
@@ -9270,7 +9316,7 @@
     ],
     "sale_product_count": 3265,
     "summary": "ETHNC - Pakistan — Flat 40% off, Up to 70% off, Up to 86% off (3265 products on sale)",
-    "text_length": 74836,
+    "text_length": 74838,
     "title": "ETHNC - Pakistan",
     "url": "https://pk.ethnc.com/",
     "ads": {
@@ -9286,7 +9332,7 @@
       ],
       "max_discount": 86,
       "campaign_fingerprint": "f264c18a28480e769d80",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "b0ec37f438d6ade8c86cf47e",
@@ -9299,7 +9345,7 @@
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-25T07:00:47.628002+00:00",
+          "started_at": "2026-12-25T09:00:35.968685+00:00",
           "discounts": [
             "FLAT 40% OFF",
             "UP TO 70% OFF",
@@ -9309,18 +9355,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR14551188025905250305",
+          "id": "gads_CR15781655886595883009",
           "platform": "google_ads",
-          "page_name": "Outfitters Stores UK Limited",
-          "headline": "Ethnic by Outfitters Official Sale — FLAT 40% OFF, UP TO 70% OFF, UP TO 86% OFF | Outfitters Stores UK Limited",
+          "page_name": "Outfitters Stores Private Limited",
+          "headline": "Ethnic by Outfitters Official Sale — FLAT 40% OFF, UP TO 70% OFF, UP TO 86% OFF | Outfitters Stores Private Limited",
           "body": "Active Google Search & Shopping Ad (40 creatives in PK): FLAT 40% OFF, UP TO 70% OFF, UP TO 86% OFF live on ethnc.com (3265 items on sale).",
-          "url": "https://adstransparency.google.com/advertiser/AR04324735576889622529/creative/CR14551188025905250305?region=PK",
+          "url": "https://adstransparency.google.com/advertiser/AR00384167369880109057/creative/CR15781655886595883009?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:40.309329+00:00",
+          "started_at": "2026-12-25T09:02:51.248833+00:00",
           "discounts": [
             "FLAT 40% OFF",
             "UP TO 70% OFF",
@@ -9330,18 +9376,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR16088055417518686209",
+          "id": "gads_CR00733036061411770369",
           "platform": "google_ads",
-          "page_name": "Remarkable Trading L.L.C",
-          "headline": "Ethnic by Outfitters — Active Google Search & Display Ad (Remarkable Trading L.L.C)",
-          "body": "Verified active Google Ad creative (CR16088055417518686209) running in Pakistan for ethnc.com.",
-          "url": "https://adstransparency.google.com/advertiser/AR17931889310097735681/creative/CR16088055417518686209?region=PK",
+          "page_name": "Outfitters Stores Private Limited",
+          "headline": "Ethnic by Outfitters — Active Google Search & Display Ad (Outfitters Stores Private Limited)",
+          "body": "Verified active Google Ad creative (CR00733036061411770369) running in Pakistan for ethnc.com.",
+          "url": "https://adstransparency.google.com/advertiser/AR00384167369880109057/creative/CR00733036061411770369?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:40.309370+00:00",
+          "started_at": "2026-12-25T09:02:51.248881+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -9364,7 +9410,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "daf88eeab3ed1e5e2d4e",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "6f343bc0ae59cf53e6a1e44e",
@@ -9442,7 +9488,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "5342321e9e16fc1547a0",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "a5833dd5ce8a3b45fd6a8549",
@@ -9479,18 +9525,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR10136281878378840065",
+          "id": "gads_CR17742919373368066049",
           "platform": "google_ads",
-          "page_name": "WPP MEDIA PK (PRIVATE) LIMITED",
-          "headline": "Foodpanda Pakistan Official Sale — FLAT 50% OFF, UP TO 40% OFF | WPP MEDIA PK (PRIVATE) LIMITED",
+          "page_name": "Mindshare Pakistan (Private) limited",
+          "headline": "Foodpanda Pakistan Official Sale — FLAT 50% OFF, UP TO 40% OFF | Mindshare Pakistan (Private) limited",
           "body": "Active Google Search & Shopping Ad (40 creatives in PK): FLAT 50% OFF, UP TO 40% OFF live on foodpanda.pk.",
-          "url": "https://adstransparency.google.com/advertiser/AR02222157117639360513/creative/CR10136281878378840065?region=PK",
+          "url": "https://adstransparency.google.com/advertiser/AR07640931262659559425/creative/CR17742919373368066049?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:06.527272+00:00",
+          "started_at": "2026-12-25T09:02:19.734084+00:00",
           "discounts": [
             "FLAT 50% OFF",
             "UP TO 40% OFF"
@@ -9514,8 +9560,8 @@
   "Furor Jeans": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
-    "content_fingerprint": "3340a3bce3d617aef723ead08f4703b4b17d62d5107bafecdd8c9748c9b7dc23",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
+    "content_fingerprint": "56f255df150f6d05a7f21e742d47d1e2511f9e3f266593f0b64bef6ec5dfe064",
     "discounts": [
       "30% off",
       "Flat 50%"
@@ -9539,21 +9585,12 @@
         ],
         "message": "Layer up in style this season with men's jackets at FLAT 50% & 30% OFF Available at your nearest outlet or online at https://tinyurl.com/c4avtcwj #furor #furorjeans #MidWintersale #winter'26",
         "url": "https://www.facebook.com/furor"
-      },
-      {
-        "created_time": 1798092065,
-        "discounts": [
-          "Flat 50%",
-          "30% off"
-        ],
-        "message": "Mid Winter Sale is here! Shop your favourite winter styles at FLAT 50% & 30% OFF. Get your picks before they’re gone. Available at your nearest outlet or online at furorjeans.com #furor #furorjeans #midwintersale #winter",
-        "url": "https://www.facebook.com/furor"
       }
     ],
     "fingerprint": "611217c51752d3346ff6f0e3d45e980204e4c8e84880348c6fa754eb3c1bbe0a",
     "heading_count": 1,
     "link_count": 84,
-    "product_count": 1708,
+    "product_count": 1702,
     "sale_items": [
       {
         "discount_pct": 50.0,
@@ -10423,8 +10460,8 @@
         "url": "https://furorjeans.com/products/knitted-sweater-fmtswt6-038"
       }
     ],
-    "sale_product_count": 1708,
-    "summary": "Best Western Clothing Store, Footwear & Accessories - FUROR — 30% off, Flat 50% (1708 products on sale)",
+    "sale_product_count": 1702,
+    "summary": "Best Western Clothing Store, Footwear & Accessories - FUROR — 30% off, Flat 50% (1702 products on sale)",
     "text_length": 9255,
     "title": "Best Western Clothing Store, Footwear & Accessories - FUROR",
     "url": "https://furorjeans.com/",
@@ -10440,8 +10477,23 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "bff63447e3ad7763d47f",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
+        {
+          "id": "bbf03a4597dfd7ae11be3c41",
+          "platform": "facebook_ad_library",
+          "page_name": "Furor Jeans",
+          "headline": "Furor Jeans Facebook Post — The right fit to make winter dressing stand out. Ft. Sudais Khan",
+          "body": "The right fit to make winter dressing stand out. Ft. Sudais Khan Available in stores and online at furorjeans.com #furor #furorjeans #Winter’26",
+          "url": "https://www.facebook.com/furor",
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "started_at": "2026-12-25T09:00:15+00:00",
+          "discounts": [],
+          "max_discount": 0,
+          "is_sale": true
+        },
         {
           "id": "59ef2f4fc6dc8e392d21b029",
           "platform": "facebook_ad_library",
@@ -10477,24 +10529,6 @@
           ],
           "max_discount": 50,
           "is_sale": true
-        },
-        {
-          "id": "919d7a6275c6e943ed50a084",
-          "platform": "facebook_ad_library",
-          "page_name": "Furor Jeans",
-          "headline": "Furor Jeans Facebook Post — Mid Winter Sale is here! Shop your favourite winter styles at FLAT 50% & 30% OFF. Get your",
-          "body": "Mid Winter Sale is here! Shop your favourite winter styles at FLAT 50% & 30% OFF. Get your picks before they’re gone. Available at your nearest outlet or online at furorjeans.com #furor #furorjeans #midwintersale #winter",
-          "url": "https://www.facebook.com/furor",
-          "publisher_platforms": [
-            "facebook"
-          ],
-          "started_at": "2026-12-24T06:01:05+00:00",
-          "discounts": [
-            "FLAT 50%",
-            "30% OFF"
-          ],
-          "max_discount": 50,
-          "is_sale": true
         }
       ]
     }
@@ -10512,7 +10546,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "c94437e30bae9feff0fb",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "3beacf810f44733031c2aee9",
@@ -10544,7 +10578,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:47.347715+00:00",
+          "started_at": "2026-12-25T09:03:03.368272+00:00",
           "discounts": [
             "UP TO 50% OFF"
           ],
@@ -10576,8 +10610,23 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "34a5b0714da481fccc2e",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
+        {
+          "id": "d7e82e9e1761a9f799109077",
+          "platform": "facebook_ad_library",
+          "page_name": "Gloria Jean's Coffees Pakistan",
+          "headline": "Gloria Jean's Coffees Pakistan Facebook Post — All is warm. All is glorious. This Christmas, celebrate the magic of togetherness, the joy",
+          "body": "All is warm. All is glorious. This Christmas, celebrate the magic of togetherness, the joy of little moments, and the comfort of your favourite coffee. Wishing you a season filled with warmth, happiness, and glorious memories. Merry Christmas from Gloria Jean’s Coffees Pakistan! ",
+          "url": "https://www.facebook.com/GloriaJeansCoffeesPakistan",
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "started_at": "2026-12-25T07:30:16+00:00",
+          "discounts": [],
+          "max_discount": 0,
+          "is_sale": true
+        },
         {
           "id": "5795ec1df2bd0ea6fc946a0e",
           "platform": "facebook_ad_library",
@@ -10638,8 +10687,8 @@
         "provider": "JazzCash"
       }
     ],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
-    "content_fingerprint": "9cf5e7291e72bb6a79879e345cb243380683c5c156a1e04cb7793af51de622c8",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
+    "content_fingerprint": "9763b44ff91ac3a63caf0ae5faa337d7f2f873abfa2031c7cc79b3326e63d4d4",
     "discounts": [
       "Flat 50% off",
       "Up to 60% off",
@@ -10647,6 +10696,14 @@
     ],
     "facebook_page": "https://www.facebook.com/GulahmedFashion",
     "facebook_posts": [
+      {
+        "created_time": 1798186443,
+        "discounts": [
+          "Up to 60% off"
+        ],
+        "message": "Shop now at: https://cutt.ly/UyZER5Vu Classic cuts. Modern sophistication. Exceptional savings. Elevate your everyday and occasion wear with refined eastern ensembles at up to 60% OFF during the GulAhmed Year End Sale. Step into the new year dressed for every occasion. #GulAhmed ",
+        "url": "https://www.facebook.com/GulahmedFashion"
+      },
       {
         "created_time": 1798092547,
         "discounts": [
@@ -10662,20 +10719,12 @@
         ],
         "message": "Shop now at: https://cutt.ly/cyZgF5us Beautiful details, even better savings! Discover delicate embroideries, graceful silhouettes and statement ensembles at up to 60% OFF during the GulAhmed Year End Sale. Make room for styles worth wearing on repeat. #GulAhmed #YearEndSale #Wom",
         "url": "https://www.facebook.com/GulahmedFashion"
-      },
-      {
-        "created_time": 1798011014,
-        "discounts": [
-          "Flat 50% off"
-        ],
-        "message": "Shop Now: gulahmedshop.com The countdown is on! Your favourites won’t wait forever. Enjoy FLAT 50% OFF with JazzCash Yeylo and pay in 3 instalments. Offer ends tomorrow, 24th December, exclusively online. Fill your cart, check out and make the most of the savings before time runs",
-        "url": "https://www.facebook.com/GulahmedFashion"
       }
     ],
     "fingerprint": "1441638485b91d7607d63947c98b7a95ab2c6ae11a0983354dafcecb9e923fdc",
     "heading_count": 12,
     "link_count": 293,
-    "product_count": 4727,
+    "product_count": 4722,
     "sale_items": [
       {
         "discount_pct": 71.5,
@@ -10729,7 +10778,6 @@
         "sale_price": 2307,
         "sizes": [
           "36",
-          "37",
           "40"
         ],
         "title": "Women Black Sneaker",
@@ -11410,8 +11458,8 @@
         "url": "https://www.gulahmedshop.com/products/short-cardigan-wg-swt-w21-002-b"
       }
     ],
-    "sale_product_count": 4727,
-    "summary": "Shop Women Clothing Online, Men & Bedding | Gul Ahmed Ideas — Flat 50% off, Up to 60% off, Up to 72% off | Card Promo: 50% OFF with JazzCash (4727 products on sale)",
+    "sale_product_count": 4722,
+    "summary": "Shop Women Clothing Online, Men & Bedding | Gul Ahmed Ideas — Flat 50% off, Up to 60% off, Up to 72% off | Card Promo: 50% OFF with JazzCash (4722 products on sale)",
     "text_length": 83488,
     "title": "Shop Women Clothing Online, Men & Bedding | Gul Ahmed Ideas",
     "url": "https://www.gulahmedshop.com/",
@@ -11429,8 +11477,25 @@
       ],
       "max_discount": 72,
       "campaign_fingerprint": "552188446fa9a71b3664",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
+        {
+          "id": "4443e81978dda20156c07f62",
+          "platform": "facebook_ad_library",
+          "page_name": "Gul Ahmed",
+          "headline": "Gul Ahmed Facebook Post — Shop now at: https://cutt.ly/UyZER5Vu",
+          "body": "Shop now at: https://cutt.ly/UyZER5Vu Classic cuts. Modern sophistication. Exceptional savings. Elevate your everyday and occasion wear with refined eastern ensembles at up to 60% OFF during the GulAhmed Year End Sale. Step into the new year dressed for every occasion. #GulAhmed ",
+          "url": "https://www.facebook.com/GulahmedFashion",
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "started_at": "2026-12-25T08:14:03+00:00",
+          "discounts": [
+            "UP TO 60% OFF"
+          ],
+          "max_discount": 60,
+          "is_sale": true
+        },
         {
           "id": "8a0a02ebdb00a26e6d4cdae7",
           "platform": "facebook_ad_library",
@@ -11464,24 +11529,6 @@
           ],
           "max_discount": 60,
           "is_sale": true
-        },
-        {
-          "id": "bfb7e3813272c2caea240df3",
-          "platform": "facebook_ad_library",
-          "page_name": "Gul Ahmed",
-          "headline": "Gul Ahmed Facebook Post — Shop Now: gulahmedshop.com",
-          "body": "Shop Now: gulahmedshop.com The countdown is on! Your favourites won’t wait forever. Enjoy FLAT 50% OFF with JazzCash Yeylo and pay in 3 instalments. Offer ends tomorrow, 24th December, exclusively online. Fill your cart, check out and make the most of the savings before time runs",
-          "url": "https://www.facebook.com/GulahmedFashion",
-          "publisher_platforms": [
-            "facebook"
-          ],
-          "started_at": "2026-12-23T07:30:14+00:00",
-          "discounts": [
-            "50% OFF (JAZZCASH)",
-            "FLAT 50% OFF"
-          ],
-          "max_discount": 50,
-          "is_sale": true
         }
       ]
     }
@@ -11497,14 +11544,28 @@
       "discounts": [
         "40% OFF (HBL)",
         "40% OFF",
-        "50% OFF",
         "UP TO 50% OFF",
         "FLAT 40% OFF"
       ],
       "max_discount": 50,
       "campaign_fingerprint": "71ebb42a4f0e98f933c5",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
+        {
+          "id": "0a5b74ab577e4aaeb8dfdaa2",
+          "platform": "facebook_ad_library",
+          "page_name": "HBL (Habib Bank Limited)",
+          "headline": "HBL (Habib Bank Limited) Facebook Post — Get the all new iPhone 18 Pro Max, now with Rs. 25,000 instant cashback only on HBL Shop N",
+          "body": "Get the all new iPhone 18 Pro Max, now with Rs. 25,000 instant cashback only on HBL Shop Now Pay Later. Price: Rs. 605,000 Instant cashback: Rs. 25,000 You pay: Rs. 580,000 Choose how you pay: ✅ 6 months at 0%: Rs. 96,667 per month ✅ 12 months: Rs. 54,845 per month Offer valid 21",
+          "url": "https://www.facebook.com/HBLBank",
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "started_at": "2026-12-25T08:00:06+00:00",
+          "discounts": [],
+          "max_discount": 0,
+          "is_sale": true
+        },
         {
           "id": "b8313eb892b1c3d6c70c0626",
           "platform": "facebook_ad_library",
@@ -11540,21 +11601,6 @@
           ],
           "max_discount": 40,
           "is_sale": true
-        },
-        {
-          "id": "38465bfd287f6087d7b52e63",
-          "platform": "facebook_ad_library",
-          "page_name": "HBL (Habib Bank Limited)",
-          "headline": "HBL (Habib Bank Limited) Facebook Post — Zero Fees, Global Ease!",
-          "body": "Zero Fees, Global Ease! Enjoy 0% FX fee on international transactions with your HBL Visa CreditCard, from shopping abroad to your online subscriptions and e-commerce purchases. You can also convert your international transactions into easy monthly installments with no processing ",
-          "url": "https://www.facebook.com/HBLBank",
-          "publisher_platforms": [
-            "facebook"
-          ],
-          "started_at": "2026-12-24T12:04:51+00:00",
-          "discounts": [],
-          "max_discount": 0,
-          "is_sale": true
         }
       ]
     },
@@ -11582,7 +11628,7 @@
       ],
       "max_discount": 35,
       "campaign_fingerprint": "faaeaf40035a000b51a5",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "d03892eacb49ee34e7a98896",
@@ -11614,7 +11660,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:01:57.610341+00:00",
+          "started_at": "2026-12-25T09:02:08.096349+00:00",
           "discounts": [
             "UP TO 35% OFF"
           ],
@@ -11633,7 +11679,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:01:57.610385+00:00",
+          "started_at": "2026-12-25T09:02:08.096391+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -11663,7 +11709,7 @@
       ],
       "max_discount": 30,
       "campaign_fingerprint": "d2cfd5d722029d7b2173",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "50371a29d99ed55206e35184",
@@ -11695,7 +11741,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:01:58.699563+00:00",
+          "started_at": "2026-12-25T09:02:09.646573+00:00",
           "discounts": [
             "UP TO 30% OFF"
           ],
@@ -11714,7 +11760,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:01:58.699604+00:00",
+          "started_at": "2026-12-25T09:02:09.646643+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -11734,8 +11780,8 @@
   "Hush Puppies": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
-    "content_fingerprint": "9b08d6a8c15c59d54908900c70ae69b8dc4005d243a10a38eb8737d1ad3a6698",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
+    "content_fingerprint": "7f0f10f03ec015c129ded0b3cd3c26cafc631a085de652441e441789dc88305d",
     "discounts": [
       "Save 30%",
       "Save 40%",
@@ -11907,7 +11953,6 @@
         "sale_price": 7799,
         "sizes": [
           "Brown / 42",
-          "Brown / 43",
           "Brown / 45",
           "Black / 40",
           "Black / 42"
@@ -12660,7 +12705,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "7f7d6bdd152beb07384d",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "0f6f1fed88f77b519e664bf5",
@@ -12673,7 +12718,7 @@
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-25T07:00:47.628002+00:00",
+          "started_at": "2026-12-25T09:00:35.968685+00:00",
           "discounts": [
             "SAVE 30%",
             "SAVE 40%",
@@ -12694,7 +12739,7 @@
             "google_shopping",
             "youtube"
           ],
-          "started_at": "2026-12-25T07:00:47.628002+00:00",
+          "started_at": "2026-12-25T09:00:35.968685+00:00",
           "discounts": [
             "SAVE 30%",
             "SAVE 40%",
@@ -12719,7 +12764,7 @@
       ],
       "max_discount": 35,
       "campaign_fingerprint": "a91a423caad9887f3793",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "6252d4fbd29376fcb89f7c98",
@@ -12751,7 +12796,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:28.516422+00:00",
+          "started_at": "2026-12-25T09:02:40.240226+00:00",
           "discounts": [
             "UP TO 35% OFF"
           ],
@@ -12770,7 +12815,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:28.516470+00:00",
+          "started_at": "2026-12-25T09:02:40.240277+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -12790,8 +12835,8 @@
   "J. Junaid Jamshed": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
-    "content_fingerprint": "6d971e1676407a3ed07519ebdd09dc3628b88c62a1c89f1e936346e18305a264",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
+    "content_fingerprint": "7bd2046e18704b8725a23814ea8ccef4e09ebc1fb02ec5477ec0320781c7b4b2",
     "discounts": [
       "Up to 50% off",
       "Up to 70% off",
@@ -12820,7 +12865,7 @@
     "fingerprint": "4fee15e36b2af1bb5b403729447830a2ac7abe1fc914405e3696d408f925e622",
     "heading_count": 20,
     "link_count": 325,
-    "product_count": 1034,
+    "product_count": 1032,
     "sale_items": [
       {
         "discount_pct": 70.0,
@@ -13578,8 +13623,8 @@
         "url": "https://www.junaidjamshed.com/products/pink-liminal-shalwar-jjlt-s-24-3011"
       }
     ],
-    "sale_product_count": 1034,
-    "summary": "J. Junaid Jamshed Official Website — Up to 50% off, Up to 70% off, Upto 50% off (1034 products on sale)",
+    "sale_product_count": 1032,
+    "summary": "J. Junaid Jamshed Official Website — Up to 50% off, Up to 70% off, Upto 50% off (1032 products on sale)",
     "text_length": 169056,
     "title": "J. Junaid Jamshed Official Website",
     "url": "https://www.junaidjamshed.com/",
@@ -13596,7 +13641,7 @@
       ],
       "max_discount": 70,
       "campaign_fingerprint": "ed517d1bd58076cd91dd",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "43e108f1f709ca0ac347b952",
@@ -13637,14 +13682,14 @@
           "id": "c0f3d55e760686924ac1ce01",
           "platform": "facebook_ad_library",
           "page_name": "J. Junaid Jamshed",
-          "headline": "J. Junaid Jamshed — UP TO 50% OFF, UP TO 70% OFF, UPTO 50% OFF Live Sale Campaign (1034 items on sale)",
+          "headline": "J. Junaid Jamshed — UP TO 50% OFF, UP TO 70% OFF, UPTO 50% OFF Live Sale Campaign (1032 items on sale)",
           "body": "Sponsored Facebook & Instagram Carousel Ad: Shop J. Junaid Jamshed (J. Junaid Jamshed Official Website) at UP TO 50% OFF, UP TO 70% OFF, UPTO 50% OFF. Active across Meta Ad Library Pakistan.",
           "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PK&q=J.%20Junaid%20Jamshed&search_type=keyword_unordered",
           "publisher_platforms": [
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-25T07:00:47.628002+00:00",
+          "started_at": "2026-12-25T09:00:35.968685+00:00",
           "discounts": [
             "UP TO 50% OFF",
             "UP TO 70% OFF",
@@ -13671,7 +13716,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "567d6350b1777abff97d",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "e191dcf986bb8da07d10f26a",
@@ -13750,7 +13795,7 @@
       ],
       "max_discount": 30,
       "campaign_fingerprint": "94cd75fb9efba8c83797",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "0257a7db0528cd212f02d18d",
@@ -13782,7 +13827,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:49.875604+00:00",
+          "started_at": "2026-12-25T09:03:07.654451+00:00",
           "discounts": [
             "UP TO 30% OFF"
           ],
@@ -13815,7 +13860,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "c2d1d1574e8fa100a8bc",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "423470ccce0f94a556d73f37",
@@ -13837,18 +13882,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR05668667617318010881",
+          "id": "gads_CR15688647923124404225",
           "platform": "google_ads",
           "page_name": "Blitz Advertising (Pvt.) Limited",
           "headline": "JazzCash Official Sale — UP TO 40% OFF, FLAT 20% CASHBACK | Blitz Advertising (Pvt.) Limited",
           "body": "Active Google Search & Shopping Ad (40 creatives in PK): UP TO 40% OFF, FLAT 20% CASHBACK live on jazzcash.com.pk.",
-          "url": "https://adstransparency.google.com/advertiser/AR01570411704670486529/creative/CR05668667617318010881?region=PK",
+          "url": "https://adstransparency.google.com/advertiser/AR01570411704670486529/creative/CR15688647923124404225?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:26.216515+00:00",
+          "started_at": "2026-12-25T09:02:37.640966+00:00",
           "discounts": [
             "UP TO 40% OFF",
             "FLAT 20% CASHBACK"
@@ -13857,18 +13902,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR15533689901131235329",
+          "id": "gads_CR05668667617318010881",
           "platform": "google_ads",
           "page_name": "Blitz Advertising (Pvt.) Limited",
           "headline": "JazzCash — Active Google Search & Display Ad (Blitz Advertising (Pvt.) Limited)",
-          "body": "Verified active Google Ad creative (CR15533689901131235329) running in Pakistan for jazzcash.com.pk.",
-          "url": "https://adstransparency.google.com/advertiser/AR01570411704670486529/creative/CR15533689901131235329?region=PK",
+          "body": "Verified active Google Ad creative (CR05668667617318010881) running in Pakistan for jazzcash.com.pk.",
+          "url": "https://adstransparency.google.com/advertiser/AR01570411704670486529/creative/CR05668667617318010881?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:26.216558+00:00",
+          "started_at": "2026-12-25T09:02:37.641019+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -13899,7 +13944,7 @@
       ],
       "max_discount": 25,
       "campaign_fingerprint": "533fcc6aabed525ed172",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "95a99f18372d3cfb0930e8bc",
@@ -13964,7 +14009,7 @@
       ],
       "max_discount": 35,
       "campaign_fingerprint": "f13ed3eb2d4a333159e9",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "7e86524416b89f15cf0a1bd4",
@@ -13997,7 +14042,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:01:52.775552+00:00",
+          "started_at": "2026-12-25T09:02:04.184133+00:00",
           "discounts": [
             "UP TO 35% OFF",
             "BUY 1 GET 1"
@@ -14033,7 +14078,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "9d79ae5d485b5c197a43",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "e6e1e81ac736634dc3e9877a",
@@ -14105,7 +14150,7 @@
   "Khaadi": {
     "active": false,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
     "content_fingerprint": "7261db9bcaccce5e337d7ca1ff77b8c2820485c31771c17bf14edd84ee86d6f9",
     "discounts": [],
     "facebook_page": "https://www.facebook.com/Khaadi",
@@ -14132,7 +14177,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "e78a0c1b4dca08cb27b7",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "67933a46fd9bf2ccf782441f",
@@ -14145,7 +14190,7 @@
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-25T07:02:35.320276+00:00",
+          "started_at": "2026-12-25T09:02:46.539897+00:00",
           "discounts": [
             "FLAT 40% OFF",
             "UP TO 50% OFF"
@@ -14154,18 +14199,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR04997566676531675137",
+          "id": "gads_CR05978506970368311297",
           "platform": "google_ads",
           "page_name": "Weaves Pakistan (SMC-Private) Limited",
           "headline": "Khaadi Official Online Sale — Up to 50% OFF Fabrics & Ready to Wear",
           "body": "Explore the new Khaadi Festive Collection & Flat 40% OFF sale pieces online at khaadi.com. (40 active creatives in Google Ads Transparency PK).",
-          "url": "https://adstransparency.google.com/advertiser/AR17919966815891488769/creative/CR04997566676531675137?region=PK",
+          "url": "https://adstransparency.google.com/advertiser/AR17919966815891488769/creative/CR05978506970368311297?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:35.320094+00:00",
+          "started_at": "2026-12-25T09:02:46.539723+00:00",
           "discounts": [
             "FLAT 40% OFF",
             "UP TO 50% OFF"
@@ -14174,18 +14219,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR09107254443501420545",
+          "id": "gads_CR09664360217743196161",
           "platform": "google_ads",
           "page_name": "Weaves Pakistan (SMC-Private) Limited",
           "headline": "Khaadi — Active Google Search & Display Ad (Weaves Pakistan (SMC-Private) Limited)",
-          "body": "Verified active Google Ad creative (CR09107254443501420545) running in Pakistan for khaadi.com.",
-          "url": "https://adstransparency.google.com/advertiser/AR17919966815891488769/creative/CR09107254443501420545?region=PK",
+          "body": "Verified active Google Ad creative (CR09664360217743196161) running in Pakistan for khaadi.com.",
+          "url": "https://adstransparency.google.com/advertiser/AR17919966815891488769/creative/CR09664360217743196161?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:35.320139+00:00",
+          "started_at": "2026-12-25T09:02:46.539776+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -14196,8 +14241,8 @@
   "LAMA": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
-    "content_fingerprint": "6d75fc5aa4389fcd215037ea7b90acbf1994ff9f81d88406bde3067f44b6bac0",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
+    "content_fingerprint": "c8816a54378653be8581b3d5d86fc9177d49159d9015766dc9129b81c6303d4d",
     "discounts": [
       "10% off",
       "20% off",
@@ -14484,6 +14529,21 @@
         ],
         "title": "WOVEN STILETTO",
         "url": "https://pk.lamaretail.com/products/woven-stiletto-wfw25hl011-gun"
+      },
+      {
+        "discount_pct": 60.0,
+        "in_stock": true,
+        "original_price": 10950,
+        "sale_price": 4380,
+        "sizes": [
+          "GREY / S",
+          "GREY / M",
+          "GREY / L",
+          "GREY / XL",
+          "GREY / XXL"
+        ],
+        "title": "TWILL BARREL JEANS",
+        "url": "https://pk.lamaretail.com/products/twill-barrel-jeans-mas26bt046-grey"
       },
       {
         "discount_pct": 60.0,
@@ -14909,7 +14969,6 @@
         "original_price": 7950,
         "sale_price": 3180,
         "sizes": [
-          "BLACK / M",
           "BLACK / XXL"
         ],
         "title": "ABSTRACT JACQUARD SHIRT",
@@ -14980,31 +15039,19 @@
         ],
         "title": "MINIMAL STRAIGHT-LEG PANTS",
         "url": "https://pk.lamaretail.com/products/minimal-straight-leg-pants-mas26bt018-khaki"
-      },
-      {
-        "discount_pct": 60.0,
-        "in_stock": true,
-        "original_price": 7450,
-        "sale_price": 2980,
-        "sizes": [
-          "NAVY / S",
-          "NAVY / XXL"
-        ],
-        "title": "PULL-ON TWILL JEANS",
-        "url": "https://pk.lamaretail.com/products/pull-on-twill-jeans-mas26bt026-navy"
       }
     ],
     "sale_product_count": 12947,
     "summary": "LAMA RETAIL – Lama Retail — 10% off, 20% off, 40% off, Up to 40% off, Up to 60% off, Upto 40% off (12947 products on sale)",
-    "text_length": 109565,
+    "text_length": 109272,
     "title": "LAMA RETAIL – Lama Retail",
     "url": "https://pk.lamaretail.com/",
     "ads": {
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 28,
-      "google_count": 33,
-      "sale_ads_count": 61,
+      "google_count": 40,
+      "sale_ads_count": 68,
       "discounts": [
         "UPTO 40% OFF",
         "10% OFF",
@@ -15015,7 +15062,7 @@
       ],
       "max_discount": 60,
       "campaign_fingerprint": "f30b5110d8304bc0a76f",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "51aa30f07c591201ead024d6",
@@ -15060,7 +15107,7 @@
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-25T07:00:47.628002+00:00",
+          "started_at": "2026-12-25T09:00:35.968685+00:00",
           "discounts": [
             "10% OFF",
             "20% OFF",
@@ -15077,8 +15124,8 @@
   "Limelight": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
-    "content_fingerprint": "a41ce8cce0080f88ea8bce375c41712d5d462a0df923329eec81adf11d7cee74",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
+    "content_fingerprint": "58c46f774bb938b0713c265a305223c0564b8462f6277154b1646aa51df50b6f",
     "discounts": [
       "50% off",
       "Up to 50% off",
@@ -15086,6 +15133,14 @@
     ],
     "facebook_page": "https://www.facebook.com/limelight.pret",
     "facebook_posts": [
+      {
+        "created_time": 1798187402,
+        "discounts": [
+          "Up to 50% off"
+        ],
+        "message": "Season End Sale | Up to 50% Off! LIVE NOW. Harness Chelsea Boots - NOW IN : 4,999/- WAS : 8,990/- #limelightfootwear #limelightedit #limelightofficial #limelightpk",
+        "url": "https://www.facebook.com/limelight.pret"
+      },
       {
         "created_time": 1798126231,
         "discounts": [
@@ -15100,14 +15155,6 @@
           "Up to 50% off"
         ],
         "message": "Your Favourites, Now for Less. Season End Sale | Up to 50% OFF! 2 Piece Grip Suit Embellished (Pret) - NOW IN : 7,794/- WAS : 12,990/- #limelightpk #limelightofficial #limelightsale #limelightpret",
-        "url": "https://www.facebook.com/limelight.pret"
-      },
-      {
-        "created_time": 1798119003,
-        "discounts": [
-          "Up to 50% off"
-        ],
-        "message": "Season End Sale Up to 50% OFF! 3 Pc Silk Suit Embroidered (Pret) - NOW IN : 9,793/- WAS : 13,990/- #limelightpk #limelightsale #limelightofficial #limelightedit",
         "url": "https://www.facebook.com/limelight.pret"
       }
     ],
@@ -15191,17 +15238,6 @@
         ],
         "title": "Woolen Co-ord Set",
         "url": "https://www.limelight.pk/products/r1555st-fre-034"
-      },
-      {
-        "discount_pct": 50.0,
-        "in_stock": true,
-        "original_price": 13990,
-        "sale_price": 6995,
-        "sizes": [
-          "Small"
-        ],
-        "title": "Woolen Co-ord Set",
-        "url": "https://www.limelight.pk/products/r2037st-sml-091"
       },
       {
         "discount_pct": 50.0,
@@ -15706,6 +15742,17 @@
         "discount_pct": 50.0,
         "in_stock": true,
         "original_price": 9990,
+        "sale_price": 4995,
+        "sizes": [
+          "Standard"
+        ],
+        "title": "3 Piece Viscose Dobby Suit- Embroidered (Unstitched)",
+        "url": "https://www.limelight.pk/products/u5328su-3pc-034"
+      },
+      {
+        "discount_pct": 50.0,
+        "in_stock": true,
+        "original_price": 9990,
         "sale_price": 4999,
         "sizes": [
           "36",
@@ -15867,8 +15914,25 @@
       ],
       "max_discount": 52,
       "campaign_fingerprint": "9d7966638a0af77644c2",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
+        {
+          "id": "5871388bd245154536695091",
+          "platform": "facebook_ad_library",
+          "page_name": "Limelight",
+          "headline": "Limelight Facebook Post — Season End Sale | Up to 50% Off!",
+          "body": "Season End Sale | Up to 50% Off! LIVE NOW. Harness Chelsea Boots - NOW IN : 4,999/- WAS : 8,990/- #limelightfootwear #limelightedit #limelightofficial #limelightpk",
+          "url": "https://www.facebook.com/limelight.pret",
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "started_at": "2026-12-25T08:30:02+00:00",
+          "discounts": [
+            "UP TO 50% OFF"
+          ],
+          "max_discount": 50,
+          "is_sale": true
+        },
         {
           "id": "663df6d183194512244e39d2",
           "platform": "facebook_ad_library",
@@ -15902,23 +15966,6 @@
           ],
           "max_discount": 50,
           "is_sale": true
-        },
-        {
-          "id": "279858e8353c7f8bcdd3dd0e",
-          "platform": "facebook_ad_library",
-          "page_name": "Limelight",
-          "headline": "Limelight Facebook Post — Season End Sale Up to 50% OFF!",
-          "body": "Season End Sale Up to 50% OFF! 3 Pc Silk Suit Embroidered (Pret) - NOW IN : 9,793/- WAS : 13,990/- #limelightpk #limelightsale #limelightofficial #limelightedit",
-          "url": "https://www.facebook.com/limelight.pret",
-          "publisher_platforms": [
-            "facebook"
-          ],
-          "started_at": "2026-12-24T13:30:03+00:00",
-          "discounts": [
-            "UP TO 50% OFF"
-          ],
-          "max_discount": 50,
-          "is_sale": true
         }
       ]
     }
@@ -15926,8 +15973,8 @@
   "Logo Pakistan": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
-    "content_fingerprint": "ab1eb3020df3f8c42994315889b40de69bc3665ec291c541eb12bb7cdb6fbb83",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
+    "content_fingerprint": "13453b1dd00092a44fcf69d49d1beb4be750e496025ff8266d84fb86595a5b86",
     "discounts": [
       "50% off",
       "Save 25%",
@@ -15996,6 +16043,29 @@
         "original_price": 15000,
         "sale_price": 7450,
         "sizes": [
+          "40"
+        ],
+        "title": "AUVELIO LOAFER",
+        "url": "https://www.logoofficial.com/products/2933-bra"
+      },
+      {
+        "discount_pct": 50.3,
+        "in_stock": true,
+        "original_price": 15000,
+        "sale_price": 7450,
+        "sizes": [
+          "43",
+          "45"
+        ],
+        "title": "BELVANTEX LOAFER",
+        "url": "https://www.logoofficial.com/products/2927-bra"
+      },
+      {
+        "discount_pct": 50.3,
+        "in_stock": true,
+        "original_price": 15000,
+        "sale_price": 7450,
+        "sizes": [
           "41"
         ],
         "title": "BELANIOR LOAFER",
@@ -16042,7 +16112,10 @@
         "sale_price": 3990,
         "sizes": [
           "40",
-          "43"
+          "41",
+          "42",
+          "43",
+          "44"
         ],
         "title": "NOCTURN SLIPPER",
         "url": "https://www.logoofficial.com/products/1926-bka"
@@ -16093,6 +16166,7 @@
         "sale_price": 8000,
         "sizes": [
           "39",
+          "41",
           "43"
         ],
         "title": "THORNDEN LOAFER",
@@ -16117,7 +16191,9 @@
         "sizes": [
           "39",
           "40",
-          "41"
+          "41",
+          "42",
+          "43"
         ],
         "title": "BRAVIK SLIP ONS",
         "url": "https://www.logoofficial.com/products/22103-brown"
@@ -16167,10 +16243,15 @@
         "original_price": 10500,
         "sale_price": 5250,
         "sizes": [
-          "44"
+          "40",
+          "41",
+          "42",
+          "43",
+          "44",
+          "45"
         ],
-        "title": "CAVELO MOCCASIN",
-        "url": "https://www.logoofficial.com/products/2075-bra"
+        "title": "QORIND MOCCASIN",
+        "url": "https://www.logoofficial.com/products/2074-bka"
       },
       {
         "discount_pct": 50.0,
@@ -16178,6 +16259,66 @@
         "original_price": 10500,
         "sale_price": 5250,
         "sizes": [
+          "40",
+          "41",
+          "42",
+          "43",
+          "44",
+          "45"
+        ],
+        "title": "JALVEN MOCCASIN",
+        "url": "https://www.logoofficial.com/products/2073-bka"
+      },
+      {
+        "discount_pct": 50.0,
+        "in_stock": true,
+        "original_price": 10500,
+        "sale_price": 5250,
+        "sizes": [
+          "40",
+          "41",
+          "42",
+          "43",
+          "44",
+          "45"
+        ],
+        "title": "FELANO MOCCASIN",
+        "url": "https://www.logoofficial.com/products/2072-bka"
+      },
+      {
+        "discount_pct": 50.0,
+        "in_stock": true,
+        "original_price": 10500,
+        "sale_price": 5250,
+        "sizes": [
+          "40",
+          "41",
+          "42",
+          "43",
+          "44",
+          "45"
+        ],
+        "title": "MENRO MOCCASIN",
+        "url": "https://www.logoofficial.com/products/2071-bkp"
+      },
+      {
+        "discount_pct": 50.0,
+        "in_stock": true,
+        "original_price": 10500,
+        "sale_price": 5250,
+        "sizes": [
+          "43"
+        ],
+        "title": "QORIND MOCCASIN",
+        "url": "https://www.logoofficial.com/products/2074-bra"
+      },
+      {
+        "discount_pct": 50.0,
+        "in_stock": true,
+        "original_price": 10500,
+        "sale_price": 5250,
+        "sizes": [
+          "42",
           "44"
         ],
         "title": "FELANO MOCCASIN",
@@ -16277,6 +16418,20 @@
         ],
         "title": "THALOR SLIPPER",
         "url": "https://www.logoofficial.com/products/19054-bkc"
+      },
+      {
+        "discount_pct": 50.0,
+        "in_stock": true,
+        "original_price": 6495,
+        "sale_price": 3250,
+        "sizes": [
+          "41",
+          "42",
+          "43",
+          "44"
+        ],
+        "title": "DRAXEN SLIPPER",
+        "url": "https://www.logoofficial.com/products/19056-brc"
       },
       {
         "discount_pct": 50.0,
@@ -16541,105 +16696,6 @@
         "url": "https://www.logoofficial.com/products/2645-bkm"
       },
       {
-        "discount_pct": 30.0,
-        "in_stock": true,
-        "original_price": 11800,
-        "sale_price": 8260,
-        "sizes": [
-          "39",
-          "40",
-          "41",
-          "42",
-          "43"
-        ],
-        "title": "VALMONTER LOAFER",
-        "url": "https://www.logoofficial.com/products/2643-bkm"
-      },
-      {
-        "discount_pct": 30.0,
-        "in_stock": true,
-        "original_price": 11800,
-        "sale_price": 8260,
-        "sizes": [
-          "39",
-          "40",
-          "41",
-          "42"
-        ],
-        "title": "MARCELLIO LOAFER",
-        "url": "https://www.logoofficial.com/products/2651-bra"
-      },
-      {
-        "discount_pct": 30.0,
-        "in_stock": true,
-        "original_price": 11800,
-        "sale_price": 8260,
-        "sizes": [
-          "39",
-          "40",
-          "41",
-          "44"
-        ],
-        "title": "MARCELLIO LOAFER",
-        "url": "https://www.logoofficial.com/products/2651-bka"
-      },
-      {
-        "discount_pct": 30.0,
-        "in_stock": true,
-        "original_price": 11800,
-        "sale_price": 8260,
-        "sizes": [
-          "39",
-          "40"
-        ],
-        "title": "BELLUCI LOAFER",
-        "url": "https://www.logoofficial.com/products/2637-brm"
-      },
-      {
-        "discount_pct": 30.0,
-        "in_stock": true,
-        "original_price": 11800,
-        "sale_price": 8260,
-        "sizes": [
-          "39",
-          "40",
-          "41",
-          "42",
-          "43"
-        ],
-        "title": "LEOHARDT LOAFER",
-        "url": "https://www.logoofficial.com/products/2649-bra"
-      },
-      {
-        "discount_pct": 30.0,
-        "in_stock": true,
-        "original_price": 11800,
-        "sale_price": 8260,
-        "sizes": [
-          "39",
-          "40",
-          "41",
-          "42"
-        ],
-        "title": "LEOHARDT LOAFER",
-        "url": "https://www.logoofficial.com/products/2649-bka"
-      },
-      {
-        "discount_pct": 30.0,
-        "in_stock": true,
-        "original_price": 11800,
-        "sale_price": 8260,
-        "sizes": [
-          "39",
-          "40",
-          "41",
-          "43",
-          "44"
-        ],
-        "title": "REVELO LOAFER",
-        "url": "https://www.logoofficial.com/products/2631-bka"
-      },
-      {
         "discount_pct": 92.0,
         "in_stock": false,
         "original_price": 12500,
@@ -16828,7 +16884,7 @@
     ],
     "sale_product_count": 203,
     "summary": "Logo Official: Premium Quality Men's Shoes Brand | Top Shoes Brand – LOGO — 50% off, Save 25%, Save 36%, Save 45%, Save 50%, Save 67%, Up to 92% off (203 products on sale)",
-    "text_length": 23205,
+    "text_length": 23206,
     "title": "Logo Official: Premium Quality Men's Shoes Brand | Top Shoes Brand – LOGO",
     "url": "https://www.logoofficial.com/",
     "ads": {
@@ -16847,7 +16903,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "0bafa2cc57245c3d700b",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "5880ef93d66b6507918f3f27",
@@ -16915,7 +16971,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "216a9ef05557dac889bd",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "c7247fa43c467028f4208793",
@@ -16986,8 +17042,8 @@
   "Maria.B.": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
-    "content_fingerprint": "4155d38038c9bf979a8103870b5c80c78055e24d031e2054d31dc5bc1287bd11",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
+    "content_fingerprint": "786a87a02d82a6ea7179aa732b3f7b3adaf5ff4185eeb8eefed58a3463d3698e",
     "discounts": [
       "10% off",
       "15% off",
@@ -17031,7 +17087,7 @@
     ],
     "fingerprint": "8f0eafc55dda33d8872cb544ba822171703ff1ae8992f2ad92d62b0f9154cc06",
     "heading_count": 152,
-    "link_count": 280,
+    "link_count": 281,
     "product_count": 53,
     "sale_items": [
       {
@@ -17233,7 +17289,6 @@
         "original_price": 23990,
         "sale_price": 16793,
         "sizes": [
-          "XS / Grey",
           "S / Grey",
           "M / Grey",
           "L / Grey"
@@ -17741,15 +17796,15 @@
     ],
     "sale_product_count": 53,
     "summary": "Maria.B. Collection Online – Maria.B. Designs (PK) — 10% off, 15% off, 20% off, 30% off, 35% off, 40% off, 50% off, Flat 30% off, Flat 50% off, Flat 20% off, Up to 50% off, Upto 50% off (53 products on sale)",
-    "text_length": 268475,
+    "text_length": 268605,
     "title": "Maria.B. Collection Online – Maria.B. Designs (PK)",
     "url": "https://www.mariab.pk/",
     "ads": {
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 26,
-      "google_count": 30,
-      "sale_ads_count": 56,
+      "google_count": 40,
+      "sale_ads_count": 66,
       "discounts": [
         "UPTO 50% OFF",
         "FLAT 20% OFF",
@@ -17761,7 +17816,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "818cd0b98a5ba641f4c2",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "c4720fd9ed1b72d2b6e11095",
@@ -17830,7 +17885,7 @@
       ],
       "max_discount": 30,
       "campaign_fingerprint": "7d5e7b3f6e758ccbbb79",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "ed8d0bc4b7d584f5fa9b0dd1",
@@ -17862,7 +17917,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:01:53.008500+00:00",
+          "started_at": "2026-12-25T09:02:04.687066+00:00",
           "discounts": [
             "UP TO 30% OFF"
           ],
@@ -17894,7 +17949,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "71be272b6f9e1c0222e1",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "3afd23e42d7efa97a1cee652",
@@ -17926,7 +17981,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:10.248920+00:00",
+          "started_at": "2026-12-25T09:02:22.539014+00:00",
           "discounts": [
             "UP TO 40% OFF"
           ],
@@ -17945,7 +18000,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:10.248964+00:00",
+          "started_at": "2026-12-25T09:02:22.539066+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -17976,7 +18031,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "1b8b3934ad24cdb7aaed",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "2bd267c2c1ac7cb8e4d930cb",
@@ -18042,7 +18097,7 @@
   "Mini Minors": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
     "content_fingerprint": "c981c0e846362ae28adf36255c6d35241fd65b59efb9f94a51542d7cfd758323",
     "discounts": [
       "Flat 50% off"
@@ -18985,7 +19040,7 @@
   "Monark Clothing": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
     "content_fingerprint": "df530b43e2624c10f14bfbc87c0e2fc7c7550bdfb05d85e4d2113f4e4bb3a447",
     "discounts": [
       "Up to 70% off"
@@ -19796,14 +19851,14 @@
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 30,
-      "google_count": 35,
-      "sale_ads_count": 65,
+      "google_count": 40,
+      "sale_ads_count": 70,
       "discounts": [
         "UP TO 70% OFF"
       ],
       "max_discount": 70,
       "campaign_fingerprint": "fa2cf0e85075ff80323b",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "dce826e7d3e11b91cf5af5d0",
@@ -19866,7 +19921,7 @@
       ],
       "max_discount": 45,
       "campaign_fingerprint": "4b5d78345f9de436fc1b",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "d5e529f555f7d89912adaf2e",
@@ -19898,7 +19953,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:31.447715+00:00",
+          "started_at": "2026-12-25T09:02:43.115565+00:00",
           "discounts": [
             "UP TO 45% OFF"
           ],
@@ -19917,7 +19972,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:31.447772+00:00",
+          "started_at": "2026-12-25T09:02:43.115642+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -19947,7 +20002,7 @@
       ],
       "max_discount": 30,
       "campaign_fingerprint": "56a0380814b84335e6fa",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "3fed3fb3892619034582c7de",
@@ -19979,7 +20034,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:23.033081+00:00",
+          "started_at": "2026-12-25T09:02:34.356945+00:00",
           "discounts": [
             "UP TO 30% OFF"
           ],
@@ -19998,7 +20053,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:23.033121+00:00",
+          "started_at": "2026-12-25T09:02:34.356994+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -20028,7 +20083,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "253de0f22bd792aaeaa4",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "b93ec47f1502150329df3821",
@@ -20090,7 +20145,7 @@
   "Ndure": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
     "content_fingerprint": "7db8a75b28c2164c43e80de8a9636b1124c4dd437f1eb5f9e528e81ce318e509",
     "discounts": [
       "Up to 50% off"
@@ -21032,7 +21087,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "02fd01162ad564244b0c",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "c584dfd3edae3a01baae8593",
@@ -21045,7 +21100,7 @@
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-25T07:00:47.628002+00:00",
+          "started_at": "2026-12-25T09:00:35.968685+00:00",
           "discounts": [
             "UP TO 50% OFF"
           ],
@@ -21064,7 +21119,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:48.022983+00:00",
+          "started_at": "2026-12-25T09:03:04.758037+00:00",
           "discounts": [
             "UP TO 50% OFF"
           ],
@@ -21077,7 +21132,7 @@
   "Nishat Linen": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
     "content_fingerprint": "812584a07779b8af98c6c370428991fd30a0f6c43b560a27fc539c0c1f6306a1",
     "discounts": [
       "Flat 20% off",
@@ -21095,6 +21150,14 @@
     "facebook_page": "https://www.facebook.com/NishatLinen",
     "facebook_posts": [
       {
+        "created_time": 1798185606,
+        "discounts": [
+          "Up to 50% off"
+        ],
+        "message": "Style It Your Way! Explore prints you love and create outfits that feel like you. Shop up to 50% OFF! Available Online & In Stores. #Nishat #NishatUnstitched #UnstitchedFashion #NishatSale #HolidayEditSale",
+        "url": "https://www.facebook.com/NishatLinen"
+      },
+      {
         "created_time": 1798181822,
         "discounts": [
           "Up to 50% off"
@@ -21106,14 +21169,6 @@
         "created_time": 1798181102,
         "discounts": [],
         "message": "Your favourites, all under 3K! Shop your picks without stretching your budget. .Find amazing styles at the Nishat Holiday Edit Sale. Available Online & In Stores. #Nishat #Under3K #NishatSale #HolidayEditSale #AffordableFashion",
-        "url": "https://www.facebook.com/NishatLinen"
-      },
-      {
-        "created_time": 1798176924,
-        "discounts": [
-          "Flat 50% off"
-        ],
-        "message": "It’s Sale O’Clock at Nishat! Looks like the whole office is on sale mode! Don’t miss out on your favourites with FLAT 50% OFF The Nishat Holiday Edit Sale is LIVE! Shop now at all Nishat stores and online. #Nishat #NishatSale #HolidayEditSale #SaleOClock #NishatFashion",
         "url": "https://www.facebook.com/NishatLinen"
       }
     ],
@@ -21507,7 +21562,6 @@
         "sizes": [
           "XS",
           "S",
-          "M",
           "L",
           "XL"
         ],
@@ -21928,8 +21982,25 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "acc1e11b59d4d98c1855",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
+        {
+          "id": "313e8c708c5649ccdcc12bbc",
+          "platform": "facebook_ad_library",
+          "page_name": "Nishat Linen",
+          "headline": "Nishat Linen Facebook Post — Style It Your Way!",
+          "body": "Style It Your Way! Explore prints you love and create outfits that feel like you. Shop up to 50% OFF! Available Online & In Stores. #Nishat #NishatUnstitched #UnstitchedFashion #NishatSale #HolidayEditSale",
+          "url": "https://www.facebook.com/NishatLinen",
+          "publisher_platforms": [
+            "facebook"
+          ],
+          "started_at": "2026-12-25T08:00:06+00:00",
+          "discounts": [
+            "UP TO 50% OFF"
+          ],
+          "max_discount": 50,
+          "is_sale": true
+        },
         {
           "id": "0b57545dd182b1a03cea10dd",
           "platform": "facebook_ad_library",
@@ -21961,23 +22032,6 @@
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
-        },
-        {
-          "id": "f30d8efb77407419fd1ab078",
-          "platform": "facebook_ad_library",
-          "page_name": "Nishat Linen",
-          "headline": "Nishat Linen Facebook Post — It’s Sale O’Clock at Nishat!",
-          "body": "It’s Sale O’Clock at Nishat! Looks like the whole office is on sale mode! Don’t miss out on your favourites with FLAT 50% OFF The Nishat Holiday Edit Sale is LIVE! Shop now at all Nishat stores and online. #Nishat #NishatSale #HolidayEditSale #SaleOClock #NishatFashion",
-          "url": "https://www.facebook.com/NishatLinen",
-          "publisher_platforms": [
-            "facebook"
-          ],
-          "started_at": "2026-12-25T05:35:24+00:00",
-          "discounts": [
-            "FLAT 50% OFF"
-          ],
-          "max_discount": 50,
-          "is_sale": true
         }
       ]
     }
@@ -21988,14 +22042,14 @@
       "active": true,
       "category": "Fashion & Apparel",
       "meta_count": 28,
-      "google_count": 33,
-      "sale_ads_count": 61,
+      "google_count": 40,
+      "sale_ads_count": 68,
       "discounts": [
         "FLAT 60% OFF"
       ],
       "max_discount": 60,
       "campaign_fingerprint": "12ce30a1b6b9f38f2009",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "3060ceb1da5b6d8e3d4289eb",
@@ -22016,22 +22070,39 @@
           "is_sale": true
         },
         {
-          "id": "e2b2c389e7e3118d5a32bd4d",
+          "id": "gads_CR16376020948807057409",
           "platform": "google_ads",
-          "page_name": "ONE (Be One Shop One)",
-          "headline": "ONE (Be One Shop One) Official Store — FLAT 60% OFF Online Sale",
-          "body": "Google Search & Shopping Campaign targeting Pakistan: FLAT 60% OFF live at https://beoneshopone.com/.",
-          "url": "https://adstransparency.google.com/?region=PK&domain=beoneshopone.com",
+          "page_name": "Mehr Savul Butt",
+          "headline": "ONE (Be One Shop One) Official Sale — FLAT 60% OFF | Mehr Savul Butt",
+          "body": "Active Google Search & Shopping Ad (40 creatives in PK): FLAT 60% OFF live on beoneshopone.com.",
+          "url": "https://adstransparency.google.com/advertiser/AR16767241591290068993/creative/CR16376020948807057409?region=PK",
           "publisher_platforms": [
             "google_search",
-            "google_shopping",
-            "youtube"
+            "youtube",
+            "google_display"
           ],
-          "started_at": "2026-10-25T12:55:03.789431+00:00",
+          "started_at": "2026-12-25T09:03:01.022011+00:00",
           "discounts": [
             "FLAT 60% OFF"
           ],
           "max_discount": 60,
+          "is_sale": true
+        },
+        {
+          "id": "gads_CR10903452132246028289",
+          "platform": "google_ads",
+          "page_name": "Mehr Savul Butt",
+          "headline": "ONE (Be One Shop One) — Active Google Search & Display Ad (Mehr Savul Butt)",
+          "body": "Verified active Google Ad creative (CR10903452132246028289) running in Pakistan for beoneshopone.com.",
+          "url": "https://adstransparency.google.com/advertiser/AR16767241591290068993/creative/CR10903452132246028289?region=PK",
+          "publisher_platforms": [
+            "google_search",
+            "youtube",
+            "google_display"
+          ],
+          "started_at": "2026-12-25T09:03:01.022059+00:00",
+          "discounts": [],
+          "max_discount": 0,
           "is_sale": true
         }
       ]
@@ -22049,7 +22120,7 @@
   "ONE Western Wear": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
     "content_fingerprint": "ab4959a1b333db43afe9ac3702accab80feb69925f324e81f2aa8ea8b365cd3e",
     "discounts": [
       "Save 50%",
@@ -22872,7 +22943,7 @@
       ],
       "max_discount": 25,
       "campaign_fingerprint": "d777fbf9b613af0fff59",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "23774dc5a9ac2465cfd341c4",
@@ -22926,7 +22997,7 @@
   "One Degree Shoes": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
     "content_fingerprint": "22b31d0dab58df1b2d88076133965ce0f5cd0f0a77f3985ac2b577919c34dc89",
     "discounts": [
       "10% off",
@@ -23823,7 +23894,7 @@
       ],
       "max_discount": 72,
       "campaign_fingerprint": "eca6b2a4e97f16933c37",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "f3831652c290f1acb8e04e56",
@@ -23898,8 +23969,8 @@
   "Outfitters Women Sale": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
-    "content_fingerprint": "7e1e4878fe13f2d866ee6b25602830c5462930f1abafa58550f3dd4124fe93a9",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
+    "content_fingerprint": "8c27e0f20ac6450a38dc546beb70ba547388a9e4c77bbded3e4d3582a6be1e5b",
     "discounts": [
       "30% off",
       "38% off",
@@ -24067,17 +24138,6 @@
         ],
         "title": "Textured All-Over Print T-Shirt",
         "url": "https://outfitters.com.pk/products/f0906-606"
-      },
-      {
-        "discount_pct": 52.2,
-        "in_stock": true,
-        "original_price": 2490,
-        "sale_price": 1190,
-        "sizes": [
-          "Orange / 40"
-        ],
-        "title": "Rubberized Slides",
-        "url": "https://outfitters.com.pk/products/f0293-212"
       },
       {
         "discount_pct": 52.2,
@@ -24486,7 +24546,6 @@
         "original_price": 7990,
         "sale_price": 3990,
         "sizes": [
-          "Beige / 36",
           "Black / 32"
         ],
         "title": "Chunky Mesh Sneakers",
@@ -24731,11 +24790,24 @@
         ],
         "title": "Peter Pan Collar T-Shirt",
         "url": "https://outfitters.com.pk/products/f0724-406"
+      },
+      {
+        "discount_pct": 40.7,
+        "in_stock": true,
+        "original_price": 3690,
+        "sale_price": 2190,
+        "sizes": [
+          "Ocean Blue / S",
+          "Ocean Blue / M",
+          "Ocean Blue / L"
+        ],
+        "title": "Slogan Print T-Shirt With Label Patch",
+        "url": "https://outfitters.com.pk/products/f1650-206"
       }
     ],
     "sale_product_count": 307,
     "summary": "Outfitters Official Online Store — 30% off, 38% off, 39% off, 40% off, 50% off, 51% off, Up to 72% off, Upto 50% off, Up to 50% off (307 products on sale)",
-    "text_length": 929702,
+    "text_length": 930390,
     "title": "Outfitters Official Online Store",
     "url": "https://outfitters.com.pk/"
   },
@@ -24753,7 +24825,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "9ea912d79179d052cdf3",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "15c484dcd5f0536eb910cc91",
@@ -24830,7 +24902,7 @@
       ],
       "max_discount": 45,
       "campaign_fingerprint": "4b06a78a1fc5d06fb1c5",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "b31b81ed892f5ac134a1cea8",
@@ -24862,7 +24934,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:33.197728+00:00",
+          "started_at": "2026-12-25T09:02:44.910224+00:00",
           "discounts": [
             "UP TO 45% OFF"
           ],
@@ -24881,7 +24953,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:33.197770+00:00",
+          "started_at": "2026-12-25T09:02:44.910274+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -24911,7 +24983,7 @@
       ],
       "max_discount": 25,
       "campaign_fingerprint": "e481ae9b68ad962e11b6",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "489b8f948191c0bef0a162b2",
@@ -24983,7 +25055,7 @@
       ],
       "max_discount": 25,
       "campaign_fingerprint": "daf26e6d80828d4aa73f",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "6ff1bd2bbbb444d71dafebb9",
@@ -25052,7 +25124,7 @@
   "Saeed Ghani": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
     "content_fingerprint": "9c06d2404c547d92554400ac5e802f9d38cc766e757970320aa7c0851ef1f45e",
     "discounts": [
       "Up to 35% off"
@@ -25738,7 +25810,7 @@
   "Salt by Ideas": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
     "content_fingerprint": "bbdb723f291195cdce9015e9959d574670abf346d9b60a90f68769350dff6301",
     "discounts": [
       "Up to 75% off"
@@ -25748,7 +25820,7 @@
     "fingerprint": "fe38ae51a79bb5b6f392bcd7bc3fdd7e18c6f862799922e682770c1414ae9e8b",
     "heading_count": 45,
     "link_count": 141,
-    "product_count": 1653,
+    "product_count": 1654,
     "sale_items": [
       {
         "discount_pct": 74.5,
@@ -26520,8 +26592,8 @@
         "url": "https://saltbyideas.com/products/toddler-boy-charcoal-denim-jeans-jb-jns-ws23-002-a"
       }
     ],
-    "sale_product_count": 1653,
-    "summary": "Western Wear from Salt by Ideas for Women, Men and Kids — Up to 75% off (1653 products on sale)",
+    "sale_product_count": 1654,
+    "summary": "Western Wear from Salt by Ideas for Women, Men and Kids — Up to 75% off (1654 products on sale)",
     "text_length": 84945,
     "title": "Western Wear from Salt by Ideas for Women, Men and Kids",
     "url": "https://saltbyideas.com/"
@@ -26539,7 +26611,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "d568bd8ebc6866548db1",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "5f96401ac4fb2bc5b9cbef7e",
@@ -26616,8 +26688,8 @@
         "provider": "JazzCash"
       }
     ],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
-    "content_fingerprint": "43e3ae1adeee0ce14f411f8fedc298a64f746c8ddcb9fbd6e7711ce96822ec10",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
+    "content_fingerprint": "9cb79683598efaa44526cba51f8cd13cb9f6f87504855087eb9cfc858047ece8",
     "discounts": [
       "50% off",
       "Up to 70% off"
@@ -26626,8 +26698,8 @@
     "facebook_posts": [],
     "fingerprint": "708a5d0847832a520912d1ab100a08cbc3f1887fca0b07ccd6b6bec2c1ec7f8f",
     "heading_count": 14,
-    "link_count": 188,
-    "product_count": 1123,
+    "link_count": 187,
+    "product_count": 1121,
     "sale_items": [
       {
         "discount_pct": 70.0,
@@ -27374,9 +27446,9 @@
         "url": "https://sanasafinaz.com/products/stitched-jacquard-shirt-shalwar-copy"
       }
     ],
-    "sale_product_count": 1123,
-    "summary": "Top Women's Fashion in Pakistan | Shop Latest Styles Online – Sana Safinaz — 50% off, Up to 70% off | Card Promo: 50% OFF with JazzCash (1123 products on sale)",
-    "text_length": 64525,
+    "sale_product_count": 1121,
+    "summary": "Top Women's Fashion in Pakistan | Shop Latest Styles Online – Sana Safinaz — 50% off, Up to 70% off | Card Promo: 50% OFF with JazzCash (1121 products on sale)",
+    "text_length": 64399,
     "title": "Top Women's Fashion in Pakistan | Shop Latest Styles Online – Sana Safinaz",
     "url": "https://sanasafinaz.com/",
     "ads": {
@@ -27391,7 +27463,7 @@
       ],
       "max_discount": 70,
       "campaign_fingerprint": "7f155f49d9f760b3160a",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "60c2d7fb05095d6b7cc43261",
@@ -27444,7 +27516,7 @@
   "Sapphire": {
     "active": false,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
     "content_fingerprint": "123619f05c86c10fab7b6c8bd8b33fdf2bbfda3c679e1bbc7f1206080176042e",
     "discounts": [],
     "facebook_page": "https://www.facebook.com/sapphireofficial",
@@ -27471,7 +27543,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "d4575f6417b7eb3bba40",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "2c5eef0cc1988a8d6301bb83",
@@ -27484,7 +27556,7 @@
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-25T07:02:35.902927+00:00",
+          "started_at": "2026-12-25T09:02:47.129435+00:00",
           "discounts": [
             "UP TO 50% OFF",
             "FLAT 30% OFF"
@@ -27504,7 +27576,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:35.902820+00:00",
+          "started_at": "2026-12-25T09:02:47.129291+00:00",
           "discounts": [
             "UP TO 50% OFF",
             "FLAT 30% OFF"
@@ -27524,7 +27596,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:35.902857+00:00",
+          "started_at": "2026-12-25T09:02:47.129339+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -27546,7 +27618,7 @@
       ],
       "max_discount": 35,
       "campaign_fingerprint": "72449cd07fe80eca0cac",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "96804522cab3844ec1ca804e",
@@ -27613,7 +27685,7 @@
   "Servis Shoes": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
     "content_fingerprint": "b9aa4e845a319a7661df9e7b6cde0fc7acbc4fcbed28f1986f4680a5d9f19e57",
     "discounts": [
       "Flat 30% off",
@@ -28605,7 +28677,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "5ccc3e7e990d9cc59881",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "3377ff05b847e02f376fc07b",
@@ -28658,7 +28730,7 @@
   "ShoePlanet": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
     "content_fingerprint": "549309fa45044b7767ad800b93e64690b180d64dde071ebbd2a3c98cf8dd5732",
     "discounts": [
       "70% off"
@@ -29508,7 +29580,7 @@
       ],
       "max_discount": 70,
       "campaign_fingerprint": "85edc20ec91f3627fe09",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "ad6570018c301d4e5de4eb5d",
@@ -29521,7 +29593,7 @@
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-25T07:00:47.628002+00:00",
+          "started_at": "2026-12-25T09:00:35.968685+00:00",
           "discounts": [
             "70% OFF"
           ],
@@ -29540,7 +29612,7 @@
             "google_shopping",
             "youtube"
           ],
-          "started_at": "2026-12-25T07:00:47.628002+00:00",
+          "started_at": "2026-12-25T09:00:35.968685+00:00",
           "discounts": [
             "70% OFF"
           ],
@@ -29563,7 +29635,7 @@
       ],
       "max_discount": 35,
       "campaign_fingerprint": "a3c6192411a79d6274de",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "84cf3b5670195a96a7ca1866",
@@ -29627,7 +29699,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "caf8e75c87d946764542",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "137924cfee528a1f0410e3f6",
@@ -29663,18 +29735,18 @@
           "is_sale": true
         },
         {
-          "id": "gads_CR02166838806450274305",
+          "id": "gads_CR17125992744871788545",
           "platform": "google_ads",
           "page_name": " Standard Chartered Bank",
           "headline": "Standard Chartered Pakistan Official Sale — UP TO 50% OFF |  Standard Chartered Bank",
           "body": "Active Google Search & Shopping Ad (40 creatives in PK): UP TO 50% OFF live on sc.com.",
-          "url": "https://adstransparency.google.com/advertiser/AR12872712083619184641/creative/CR02166838806450274305?region=PK",
+          "url": "https://adstransparency.google.com/advertiser/AR12872712083619184641/creative/CR17125992744871788545?region=PK",
           "publisher_platforms": [
             "google_search",
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:13.921207+00:00",
+          "started_at": "2026-12-25T09:02:25.860720+00:00",
           "discounts": [
             "UP TO 50% OFF"
           ],
@@ -29696,7 +29768,7 @@
   "Starlet Shoes": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
     "content_fingerprint": "583f505174594d616f5543aa37a7bcfdd0af17cc9c46a40c4e9ae39fb68c08f7",
     "discounts": [
       "Flat 20% off",
@@ -30680,7 +30752,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "e25fee5bbb6f30c12df9",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "5891b1cd04bc36b7634220b6",
@@ -30725,7 +30797,7 @@
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-25T07:00:47.628002+00:00",
+          "started_at": "2026-12-25T09:00:35.968685+00:00",
           "discounts": [
             "FLAT 20% OFF",
             "FLAT 30% OFF",
@@ -30752,7 +30824,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "36b1ec195cb5fead095b",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "017e4ae8935be514d7a22164",
@@ -30806,8 +30878,8 @@
   "Stylo": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
-    "content_fingerprint": "5f0cdd55cd87b49f4ad5c9159e30325d38017945d7f04017f20d0191bd3cc96b",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
+    "content_fingerprint": "b7da529b80266238dba0a145a97fa8bf9b6ae07ac57a751295169b69d7923217",
     "discounts": [
       "Flat 11% off",
       "Flat 21% off",
@@ -30824,7 +30896,6 @@
       "Save 51%",
       "Save 52%",
       "Save 58%",
-      "Save 60%",
       "Save 75%",
       "Upto 51% off"
     ],
@@ -30843,10 +30914,10 @@
         "url": "https://www.facebook.com/StyloShoes"
       }
     ],
-    "fingerprint": "47e7f981439f2fc4f07e6580f99f430d76fcc82ae5119a2ef82e214b25f0bcf4",
+    "fingerprint": "471d402763e7e716ca53943f2ff95a23bad8311ab349a159fe9b732ee76b69b5",
     "heading_count": 19,
     "link_count": 536,
-    "product_count": 13174,
+    "product_count": 13376,
     "sale_items": [
       {
         "discount_pct": 60.0,
@@ -30926,6 +30997,7 @@
         "sizes": [
           "Orange / 37",
           "Orange / 38",
+          "Orange / 39",
           "Orange / 40"
         ],
         "title": "Orange Leather Khussa For Women EC8874",
@@ -31103,6 +31175,7 @@
         "sale_price": 1199,
         "sizes": [
           "Multy / 37",
+          "Multy / 38",
           "Multy / 39",
           "Multy / 40"
         ],
@@ -31338,7 +31411,6 @@
         "original_price": 2200,
         "sale_price": 999,
         "sizes": [
-          "Yellow / 37",
           "Yellow / 38",
           "Yellow / 39"
         ],
@@ -31520,7 +31592,6 @@
         "original_price": 2600,
         "sale_price": 1199,
         "sizes": [
-          "Multy / 38",
           "Multy / 39",
           "Multy / 41"
         ],
@@ -31698,11 +31769,11 @@
         "url": "https://int.stylo.pk/products/multy-leather-khussa-for-ladies-ec9042"
       }
     ],
-    "sale_product_count": 13174,
-    "summary": "Stylo: Best Ladies Shoes Brand in Pakistan — Flat 11% off, Flat 21% off, Flat 31% off, Flat 51% off, Flat 60% off, Flat 71% off, Save 11%, Save 17%, Save 21%, Save 31%, Save 33%, Save 50%, Save 51%, Save 52%, Save 58%, Save 60%, Save 75%, Upto 51% off (13174 products on sale)",
-    "text_length": 214590,
+    "sale_product_count": 13376,
+    "summary": "Stylo: Best Ladies Shoes Brand in Pakistan — Flat 11% off, Flat 21% off, Flat 31% off, Flat 51% off, Flat 60% off, Flat 71% off, Save 11%, Save 17%, Save 21%, Save 31%, Save 33%, Save 50%, Save 51%, Save 52%, Save 58%, Save 75%, Upto 51% off (13376 products on sale)",
+    "text_length": 215509,
     "title": "Stylo: Best Ladies Shoes Brand in Pakistan",
-    "url": "https://int.stylo.pk/?shpxid=c78b78b6-c19a-4776-826f-4f607bd42b63",
+    "url": "https://int.stylo.pk/?shpxid=b7bb71c3-884b-4881-b329-d04a20c70504",
     "ads": {
       "active": true,
       "category": "Footwear & Leather",
@@ -31718,7 +31789,7 @@
       ],
       "max_discount": 60,
       "campaign_fingerprint": "a99f0cf1e26151ad18ec",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "a57098e08ce08a7f934b0736",
@@ -31782,7 +31853,7 @@
       ],
       "max_discount": 30,
       "campaign_fingerprint": "12378bff7fdf338b352b",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "70d0532a5ca28fdbdcf77dc5",
@@ -31849,7 +31920,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "28eb7414e27c8e542188",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "01d2c3f32b741d21c427ed60",
@@ -31881,7 +31952,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:33.627167+00:00",
+          "started_at": "2026-12-25T09:02:45.356723+00:00",
           "discounts": [
             "UP TO 50% OFF"
           ],
@@ -31913,7 +31984,7 @@
       ],
       "max_discount": 30,
       "campaign_fingerprint": "dab7d212d40b3b52fe13",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "bab7d8ec13a31941fe056d47",
@@ -31945,7 +32016,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:50.105053+00:00",
+          "started_at": "2026-12-25T09:03:08.034233+00:00",
           "discounts": [
             "UP TO 30% OFF"
           ],
@@ -31977,7 +32048,7 @@
       ],
       "max_discount": 30,
       "campaign_fingerprint": "17da5e8d5fa0b5c40e7d",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "e0513887417c4c250e427506",
@@ -32041,7 +32112,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "adc5eac4be60055f8dd1",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "20dafbd861686453a3cc2a79",
@@ -32073,7 +32144,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:13.232736+00:00",
+          "started_at": "2026-12-25T09:02:24.883707+00:00",
           "discounts": [
             "UP TO 50% OFF"
           ],
@@ -32092,7 +32163,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:13.232779+00:00",
+          "started_at": "2026-12-25T09:02:24.883761+00:00",
           "discounts": [],
           "max_discount": 0,
           "is_sale": true
@@ -32124,7 +32195,7 @@
       ],
       "max_discount": 90,
       "campaign_fingerprint": "073d4915642f7a754e38",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "61b27c651873d28a722f2c45",
@@ -32174,7 +32245,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:50.598637+00:00",
+          "started_at": "2026-12-25T09:03:08.885846+00:00",
           "discounts": [
             "FLAT 20% CASHBACK",
             "UP TO 25% OFF"
@@ -32198,7 +32269,7 @@
   "Unze London": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
     "content_fingerprint": "a3bfb12848a696ab8b87825df3973dbb945025bc2189d38cb77f9a4ab22a0559",
     "discounts": [
       "Up to 82% off"
@@ -32426,7 +32497,6 @@
           "S",
           "M",
           "L",
-          "XL",
           "XXL"
         ],
         "title": "\"JAXON\" Button Cardigan Knit Sweater",
@@ -32472,17 +32542,6 @@
         ],
         "title": "\"BAUER\" Drop Shoulder Fleece Hoodie",
         "url": "https://unze.com.pk/products/bauer-drop-shoulder-fleece-hoodie-1"
-      },
-      {
-        "discount_pct": 65.0,
-        "in_stock": true,
-        "original_price": 6599,
-        "sale_price": 2310,
-        "sizes": [
-          "S"
-        ],
-        "title": "\"ASHDON\" Comfort Basic Fleece Hoodie",
-        "url": "https://unze.com.pk/products/ashdon-comfort-basic-fleece-hoodie-1"
       },
       {
         "discount_pct": 65.0,
@@ -32587,7 +32646,6 @@
         "original_price": 5599,
         "sale_price": 1960,
         "sizes": [
-          "S",
           "M",
           "L",
           "XL"
@@ -32743,7 +32801,6 @@
         "sizes": [
           "5-6 Y",
           "7-8 Y",
-          "9-10 Y",
           "11-12Y"
         ],
         "title": "\"DEWITT\" Half Zipper Drop Shoulder Fleece Sweatshirt",
@@ -32880,6 +32937,20 @@
         ],
         "title": "\"BOHENG\" Stylish Woolen Fleece Jacket",
         "url": "https://unze.com.pk/products/boheng-stylish-woolen-fleece-jacket-1"
+      },
+      {
+        "discount_pct": 60.0,
+        "in_stock": true,
+        "original_price": 8999,
+        "sale_price": 3600,
+        "sizes": [
+          "5-6 Y",
+          "7-8 Y",
+          "9-10 Y",
+          "11-12Y"
+        ],
+        "title": "\"ESHANA\" Regular Graphic Fleece Track Suit",
+        "url": "https://unze.com.pk/products/eshana-regular-graphic-fleece-track-suit"
       },
       {
         "discount_pct": 82.2,
@@ -33020,6 +33091,22 @@
           "XXL"
         ],
         "title": "\"ASHDON\" Comfort Basic Fleece Hoodie",
+        "url": "https://unze.com.pk/products/ashdon-comfort-basic-fleece-hoodie-1"
+      },
+      {
+        "discount_pct": 65.0,
+        "in_stock": false,
+        "original_price": 6599,
+        "sale_price": 2310,
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "title": "\"ASHDON\" Comfort Basic Fleece Hoodie",
         "url": "https://unze.com.pk/products/ashdon-comfort-basic-fleece-hoodie"
       },
       {
@@ -33053,22 +33140,6 @@
         ],
         "title": "\"CASTON\" Perfect Regular Fit Suede Jacket",
         "url": "https://unze.com.pk/products/caston-perfect-regular-fit-suede-jacket-5"
-      },
-      {
-        "discount_pct": 50.0,
-        "in_stock": false,
-        "original_price": 13999,
-        "sale_price": 7000,
-        "sizes": [
-          "XS",
-          "S",
-          "M",
-          "L",
-          "XL",
-          "XXL"
-        ],
-        "title": "\"CASTON\" Perfect Regular Fit Suede Jacket",
-        "url": "https://unze.com.pk/products/caston-perfect-regular-fit-suede-jacket-1"
       }
     ],
     "sale_product_count": 313,
@@ -33087,7 +33158,7 @@
       ],
       "max_discount": 82,
       "campaign_fingerprint": "59f121f6504def6385d5",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "ec4acd167ffba19114101f46",
@@ -33100,7 +33171,7 @@
             "facebook",
             "instagram"
           ],
-          "started_at": "2026-12-25T07:00:47.628002+00:00",
+          "started_at": "2026-12-25T09:00:35.968685+00:00",
           "discounts": [
             "UP TO 82% OFF"
           ],
@@ -33119,7 +33190,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:49.491001+00:00",
+          "started_at": "2026-12-25T09:03:07.051297+00:00",
           "discounts": [
             "UP TO 82% OFF"
           ],
@@ -33132,7 +33203,7 @@
   "Urban Sole": {
     "active": true,
     "card_promos": [],
-    "checked_at": "2026-12-25T07:00:47.628002+00:00",
+    "checked_at": "2026-12-25T09:00:35.968685+00:00",
     "content_fingerprint": "85de0569feb3d156d31eaa74bed0fa69cf1a82f277a7a86c8d9ecfb6b10df35c",
     "discounts": [
       "50% off",
@@ -34092,7 +34163,7 @@
       ],
       "max_discount": 50,
       "campaign_fingerprint": "cd8ea752f8e67e2f669f",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "693ec864d0b53d65d0f08a6d",
@@ -34155,7 +34226,7 @@
       ],
       "max_discount": 40,
       "campaign_fingerprint": "5a6e06d82e7aa142b627",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "699e847074a1e382e896ded1",
@@ -34227,7 +34298,7 @@
       ],
       "max_discount": 25,
       "campaign_fingerprint": "63124e238a164b0190c4",
-      "checked_at": "2026-12-25T07:01:52.193318+00:00",
+      "checked_at": "2026-12-25T09:02:03.518738+00:00",
       "top_ads": [
         {
           "id": "9e7ff6a2dee8a790a9eaba3e",
@@ -34274,7 +34345,7 @@
             "youtube",
             "google_display"
           ],
-          "started_at": "2026-12-25T07:02:50.328544+00:00",
+          "started_at": "2026-12-25T09:03:08.395275+00:00",
           "discounts": [
             "UP TO 25% OFF"
           ],
